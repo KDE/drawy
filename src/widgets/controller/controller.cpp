@@ -520,6 +520,20 @@ void Controller::wheel(QWheelEvent *event)
         return;
     }
 
+    if (event->modifiers() & Qt::ShiftModifier) {
+        const QPoint &angleDelta{event->angleDelta()};
+        const QPointF scrollDelta{
+            angleDelta.y() != 0 ? QPointF{static_cast<qreal>(angleDelta.y()), 0.0} : QPointF{angleDelta}
+        };
+
+        m_context->spatialContext()->setOffsetPos(offsetPos - scrollDelta / zoomFactor);
+        m_context->renderingContext()->markForRender();
+        m_context->renderingContext()->markForUpdate();
+
+        QGuiApplication::inputMethod()->update(Qt::ImQueryInput);
+        return;
+    }
+
     m_context->spatialContext()->setOffsetPos(offsetPos - event->angleDelta() / zoomFactor);
 
     m_context->renderingContext()->markForRender();
