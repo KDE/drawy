@@ -99,9 +99,15 @@
     <entry name="SelectionMode" type="Enum">
       <choices>
         <choice name="FullyContained"/>
+        <choice name="MostlyContained"/>
         <choice name="Overlap"/>
       </choices>
-      <default>FullyContained</default>
+      <default>Overlap</default>
+    </entry>
+    <entry name="MostlyContainedThreshold" type="Double">
+      <default>0.6</default>
+      <min>0.0</min>
+      <max>1.0</max>
     </entry>
   </group>
 </kcfg>

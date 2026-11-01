@@ -166,16 +166,20 @@ void SelectionTool::mouseMoved(ApplicationContext *context)
     const QRectF selectionBox{m_lastPos, curPos};
     const QRectF worldSelectionBox{transformer.viewToWorld(selectionBox)};
 
-    const bool selectOnOverlap = DrawyGlobalConfig::self()->selectionMode() == DrawyGlobalConfig::EnumSelectionMode::Overlap;
+    const auto SelectionMode = DrawyGlobalConfig::self()->selectionMode();
 
     QList<std::shared_ptr<Item>> intersectingItems{
-        spatialContext->quadtree().queryItems(worldSelectionBox, [selectOnOverlap](const std::shared_ptr<Item> &item, const QRectF &rect) {
+        spatialContext->quadtree().queryItems(worldSelectionBox, [SelectionMode](const std::shared_ptr<Item> &item, const QRectF &rect) {
             if (item->locked()) {
                 return false;
             }
 
-            if (selectOnOverlap) {
+            if (SelectionMode == DrawyGlobalConfig::EnumSelectionMode::Overlap) {
                 return item->intersects(rect);
+            } else if (SelectionMode == DrawyGlobalConfig::EnumSelectionMode::MostlyContained) {
+                QRectF intersection = rect.intersected(item->boundingBox());
+                double threshold = DrawyGlobalConfig::self()->mostlyContainedThreshold();
+                return intersection.width() > item->boundingBox().width() * threshold && intersection.height() > item->boundingBox().height() * threshold;
             } else {
                 return rect.contains(item->boundingBox());
             }

@@ -21,5 +21,6 @@ public:
 
 private:
     QRadioButton *const m_fullyContained;
+    QRadioButton *const m_mostlyContained;
     QRadioButton *const m_overlap;
 };
