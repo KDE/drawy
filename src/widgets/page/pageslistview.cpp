@@ -52,9 +52,6 @@ PagesListView::PagesListView(ActionManager *actionManager, QWidget *parent)
     setUniformItemSizes(true);
     setItemDelegate(new PageItemDelegate(this));
 
-    QPalette pal{palette()};
-    pal.setColor(QPalette::Base, Qt::transparent);
-    setPalette(pal);
     viewport()->setAutoFillBackground(false);
 
     auto deleteAction = new QAction(this);
