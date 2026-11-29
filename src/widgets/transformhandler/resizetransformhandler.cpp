@@ -166,16 +166,19 @@ TransformHandler::State ResizeTransformHandler::mouseMoved(ApplicationContext *c
         const QTransform transformUpdate{invTransform * newTransform};
         const QTransform lockedTransformUpdate{invTransform * newTransformLocked};
 
-        const bool useLocked{uiContext->appEvent()->modifiers().testFlag(Qt::ShiftModifier) || !context->selectionContext()->hasSameOrientation()};
+        const bool anyItemLocksAspectRatio{std::ranges::any_of(selectedItems, [](const auto &item) {
+            return item->lockAspectRatioWhenResizing();
+        })};
+        const bool useLocked{
+            (uiContext->appEvent()->modifiers().testFlag(Qt::ShiftModifier) || !context->selectionContext()->hasSameOrientation() || anyItemLocksAspectRatio)
+            && !textWrap};
 
         QRectF dirtyRegion;
         for (const auto &item : selectedItems) {
             dirtyRegion |= item->boundingBox();
             quadtree.deleteItem(item);
 
-            const bool itemUseLocked = (useLocked || item->lockAspectRatioWhenResizing()) && !textWrap;
-
-            if (itemUseLocked) {
+            if (useLocked) {
                 item->resize(m_lastLockedTransformUpdate.inverted());
                 item->resize(lockedTransformUpdate);
                 m_aspectRatioLocked[item] = true;
