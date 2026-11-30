@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-02 00:52+0000\n"
+"POT-Creation-Date: 2026-11-30 00:57+0000\n"
 "PO-Revision-Date: 2026-11-03 15:49+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -558,12 +558,20 @@ msgid "Select items fully contained"
 msgstr "Seleziona gli elementi contenuti completamente"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:16
+#, fuzzy, kde-format
+#| msgctxt "@option:radio"
+#| msgid "Select items fully contained"
+msgctxt "@option:radio"
+msgid "Select items mostly contained"
+msgstr "Seleziona gli elementi contenuti completamente"
+
+#: widgets/dialog/input/selectionsettingswidget.cpp:17
 #, kde-format
 msgctxt "@option:radio"
 msgid "Select items on overlap"
 msgstr "Seleziona gli elementi in sovrapposizione"
 
-#: widgets/dialog/input/selectionsettingswidget.cpp:18
+#: widgets/dialog/input/selectionsettingswidget.cpp:19
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only items completely inside the selection box will be selected"
@@ -571,7 +579,17 @@ msgstr ""
 "Saranno selezionati solo gli elementi completamente all'interno della "
 "casella di selezione"
 
-#: widgets/dialog/input/selectionsettingswidget.cpp:19
+#: widgets/dialog/input/selectionsettingswidget.cpp:20
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Only items completely inside the selection box will be selected"
+msgctxt "@info:tooltip"
+msgid "Items mostly in the selection box will be selected"
+msgstr ""
+"Saranno selezionati solo gli elementi completamente all'interno della "
+"casella di selezione"
+
+#: widgets/dialog/input/selectionsettingswidget.cpp:21
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Any item touching the selection box will be selected"
@@ -791,7 +809,7 @@ msgctxt "@action"
 msgid "Create New Page"
 msgstr "Crea nuova pagina"
 
-#: widgets/keybindings/actionmanager.cpp:171 widgets/page/pageslistview.cpp:157
+#: widgets/keybindings/actionmanager.cpp:171 widgets/page/pageslistview.cpp:154
 #, kde-format
 msgctxt "@action"
 msgid "Delete Page"
@@ -920,19 +938,19 @@ msgctxt "@label default page name"
 msgid "Page %1"
 msgstr "Pagina %1"
 
-#: widgets/page/pageslistview.cpp:144
+#: widgets/page/pageslistview.cpp:141
 #, kde-format
 msgctxt "@action"
 msgid "Rename…"
 msgstr "Rinomina…"
 
-#: widgets/page/pageslistview.cpp:147
+#: widgets/page/pageslistview.cpp:144
 #, kde-format
 msgctxt "@action"
 msgid "Move Up"
 msgstr "Sposta in alto"
 
-#: widgets/page/pageslistview.cpp:151
+#: widgets/page/pageslistview.cpp:148
 #, kde-format
 msgctxt "@action"
 msgid "Move Down"
