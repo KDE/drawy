@@ -3,12 +3,14 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #pragma once
+#include <QList>
 #include <QObject>
 #include <QPointF>
 class QuadTree;
 class CoordinateTransformer;
 class ApplicationContext;
 class CommandHistory;
+class Page;
 
 class SpatialContext : public QObject
 {
@@ -27,14 +29,19 @@ public:
 
     void reset();
 
-private:
-    std::unique_ptr<QuadTree> m_quadtree{nullptr};
-    std::unique_ptr<CoordinateTransformer> m_coordinateTransformer{nullptr};
-    std::unique_ptr<CommandHistory> m_commandHistory{nullptr};
+    // Forwards the signals of the current page's command history
+    void updateCommandHistoryConnections();
 
-    // Stores the position of the topleft corner of the viewport with respect to
-    // to the world center. If viewport moves down/right, the coordinates increase
-    QPointF m_offsetPos{};
+Q_SIGNALS:
+    void undoRedoChanged();
+    void redoTextChanged(const QString &redoText);
+    void undoTextChanged(const QString &undoText);
+    void commandHistoryChanged();
+
+private:
+    [[nodiscard]] Page *currentPage() const;
+    std::unique_ptr<CoordinateTransformer> m_coordinateTransformer{nullptr};
 
     ApplicationContext *const m_applicationContext;
+    QList<QMetaObject::Connection> m_commandHistoryConnections;
 };

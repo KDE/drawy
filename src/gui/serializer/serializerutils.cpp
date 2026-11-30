@@ -16,6 +16,11 @@ int SerializerUtils::version()
     return static_cast<int>(Version::HtmlText);
 }
 
+int SerializerUtils::pageVersion()
+{
+    return static_cast<int>(Version::Page);
+}
+
 QJsonObject SerializerUtils::toJson(const QPointF &point)
 {
     QJsonObject result;

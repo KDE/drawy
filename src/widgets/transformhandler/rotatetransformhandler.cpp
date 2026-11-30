@@ -1,4 +1,4 @@
-﻿// SPDX-FileCopyrightText: 2026 Prayag Jain <prayagjain2@gmail.com>
+// SPDX-FileCopyrightText: 2026 Prayag Jain <prayagjain2@gmail.com>
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -17,6 +17,7 @@
 #include "data-structures/quadtree.hpp"
 #include "event/event.hpp"
 #include <algorithm>
+#include <utility>
 
 using namespace Qt::StringLiterals;
 
@@ -32,9 +33,15 @@ bool RotateTransformHandler::shouldActivate(ApplicationContext *context)
     const QPointF curPos{context->uiContext()->appEvent()->pos()};
 
     const QList<QPointF> points{selectionBox.topLeft(), selectionBox.topRight(), selectionBox.bottomRight(), selectionBox.bottomLeft()};
-    constexpr qreal rotationHandleSize{50.0};
 
     auto &transformer{context->spatialContext()->coordinateTransformer()};
+    const auto viewSelectionBox{transformer.worldToView(context->selectionContext()->selectionBox())};
+    const auto viewRect{viewSelectionBox.boundingRect()};
+    const qreal minViewDim{std::min(viewRect.width(), viewRect.height())};
+    const qreal zoom{context->renderingContext()->zoomFactor()};
+
+    const qreal baseRotateSize{50.0 * std::min(1.0, std::max(0.4, zoom))};
+    const qreal rotationHandleSize{minViewDim > 0.0 ? std::max(12.0, std::min(baseRotateSize, minViewDim * 0.4)) : baseRotateSize};
 
     for (const QPointF point : points) {
         if (createHandle(transformer.worldToView(selectionBoxTransform.map(point)), rotationHandleSize).contains(curPos)) {
@@ -157,8 +164,8 @@ TransformHandler::State RotateTransformHandler::mouseReleased(ApplicationContext
             // redo rotation as a command
             auto commandHistory{context->spatialContext()->commandHistory()};
 
-            const QList<std::shared_ptr<Item>> items{selectedItems.begin(), selectedItems.end()};
-            commandHistory->push(std::make_shared<RotateItemCommand>(items, m_lastRotationAngle, m_worldCenterPos));
+            QList<std::shared_ptr<Item>> items{selectedItems.begin(), selectedItems.end()};
+            commandHistory->push(std::make_shared<RotateItemCommand>(std::move(items), m_lastRotationAngle, m_worldCenterPos));
 
             context->renderingContext()->markForRender();
             context->renderingContext()->markForUpdate();

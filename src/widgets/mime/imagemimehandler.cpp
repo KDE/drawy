@@ -11,6 +11,7 @@
 #include <QMimeData>
 #include <QUrl>
 #include <memory>
+#include <utility>
 
 ImageMimeHandler::ImageMimeHandler(ApplicationContext *context)
     : m_context(context)
@@ -38,25 +39,12 @@ QList<std::shared_ptr<Item>> ImageMimeHandler::tryReadData(const QMimeData &mime
     }
 
     const std::shared_ptr<ImageItem> image = std::make_shared<ImageItem>();
-    image->setPixmap(pixmap);
+    image->setPixmap(std::move(pixmap));
 
-    qreal width{static_cast<qreal>(pixmap.width())};
-    qreal height{static_cast<qreal>(pixmap.height())};
+    const QSizeF boxSize{image->pastedSize() / m_context->renderingContext()->zoomFactor()};
 
-    if (std::max(width, height) > Common::pastedImageBoxSize) {
-        if (width > height) {
-            height = height / width * Common::pastedImageBoxSize;
-            width = Common::pastedImageBoxSize;
-        } else {
-            width = width / height * Common::pastedImageBoxSize;
-            height = Common::pastedImageBoxSize;
-        }
-    }
+    image->setBox({0, 0, boxSize.width(), boxSize.height()});
 
-    width /= m_context->renderingContext()->zoomFactor();
-    height /= m_context->renderingContext()->zoomFactor();
-
-    image->setBox({0, 0, width, height});
     return {image};
 }
 

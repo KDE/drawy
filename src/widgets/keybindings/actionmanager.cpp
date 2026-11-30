@@ -14,6 +14,7 @@
 #include <QClipboard>
 #include <QDir>
 #include <QFileDialog>
+#include <QJsonDocument>
 #include <QMimeData>
 #include <QXmlStreamWriter>
 #include <memory>
@@ -35,6 +36,7 @@
 #include "event/event.hpp"
 #include "jobs/serializejob.hpp"
 #include "keybindmanager.hpp"
+#include "page/page.hpp"
 
 #include "canvas/canvas.hpp"
 #include "components/propertybar.hpp"
@@ -45,12 +47,16 @@
 #include "context/selectioncontext.hpp"
 #include "context/spatialcontext.hpp"
 #include "context/uicontext.hpp"
+#include "data-structures/cachegrid.hpp"
 #include "data-structures/quadtree.hpp"
 #include "debug/debugdialog.hpp"
 #include "drawy_debug.h"
+#include "item/itemcache/itemcache.hpp"
 #include "jobs/loadjobutil.hpp"
 #include "jobs/saveasjob.hpp"
 #include "mime/mimemanager.hpp"
+#include "page/page.hpp"
+#include "page/pagemanager.hpp"
 #include "serializer/pngserializer.hpp"
 #include "serializer/serializerutils.hpp"
 #include "serializer/svgserializer.hpp"
@@ -150,11 +156,31 @@ ActionManager::ActionManager(KActionCollection *actionCollection, ApplicationCon
         alignItems(ItemUtils::AlignType::AlignRight);
     })->setIcon(QIcon::fromTheme(u"align-horizontal-right"_s));
 
-    createAction(Action::LockItems, i18nc("@action", "Locks"), {}, this, &ActionManager::slotLock)->setIcon(QIcon::fromTheme(u"lock"_s));
+    createAction(Action::LockItems, i18nc("@action", "Lock"), {}, this, &ActionManager::slotLock)->setIcon(QIcon::fromTheme(u"lock"_s));
 
     createAction(Action::UnLockItem, i18nc("@action", "Unlock"), {}, this, &ActionManager::slotUnLock)->setIcon(QIcon::fromTheme(u"unlock"_s));
 
     createAction(Action::AddCustomElement, i18nc("@action", "Add to Library"), {}, this, &ActionManager::slotAddCustomElement);
+
+    createAction(Action::NewPage,
+                 i18nc("@action", "Create New Page"),
+                 {QKeySequence(QKeyCombination(Qt::CTRL | Qt::SHIFT, Qt::Key_N))},
+                 this,
+                 &ActionManager::slotNewPage)
+        ->setIcon(QIcon::fromTheme(u"list-add"_s));
+    createAction(Action::DeletePage, i18nc("@action", "Delete Page"), {}, this, &ActionManager::slotDeletePage)->setIcon(QIcon::fromTheme(u"list-remove"_s));
+    createAction(Action::NextPage,
+                 i18nc("@action", "Next Page"),
+                 {QKeySequence(QKeyCombination(Qt::CTRL, Qt::Key_PageDown))},
+                 this,
+                 &ActionManager::slotNextPage)
+        ->setIcon(QIcon::fromTheme(u"go-next"_s));
+    createAction(Action::PreviousPage,
+                 i18nc("@action", "Previous Page"),
+                 {QKeySequence(QKeyCombination(Qt::CTRL, Qt::Key_PageUp))},
+                 this,
+                 &ActionManager::slotPreviousPage)
+        ->setIcon(QIcon::fromTheme(u"go-previous"_s));
 
     createAction(Action::Debug, i18nc("@action", "Debug"), {}, this, &ActionManager::slotDebug);
 #if HAVE_WHATSNEWSNGSUPPORT
@@ -163,12 +189,13 @@ ActionManager::ActionManager(KActionCollection *actionCollection, ApplicationCon
     actionCollection->readSettings();
 
     // managing actions
-    const auto commandHistory = m_context->spatialContext()->commandHistory();
-    connect(commandHistory, &CommandHistory::undoRedoChanged, this, &ActionManager::slotUpdateHistoryButtons);
-    connect(commandHistory, &CommandHistory::redoTextChanged, this, [this](const QString &toolTip) {
+    const auto spatialContext = m_context->spatialContext();
+    connect(spatialContext, &SpatialContext::undoRedoChanged, this, &ActionManager::slotUpdateHistoryButtons);
+    connect(spatialContext, &SpatialContext::commandHistoryChanged, this, &ActionManager::slotUpdateHistoryButtons);
+    connect(spatialContext, &SpatialContext::redoTextChanged, this, [this](const QString &toolTip) {
         action(KStandardActions::Redo)->setToolTip(toolTip);
     });
-    connect(commandHistory, &CommandHistory::undoTextChanged, this, [this](const QString &toolTip) {
+    connect(spatialContext, &SpatialContext::undoTextChanged, this, [this](const QString &toolTip) {
         action(KStandardActions::Undo)->setToolTip(toolTip);
     });
     connect(m_context->renderingContext(), &RenderingContext::zoomFactorChanged, this, &ActionManager::slotUpdateZoomButtons);
@@ -178,6 +205,20 @@ ActionManager::ActionManager(KActionCollection *actionCollection, ApplicationCon
     connect(action(Action::SendBackward), &QAction::triggered, this, &ActionManager::slotUpdateZorderAndGroupButtons);
     connect(action(Action::BringToFront), &QAction::triggered, this, &ActionManager::slotUpdateZorderAndGroupButtons);
     connect(action(Action::SendToBack), &QAction::triggered, this, &ActionManager::slotUpdateZorderAndGroupButtons);
+
+    const auto pageManager = m_context->pageManager();
+    connect(pageManager, &PageManager::currentPageChanged, this, &ActionManager::slotUpdatePageButtons);
+    connect(pageManager, &PageManager::pageInserted, this, &ActionManager::slotUpdatePageButtons);
+    connect(pageManager, &PageManager::pageRemoved, this, &ActionManager::slotUpdatePageButtons);
+    connect(pageManager, &PageManager::pageMoved, this, &ActionManager::slotUpdatePageButtons);
+    connect(pageManager, &PageManager::pagesReset, this, &ActionManager::slotUpdatePageButtons);
+    connect(pageManager, &PageManager::pageMoved, this, [this]() {
+        m_context->setCurrentFileModified(true);
+    });
+    connect(pageManager, &PageManager::pageRenamed, this, [this]() {
+        m_context->setCurrentFileModified(true);
+    });
+    slotUpdatePageButtons();
 
     m_recentFiles->loadEntries(KConfigGroup(KSharedConfig::openConfig(), u"Recent Files"_s));
 }
@@ -254,6 +295,14 @@ QString ActionManager::actionName(Action type) const
         return u"unlock_item"_s;
     case Action::AddCustomElement:
         return u"add_custom_element"_s;
+    case Action::NewPage:
+        return u"new_page"_s;
+    case Action::DeletePage:
+        return u"delete_page"_s;
+    case Action::NextPage:
+        return u"next_page"_s;
+    case Action::PreviousPage:
+        return u"previous_page"_s;
     }
     Q_UNREACHABLE();
     return u""_s;
@@ -300,8 +349,8 @@ void ActionManager::slotLock()
         return;
     }
 
-    const QList<std::shared_ptr<Item>> &items{selectedItems.begin(), selectedItems.end()};
-    m_context->spatialContext()->commandHistory()->push(std::make_shared<LockCommand>(items, true));
+    QList<std::shared_ptr<Item>> items{selectedItems.begin(), selectedItems.end()};
+    m_context->spatialContext()->commandHistory()->push(std::make_shared<LockCommand>(std::move(items), true));
     m_context->renderingContext()->markForRender();
     m_context->renderingContext()->markForUpdate();
     m_context->selectionContext()->reset();
@@ -309,9 +358,9 @@ void ActionManager::slotLock()
 
 void ActionManager::slotUnLock()
 {
-    const QList<std::shared_ptr<Item>> items = dynamic_cast<SelectionTool &>(m_context->uiContext()->toolBar()->curTool()).getItemsUnderCursor(m_context);
+    QList<std::shared_ptr<Item>> items = dynamic_cast<SelectionTool &>(m_context->uiContext()->toolBar()->curTool()).getItemsUnderCursor(m_context);
     if (items.size() == 1 && items.at(0)->locked()) {
-        m_context->spatialContext()->commandHistory()->push(std::make_shared<LockCommand>(items, false));
+        m_context->spatialContext()->commandHistory()->push(std::make_shared<LockCommand>(std::move(items), false));
         m_context->renderingContext()->markForRender();
         m_context->renderingContext()->markForUpdate();
     }
@@ -322,9 +371,8 @@ void ActionManager::slotDebug()
     auto d = new DebugDialog;
     auto job = new SerializeJob(m_context, this);
     const SerializeJob::SerializeInfo info{
-        .offsetPos = m_context->spatialContext()->offsetPos(),
-        .zoomFactor = m_context->renderingContext()->zoomFactor(),
-        .items = m_context->spatialContext()->quadtree().getAllItems(),
+        .currentPage = m_context->pageManager()->currentPage(),
+        .pages = m_context->pageManager()->pages(),
     };
     job->setSerializeInfo(info);
     connect(job, &SerializeJob::serializeDone, this, [d](const QJsonObject &obj) {
@@ -420,8 +468,8 @@ void ActionManager::zorderMove(ItemUtils::ZorderMove move)
         return;
     }
 
-    const QList<std::shared_ptr<Item>> &items{selectedItems.begin(), selectedItems.end()};
-    m_context->spatialContext()->commandHistory()->push(std::make_shared<ZorderCommand>(items, move));
+    QList<std::shared_ptr<Item>> items{selectedItems.begin(), selectedItems.end()};
+    m_context->spatialContext()->commandHistory()->push(std::make_shared<ZorderCommand>(std::move(items), move));
     m_context->renderingContext()->markForRender();
     m_context->renderingContext()->markForUpdate();
 }
@@ -433,10 +481,10 @@ void ActionManager::alignItems(ItemUtils::AlignType alignType)
         return;
     }
 
-    const QList<std::shared_ptr<Item>> &items{selectedItems.begin(), selectedItems.end()};
-    auto alignCommand = std::make_shared<AlignItemCommand>(items, alignType);
+    QList<std::shared_ptr<Item>> items{selectedItems.begin(), selectedItems.end()};
+    auto alignCommand = std::make_shared<AlignItemCommand>(std::move(items), alignType);
     if (alignCommand->hasChanged()) {
-        m_context->spatialContext()->commandHistory()->push(std::move(alignCommand));
+        m_context->spatialContext()->commandHistory()->push(alignCommand);
         m_context->renderingContext()->markForRender();
         m_context->renderingContext()->markForUpdate();
     }
@@ -454,8 +502,8 @@ void ActionManager::groupItems()
         return;
     }
 
-    const QList<std::shared_ptr<Item>> &items{selectedItems.begin(), selectedItems.end()};
-    m_context->spatialContext()->commandHistory()->push(std::make_shared<GroupCommand>(m_context, items));
+    QList<std::shared_ptr<Item>> items{selectedItems.begin(), selectedItems.end()};
+    m_context->spatialContext()->commandHistory()->push(std::make_shared<GroupCommand>(m_context, std::move(items)));
     m_context->renderingContext()->markForRender();
     m_context->renderingContext()->markForUpdate();
 }
@@ -467,8 +515,8 @@ void ActionManager::ungroupItems()
         return;
     }
 
-    const QList<std::shared_ptr<Item>> items{selectedItems.begin(), selectedItems.end()};
-    m_context->spatialContext()->commandHistory()->push(std::make_shared<UngroupCommand>(items));
+    QList<std::shared_ptr<Item>> items{selectedItems.begin(), selectedItems.end()};
+    m_context->spatialContext()->commandHistory()->push(std::make_shared<UngroupCommand>(std::move(items)));
     m_context->renderingContext()->markForRender();
     m_context->renderingContext()->markForUpdate();
 }
@@ -478,15 +526,15 @@ void ActionManager::deleteSelection()
     auto &selectedItems{m_context->selectionContext()->selectedItems()};
     auto commandHistory{m_context->spatialContext()->commandHistory()};
 
-    const QList<std::shared_ptr<Item>> &items{selectedItems.begin(), selectedItems.end()};
-    commandHistory->push(std::make_shared<RemoveItemCommand>(items));
+    QList<std::shared_ptr<Item>> items{selectedItems.begin(), selectedItems.end()};
+    commandHistory->push(std::make_shared<RemoveItemCommand>(std::move(items)));
 
     m_context->renderingContext()->markForRender();
     m_context->renderingContext()->markForUpdate();
 
-    const QList<std::shared_ptr<Item>> &selectedItemsVector{selectedItems.begin(), selectedItems.end()};
+    QList<std::shared_ptr<Item>> selectedItemsVector{selectedItems.begin(), selectedItems.end()};
     if (!selectedItemsVector.isEmpty()) {
-        m_context->spatialContext()->commandHistory()->push(std::make_shared<DeselectCommand>(selectedItemsVector));
+        m_context->spatialContext()->commandHistory()->push(std::make_shared<DeselectCommand>(std::move(selectedItemsVector)));
     }
 }
 
@@ -494,9 +542,9 @@ void ActionManager::selectAll()
 {
     switchToTool(Tool::Type::Selection);
 
-    const auto &allItems{m_context->spatialContext()->quadtree().getAllItems(true /*exclude locked items*/)};
+    auto allItems{m_context->spatialContext()->quadtree().getAllItems(true /*exclude locked items*/)};
     if (!allItems.isEmpty()) {
-        m_context->spatialContext()->commandHistory()->push(std::make_shared<SelectCommand>(allItems));
+        m_context->spatialContext()->commandHistory()->push(std::make_shared<SelectCommand>(std::move(allItems)));
 
         m_context->renderingContext()->markForRender();
         m_context->renderingContext()->markForUpdate();
@@ -518,6 +566,9 @@ void ActionManager::newFile()
     }
 
     m_context->reset();
+    auto page = new Page(m_context);
+    page->setName(Page::defaultName(0));
+    m_context->pageManager()->setPages({page});
     m_context->renderingContext()->markForRender();
     m_context->renderingContext()->markForUpdate();
     m_context->setCurrentFileModified(false);
@@ -536,9 +587,8 @@ void ActionManager::saveAsNewFile()
     auto job = new SaveAsJob(m_context, this);
     const SaveAsJob::SaveAsInfo info{
         .filePath = fileName,
-        .offsetPos = m_context->spatialContext()->offsetPos(),
-        .zoomFactor = m_context->renderingContext()->zoomFactor(),
-        .items = m_context->spatialContext()->quadtree().getAllItems(),
+        .pages = m_context->pageManager()->pages(),
+        .currentPage = m_context->pageManager()->currentPage(),
     };
     job->setSaveAsInfo(info);
     connect(job, &SaveAsJob::saveFileDone, this, [fileName](const QJsonObject &obj) {
@@ -555,8 +605,8 @@ void ActionManager::clear()
                                            i18nc("@action", "Clear"),
                                            KStandardGuiItem::ok(),
                                            KStandardGuiItem::cancel())) {
-        const auto &allItems{m_context->spatialContext()->quadtree().getAllItems()};
-        m_context->spatialContext()->commandHistory()->push(std::make_shared<RemoveItemCommand>(allItems));
+        auto allItems{m_context->spatialContext()->quadtree().getAllItems()};
+        m_context->spatialContext()->commandHistory()->push(std::make_shared<RemoveItemCommand>(std::move(allItems)));
         m_context->renderingContext()->markForRender();
         m_context->renderingContext()->markForUpdate();
     }
@@ -587,9 +637,8 @@ void ActionManager::saveCurrentFile()
     auto job = new SaveAsJob(m_context, this);
     const SaveAsJob::SaveAsInfo info{
         .filePath = fileName,
-        .offsetPos = m_context->spatialContext()->offsetPos(),
-        .zoomFactor = m_context->renderingContext()->zoomFactor(),
-        .items = m_context->spatialContext()->quadtree().getAllItems(),
+        .pages = m_context->pageManager()->pages(),
+        .currentPage = m_context->pageManager()->currentPage(),
     };
 
     job->setSaveAsInfo(info);
@@ -672,6 +721,10 @@ void ActionManager::loadFile(const QString &fileName)
     auto job = new LoadJob(m_context, this);
     job->setFileName(fileName);
     connect(job, &LoadJob::loadDone, this, &ActionManager::slotLoadDone);
+    connect(job, &LoadJob::loadFailed, this, [this, fileName]() {
+        slotLoadFailed(fileName);
+    });
+
     job->start();
 }
 
@@ -684,7 +737,10 @@ bool ActionManager::confirmSaveAfterModification()
     }
 
     const auto fileName{m_context->currentFileName()};
-    const auto message{i18n("The document \"%1\" has been modified.\nDo you want to save your changes or discard them?", fileName)};
+    const auto message{
+        i18n("The document \"%1\" has been modified.\nDo you want "
+             "to save your changes or discard them?",
+             fileName)};
 
     const int choice = KMessageBox::questionTwoActionsCancel(m_context->parentWidget(),
                                                              message,
@@ -704,7 +760,99 @@ bool ActionManager::confirmSaveAfterModification()
     return true;
 }
 
-void ActionManager::slotLoadDone(const LoadJob::LoadInfo &info)
+void ActionManager::slotLoadFailed(const QString &fileName)
+{
+    KMessageBox::error(m_context->parentWidget(), i18n("Unable to load \"%1\".", fileName), i18nc("@title:window", "Load File"));
+}
+
+void ActionManager::slotNewPage()
+{
+    const auto pageManager = m_context->pageManager();
+    const int index{pageManager->currentPage() + 1};
+    auto page = new Page(m_context);
+    page->setName(Page::defaultName(pageManager->pages().count()));
+    pageManager->insertPage(index, page);
+    activatePage(index);
+    m_context->setCurrentFileModified(true);
+}
+
+void ActionManager::slotDeletePage()
+{
+    deletePage(m_context->pageManager()->currentPage());
+}
+
+void ActionManager::deletePage(int index)
+{
+    const auto pageManager = m_context->pageManager();
+    if (pageManager->pages().count() <= 1 || index < 0 || index >= pageManager->pages().count()) {
+        return;
+    }
+
+    const Page *page{pageManager->pages().at(index)};
+    if (page->quadtree().size() > 0) {
+        const int answer = KMessageBox::warningContinueCancel(m_context->parentWidget(),
+                                                              i18n("Do you really want to delete the page \"%1\" and its content?", page->name()),
+                                                              i18nc("@title:window", "Delete Page"),
+                                                              KStandardGuiItem::del());
+        if (answer != KMessageBox::Continue) {
+            return;
+        }
+    }
+
+    const bool isCurrentPage{index == pageManager->currentPage()};
+    if (isCurrentPage) {
+        // Selected items belong to the page which will be deleted
+        m_context->selectionContext()->reset();
+    }
+    pageManager->removePage(index);
+    if (isCurrentPage) {
+        refreshCurrentPage();
+    }
+    m_context->setCurrentFileModified(true);
+}
+
+void ActionManager::slotNextPage()
+{
+    activatePage(m_context->pageManager()->currentPage() + 1);
+}
+
+void ActionManager::slotPreviousPage()
+{
+    activatePage(m_context->pageManager()->currentPage() - 1);
+}
+
+void ActionManager::activatePage(int index)
+{
+    const auto pageManager = m_context->pageManager();
+    if (index < 0 || index >= pageManager->pages().count() || index == pageManager->currentPage()) {
+        return;
+    }
+    m_context->selectionContext()->reset();
+    pageManager->setCurrentPage(index);
+    refreshCurrentPage();
+}
+
+void ActionManager::refreshCurrentPage()
+{
+    const auto renderingContext = m_context->renderingContext();
+    renderingContext->setZoomFactor(m_context->pageManager()->currentPageObject()->zoomFactor());
+    renderingContext->cacheGrid().markAllDirty();
+    renderingContext->itemCache().clear();
+    renderingContext->markForRender();
+    renderingContext->markForUpdate();
+}
+
+void ActionManager::slotUpdatePageButtons()
+{
+    const auto pageManager = m_context->pageManager();
+    const int count{static_cast<int>(pageManager->pages().count())};
+    const int current{pageManager->currentPage()};
+    action(Action::PreviousPage)->setEnabled(current > 0);
+    action(Action::NextPage)->setEnabled(current >= 0 && current < count - 1);
+    action(Action::DeletePage)->setEnabled(count > 1);
+}
+
+void ActionManager::slotLoadDone(const LoadJobUtil::DeserializeInfo &info)
 {
     LoadJobUtil::loadFile(m_context, info);
 }

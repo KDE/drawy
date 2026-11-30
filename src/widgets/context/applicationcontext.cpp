@@ -4,12 +4,13 @@
 
 #include "applicationcontext.hpp"
 
-#include "command/commandhistory.hpp"
 #include "common/constants.hpp"
 #include "common/utils/freehand.hpp"
 #include "coordinatetransformer.hpp"
 #include "drawy_debug.h"
 #include "mime/mimemanager.hpp"
+#include "page/page.hpp"
+#include "page/pagemanager.hpp"
 #include "renderingcontext.hpp"
 #include "selectioncontext.hpp"
 #include "spatialcontext.hpp"
@@ -24,10 +25,15 @@ ApplicationContext::ApplicationContext(QWidget *parent)
     , m_uiContext(new UIContext(this))
     , m_selectionContext(new SelectionContext(this))
     , m_mimeManager(new MimeManager(this))
+    , m_pageManager(new PageManager(this))
 {
+    connect(m_pageManager, &PageManager::currentPageChanged, m_spatialContext, &SpatialContext::updateCommandHistoryConnections);
+    auto page = new Page(this);
+    page->setName(Page::defaultName(0));
+    m_pageManager->insertPage(0, page);
     m_spatialContext->coordinateTransformer().setCoordinateTransformer();
 
-    connect(m_spatialContext->commandHistory(), &CommandHistory::undoRedoChanged, this, [this]() -> void {
+    connect(m_spatialContext, &SpatialContext::undoRedoChanged, this, [this]() -> void {
         setCurrentFileModified(true);
     });
 
@@ -44,6 +50,11 @@ ApplicationContext::~ApplicationContext()
 QString ApplicationContext::unsavedFileName() const
 {
     return i18nc("Default unsaved file name", "Untitled");
+}
+
+PageManager *ApplicationContext::pageManager() const
+{
+    return m_pageManager;
 }
 
 QString ApplicationContext::currentFileName() const

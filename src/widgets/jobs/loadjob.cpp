@@ -7,7 +7,10 @@
 #include "common/utils/compression.hpp"
 #include "context/applicationcontext.hpp"
 #include "drawy_debug.h"
+#include "jobs/deserializejob.hpp"
 #include <QFile>
+#include <QJsonDocument>
+#include <QJsonObject>
 LoadJob::LoadJob(ApplicationContext *context, QObject *parent)
     : QObject{parent}
     , mApplicationContext(context)
@@ -25,6 +28,7 @@ void LoadJob::start()
 {
     if (!canStart()) {
         qCWarning(DRAWY_LOG) << "File path is not defined";
+        Q_EMIT loadFailed();
         deleteLater();
         return;
     }
@@ -32,6 +36,7 @@ void LoadJob::start()
     QFile file(mFileName);
     if (!file.open(QIODevice::ReadOnly)) {
         qCWarning(DRAWY_LOG) << "Failed to open file:" << file.errorString();
+        Q_EMIT loadFailed();
         deleteLater();
         return;
     }
@@ -44,6 +49,7 @@ void LoadJob::start()
     const QJsonDocument doc = QJsonDocument::fromJson(byteArray, &parseError);
     if (doc.isNull() || !doc.isObject()) {
         qCWarning(DRAWY_LOG) << "JSON parse failed:" << parseError.errorString() << "offset:" << parseError.offset;
+        Q_EMIT loadFailed();
         deleteLater();
         return;
     }
@@ -52,19 +58,20 @@ void LoadJob::start()
     auto job = new DeserializeJob(this);
     job->setJsonObject(docObj);
     connect(job, &DeserializeJob::deserializeDone, this, &LoadJob::slotDeserializeDone);
+    connect(job, &DeserializeJob::deserializeFailed, this, &LoadJob::slotDeserializeFailed);
 
     job->start();
 }
 
-void LoadJob::slotDeserializeDone(const DeserializeJob::DeserializeInfo &info)
+void LoadJob::slotDeserializeFailed()
 {
-    const LoadJob::LoadInfo loadInfo{
-        .offsetPos = info.offsetPos,
-        .zoomFactor = info.zoomFactor,
-        .items = info.items,
-    };
+    Q_EMIT loadFailed();
+    deleteLater();
+}
 
-    Q_EMIT loadDone(loadInfo);
+void LoadJob::slotDeserializeDone(const LoadJobUtil::DeserializeInfo &info)
+{
+    Q_EMIT loadDone(info);
 
     if (!mIsAutoSave) {
         if (mApplicationContext) {

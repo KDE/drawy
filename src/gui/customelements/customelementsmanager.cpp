@@ -8,11 +8,11 @@
 #include "customelements/customelementsmodel.hpp"
 #include "customelements/customelementsutils.hpp"
 #include "drawy_gui_debug.h"
-#include "item/item.hpp"
 #include <QFile>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
+#include <utility>
 using namespace Qt::Literals::StringLiterals;
 CustomElementsManager::CustomElementsManager(QObject *parent)
     : QObject{parent}
@@ -55,7 +55,7 @@ void CustomElementsManager::loadCustomElements()
             CustomElement e;
             e.load(r.toObject());
             if (e.isValid()) {
-                customElements.append(e);
+                customElements.append(std::move(e));
             }
         }
         mCustomElementsModel->setCustomElements(customElements);
@@ -65,7 +65,7 @@ void CustomElementsManager::loadCustomElements()
 void CustomElementsManager::saveCustomElements(const QString &fileName)
 {
     QJsonObject obj;
-    obj["version"_L1] = QString::number(1);
+    obj["version"_L1] = 1;
     QJsonArray elementsObj;
     for (const auto &element : mCustomElementsModel->customElements()) {
         elementsObj.append(element.save());

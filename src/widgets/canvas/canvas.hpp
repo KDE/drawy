@@ -4,6 +4,7 @@
 
 #pragma once
 
+#include <QNativeGestureEvent>
 #include <QPainter>
 #include <QWidget>
 
@@ -46,6 +47,7 @@ Q_SIGNALS:
     void inputMethodQueryInvoked(Qt::InputMethodQuery query, QVariant *value) const;
     void tablet(QTabletEvent *event);
     void wheel(QWheelEvent *event);
+    void nativeGesture(QNativeGestureEvent *event);
     void resizeEventCalled();
     void leave(QEvent *event);
     void dragEnter(QDragEnterEvent *event);
@@ -56,6 +58,7 @@ Q_SIGNALS:
 protected:
     void paintEvent(QPaintEvent *event) override;
     void resizeEvent(QResizeEvent *event) override;
+    void showEvent(QShowEvent *event) override;
     void mousePressEvent(QMouseEvent *event) override;
     void mouseMoveEvent(QMouseEvent *event) override;
     void mouseReleaseEvent(QMouseEvent *event) override;

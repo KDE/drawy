@@ -6,9 +6,11 @@
 
 #include <QResizeEvent>
 #include <QScreen>
+#include <QShowEvent>
 
 Canvas::Canvas(QWidget *parent)
     : QWidget{parent}
+    , m_scale{devicePixelRatioF()}
     , m_maxSize(m_sizeHint)
 {
     m_sizeHint = screen()->size() * m_scale;
@@ -122,12 +124,21 @@ void Canvas::paintEvent([[maybe_unused]] QPaintEvent *event)
 
 void Canvas::resizeEvent(QResizeEvent *event)
 {
-    Q_EMIT resizeEventCalled();
-
     setScale(devicePixelRatioF());
     resize();
 
+    Q_EMIT resizeEventCalled();
+
     QWidget::resizeEvent(event);
+}
+
+void Canvas::showEvent(QShowEvent *event)
+{
+    QWidget::showEvent(event);
+    if (m_scale != devicePixelRatioF()) {
+        setScale(devicePixelRatioF());
+        Q_EMIT resizeEventCalled();
+    }
 }
 
 void Canvas::mousePressEvent(QMouseEvent *event)
@@ -220,11 +231,22 @@ void Canvas::dropEvent(QDropEvent *event)
 
 bool Canvas::event(QEvent *event)
 {
+    if (event->type() == QEvent::NativeGesture) {
+        auto *gestureEvent = static_cast<QNativeGestureEvent *>(event);
+        Q_EMIT nativeGesture(gestureEvent);
+        return true;
+    }
+
     if (event->type() == QEvent::KeyPress) {
         QKeyEvent *ev = dynamic_cast<QKeyEvent *>(event);
         if (ev && ((ev->key() == Qt::Key_Tab) || (ev->key() == Qt::Key_Backtab))) {
             Q_EMIT keyPressed(ev);
             return true;
+        }
+    } else if (event->type() == QEvent::DevicePixelRatioChange || event->type() == QEvent::ScreenChangeInternal) {
+        if (m_scale != devicePixelRatioF()) {
+            setScale(devicePixelRatioF());
+            Q_EMIT resizeEventCalled();
         }
     }
     return QWidget::event(event);
@@ -272,7 +294,7 @@ QPixmap Canvas::canvasPixmap() const
 
 QPixmap Canvas::overlayPixmap() const
 {
-    return QPixmap{*m_canvas};
+    return QPixmap{*m_overlay};
 }
 
 #include "moc_canvas.cpp"

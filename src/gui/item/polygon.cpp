@@ -111,11 +111,6 @@ void PolygonItem::deserialize(const QJsonObject &obj)
     deserializer.deserialize(obj);
 }
 
-bool PolygonItem::operator==(const PolygonItem &other) const
-{
-    return m_start == other.start() && m_end == other.end() && Item::operator==(other);
-}
-
 void PolygonItem::commitTransformation()
 {
     const auto [scaleX, scaleY]{Common::Utils::Math::extractScale(m_transform)};
@@ -133,7 +128,8 @@ QList<Property::Type> PolygonItem::propertyTypes() const
     QList<Property::Type> result;
 
     for (auto &[formType, _] : m_properties) {
-        // only show the background color property if the background style is not None
+        // only show the background color property if the background style is not
+        // None
         if (formType == Property::Type::BackgroundColor
             && ItemUtils::convertBackgroundTypeStringToEnum(property(Property::Type::BackgroundStyle).value<QString>()) == Item::BackgroundType::None) {
             continue;

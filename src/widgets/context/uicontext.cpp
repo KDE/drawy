@@ -6,7 +6,6 @@
 
 #include "applicationcontext.hpp"
 #include "canvas/canvas.hpp"
-#include "command/commandhistory.hpp"
 #include "common/constants.hpp"
 #include "common/renderitems.hpp"
 #include "common/utils/spellcheckhighlighter.hpp"
@@ -87,7 +86,7 @@ void UIContext::initializeUIContext()
             m_topWidgets->initialize();
         }
     });
-    m_bottomLeftWidgets = new BottomLeftWidgets(m_actionManager, m_applicationContext->parentWidget());
+    m_bottomLeftWidgets = new BottomLeftWidgets(m_actionManager, m_applicationContext->pageManager(), m_applicationContext->parentWidget());
     connect(m_bottomLeftWidgets, &BottomLeftWidgets::resetZoom, this, [this]() {
         m_applicationContext->renderingContext()->updateZoomFactor(1);
     });
@@ -100,7 +99,7 @@ void UIContext::initializeUIContext()
     connect(m_propertyManager, &PropertyManager::propertyUpdated, m_applicationContext->selectionContext(), &SelectionContext::updatePropertyOfSelectedItems);
     connect(m_propertyManager, &PropertyManager::propertyUpdated, m_propertyBar, &PropertyBar::updateToolProperties);
     connect(m_applicationContext->selectionContext(), &SelectionContext::selectionUpdated, m_propertyBar, &PropertyBar::updateToolProperties);
-    connect(m_applicationContext->spatialContext()->commandHistory(), &CommandHistory::undoRedoChanged, m_propertyBar, &PropertyBar::updateToolProperties);
+    connect(m_applicationContext->spatialContext(), &SpatialContext::undoRedoChanged, m_propertyBar, &PropertyBar::updateToolProperties);
     connect(m_applicationContext->renderingContext()->canvas(), &Canvas::customContextMenuRequested, this, &UIContext::showContextMenu);
 
     connect(this, &UIContext::themeChanged, &IconManager::instance(), &IconManager::slotUpdateIcons);
@@ -268,7 +267,10 @@ void UIContext::showContextMenu() const
     }
 
     if (hasSelection) {
-        auto reorderMenu = new QMenu(i18nc("Title of a submenu inside the context menu which allows users to reorder items", "Reorder"));
+        auto reorderMenu = new QMenu(i18nc("Title of a submenu inside the context menu which "
+                                           "allows users to reorder items",
+                                           "Reorder"),
+                                     menu);
 
         reorderMenu->addAction(actionManager()->action(ActionManager::Action::BringToFront));
         reorderMenu->addAction(actionManager()->action(ActionManager::Action::BringForward));
@@ -278,7 +280,7 @@ void UIContext::showContextMenu() const
         menu->addMenu(reorderMenu);
 
         if (hasSelectedItems) {
-            auto alignmentMenu = new QMenu(i18nc("Title of a submenu inside the context menu which allows users to align items", "Align"));
+            auto alignmentMenu = new QMenu(i18nc("Title of a submenu inside the context menu which allows users to align items", "Align"), menu);
 
             alignmentMenu->addAction(actionManager()->action(ActionManager::Action::AlignTop));
             alignmentMenu->addAction(actionManager()->action(ActionManager::Action::AlignVerticalCenter));

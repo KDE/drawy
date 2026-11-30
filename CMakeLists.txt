@@ -4,7 +4,7 @@
 
 cmake_minimum_required(VERSION 3.27)
 
-set(DRAWY_VERSION "1.0.42")
+set(DRAWY_VERSION "1.0.43")
 project(drawy VERSION ${DRAWY_VERSION})
 
 set(DRAWY_LIB_VERSION "${DRAWY_VERSION}")
@@ -36,7 +36,7 @@ find_package(SharedMimeInfo ${SharedMimeInfo_MINIMUM_VERSION} REQUIRED)
 
 kde_enable_exceptions()
 
-ecm_set_disabled_deprecation_versions(QT 6.12.0  KF 6.29.0)
+ecm_set_disabled_deprecation_versions(QT 6.12.0  KF 6.30.0)
 
 # Find Qt6
 find_package(Qt6 ${QT_REQUIRED_VERSION} REQUIRED COMPONENTS Widgets)
@@ -224,7 +224,9 @@ if(WARNINGS_AS_ERRORS)
 endif()
 
 add_definitions(-DQT_NO_CONTEXTLESS_CONNECT)
-
+if(KF6_VERSION VERSION_GREATER_EQUAL "6.33.0")
+    add_definitions(-DQT_LEAN_HEADERS=2)
+endif()
 add_subdirectory(src)
 
 ecm_qt_install_logging_categories(
@@ -233,7 +235,6 @@ ecm_qt_install_logging_categories(
     DESTINATION ${KDE_INSTALL_LOGGINGCATEGORIESDIR}
 )
 
-update_xdg_mimetypes(${KDE_INSTALL_MIMEDIR})
 ki18n_install(po)
 if(KF6DocTools_FOUND)
     kdoctools_install(po)

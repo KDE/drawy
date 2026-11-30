@@ -3,9 +3,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-10 00:42+0000\n"
-"PO-Revision-Date: 2026-08-10 14:11+0200\n"
-"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
+"POT-Creation-Date: 2026-11-30 00:57+0000\n"
+"PO-Revision-Date: 2026-11-02 12:28+0100\n"
+"Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Lokalize 25.04.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -25,63 +25,63 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "freekdekruijf@kde.nl"
 
-#: apps/main.cpp:43 widgets/context/aboutdata.cpp:17
+#: apps/main.cpp:45 widgets/context/aboutdata.cpp:19
 #, kde-format
 msgctxt "Copyright text, keep the © symbol and the en dash for the year range"
 msgid "© 2025–%1 Drawy authors"
 msgstr "(c) 2025-%1 auteurs van Drawy"
 
-#: apps/main.cpp:49
+#: apps/main.cpp:51
 #, kde-format
 msgctxt "@info:credit"
 msgid "Prayag Jain"
 msgstr "Prayag Jain"
 
-#: apps/main.cpp:49
+#: apps/main.cpp:51
 #, kde-format
 msgid "Maintainer"
 msgstr "Onderhouder"
 
-#: apps/main.cpp:50
+#: apps/main.cpp:52
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Laurent Montel"
 
-#: apps/main.cpp:50
+#: apps/main.cpp:52
 #, kde-format
 msgid "Developer"
 msgstr "Ontwikkelaar"
 
-#: apps/main.cpp:51
+#: apps/main.cpp:53
 #, kde-format
 msgctxt "@info:credit"
 msgid "Abdelhadi Wael"
 msgstr "Abdelhadi Wael"
 
-#: apps/main.cpp:51
+#: apps/main.cpp:53
 #, kde-format
 msgid "GSoc 2026 developper (Improve text component)"
 msgstr "GSoc 2026 ontwikkelaar (verbeter tekstcomponent)"
 
-#: apps/main.cpp:52
+#: apps/main.cpp:54
 #, kde-format
 msgctxt "@info:credit"
 msgid "Nikolay Kochulin"
 msgstr "Nikolay Kochulin"
 
-#: apps/main.cpp:52
+#: apps/main.cpp:54
 #, kde-format
 msgid "Bug Fixing. Import/Export Files"
 msgstr "Reparatie van fouten. Importeren/Exporteren van bestanden"
 
-#: apps/main.cpp:62
+#: apps/main.cpp:64
 #, kde-format
 msgctxt "@info:shell"
 msgid "An optional argument 'file' "
 msgstr "Een optioneel argument 'bestand' "
 
-#: apps/main.cpp:63
+#: apps/main.cpp:65
 #, kde-format
 msgid "Your handy, infinite brainstorming tool!"
 msgstr "Uw handige, oneindige hulpmiddel voor brainstormen!"
@@ -177,13 +177,13 @@ msgstr "Stijl van lijst wijzigen"
 msgid "Basic Shapes"
 msgstr "Basis vormen"
 
-#: plugins/basicshapes/triangle/triangle.cpp:88
+#: plugins/basicshapes/triangle/triangle.cpp:83
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Triangle"
 msgstr "Driehoek"
 
-#: plugins/basicshapes/xbox/xbox.cpp:76
+#: plugins/basicshapes/xbox/xbox.cpp:71
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "X Box"
@@ -263,23 +263,36 @@ msgstr "Selecteer object"
 msgid "Ungroup Objects"
 msgstr "Groepering van objecten opheffen"
 
-#: widgets/components/bottomleftwidgets.cpp:40
+#: widgets/components/bottomleftwidgets.cpp:49
+#: widgets/components/bottomleftwidgets.cpp:65
+#, kde-format
+msgctxt "@label, percent value"
+msgid "%1%"
+msgstr "%1%"
+
+#: widgets/components/bottomleftwidgets.cpp:51
 #, kde-format
 msgctxt "@label, percent text"
 msgid "100%"
 msgstr "100%"
 
-#: widgets/components/bottomleftwidgets.cpp:41
+#: widgets/components/bottomleftwidgets.cpp:53
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Reset Zoom"
 msgstr "Zoom resetten"
 
-#: widgets/components/bottomleftwidgets.cpp:52
+#: widgets/components/bottomleftwidgets.cpp:89
 #, kde-format
-msgctxt "@label, percent value"
-msgid "%1%"
-msgstr "%1%"
+msgctxt "@info:tooltip"
+msgid "Manage Pages"
+msgstr "Pagina's beheren"
+
+#: widgets/components/bottomleftwidgets.cpp:135
+#, kde-format
+msgctxt "@action:button page name"
+msgid "%1"
+msgstr "%1"
 
 #: widgets/components/toolbar.cpp:63
 #, kde-format
@@ -287,7 +300,7 @@ msgctxt "@action:button"
 msgid "Image"
 msgstr "Afbeelding"
 
-#: widgets/components/toolbuttonselectplugin.cpp:65
+#: widgets/components/toolbuttonselectplugin.cpp:64
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "More Tools"
@@ -309,73 +322,73 @@ msgstr "Drawy"
 msgid "Your handy, infinite  brainstorming tool!"
 msgstr "Uw handige, oneindige hulpmiddel voor brainstormen!"
 
-#: widgets/context/applicationcontext.cpp:46
+#: widgets/context/applicationcontext.cpp:52
 #, kde-format
 msgctxt "Default unsaved file name"
 msgid "Untitled"
 msgstr "Naamloos"
 
-#: widgets/context/uicontext.cpp:71
+#: widgets/context/uicontext.cpp:70
 #, kde-format
 msgctxt "@action:button"
 msgid "Selection"
 msgstr "Selectie"
 
-#: widgets/context/uicontext.cpp:72
+#: widgets/context/uicontext.cpp:71
 #, kde-format
 msgctxt "@action:button"
 msgid "Free Form"
 msgstr "Vrije vorm"
 
-#: widgets/context/uicontext.cpp:73
+#: widgets/context/uicontext.cpp:72
 #, kde-format
 msgctxt "@action:button"
 msgid "Rectangle"
 msgstr "Rechthoek"
 
-#: widgets/context/uicontext.cpp:74
+#: widgets/context/uicontext.cpp:73
 #, kde-format
 msgctxt "@action:button"
 msgid "Diamond"
 msgstr "Ruit"
 
-#: widgets/context/uicontext.cpp:75
+#: widgets/context/uicontext.cpp:74
 #, kde-format
 msgctxt "@action:button"
 msgid "Ellipse"
 msgstr "Ellips"
 
-#: widgets/context/uicontext.cpp:76
+#: widgets/context/uicontext.cpp:75
 #, kde-format
 msgctxt "@action:button"
 msgid "Arrow"
 msgstr "Pijl"
 
-#: widgets/context/uicontext.cpp:77
+#: widgets/context/uicontext.cpp:76
 #, kde-format
 msgctxt "@action:button"
 msgid "Line"
 msgstr "Lijn"
 
-#: widgets/context/uicontext.cpp:78
+#: widgets/context/uicontext.cpp:77
 #, kde-format
 msgctxt "@action:button"
 msgid "Eraser"
 msgstr "Gum"
 
-#: widgets/context/uicontext.cpp:79
+#: widgets/context/uicontext.cpp:78
 #, kde-format
 msgctxt "@action:button"
 msgid "Text"
 msgstr "Tekst"
 
-#: widgets/context/uicontext.cpp:80
+#: widgets/context/uicontext.cpp:79
 #, kde-format
 msgctxt "@action:button"
 msgid "Move"
 msgstr "Verplaatsen"
 
-#: widgets/context/uicontext.cpp:271
+#: widgets/context/uicontext.cpp:272
 #, kde-format
 msgctxt ""
 "Title of a submenu inside the context menu which allows users to reorder "
@@ -383,29 +396,29 @@ msgctxt ""
 msgid "Reorder"
 msgstr "Opnieuw ordenen"
 
-#: widgets/context/uicontext.cpp:281
+#: widgets/context/uicontext.cpp:283
 #, kde-format
 msgctxt ""
 "Title of a submenu inside the context menu which allows users to align items"
 msgid "Align"
 msgstr "Uitlijnen"
 
-#: widgets/context/uicontext.cpp:371
+#: widgets/context/uicontext.cpp:373
 #, kde-format
 msgid "No Suggestions"
 msgstr "Geen suggesties"
 
-#: widgets/context/uicontext.cpp:376
+#: widgets/context/uicontext.cpp:378
 #, kde-format
 msgid "Add to Dictionary"
 msgstr "Aan woordenboek toevoegen"
 
-#: widgets/context/uicontext.cpp:381
+#: widgets/context/uicontext.cpp:383
 #, kde-format
 msgid "Ignore"
 msgstr "Negeren"
 
-#: widgets/dbus/managepowermanagement.cpp:30
+#: widgets/dbus/managepowermanagement.cpp:33
 #, kde-format
 msgctxt ""
 "Reason for inhibiting the screensaver activation, when the presentation mode "
@@ -545,12 +558,20 @@ msgid "Select items fully contained"
 msgstr "Selecteer volledig omsloten items"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:16
+#, fuzzy, kde-format
+#| msgctxt "@option:radio"
+#| msgid "Select items fully contained"
+msgctxt "@option:radio"
+msgid "Select items mostly contained"
+msgstr "Selecteer volledig omsloten items"
+
+#: widgets/dialog/input/selectionsettingswidget.cpp:17
 #, kde-format
 msgctxt "@option:radio"
 msgid "Select items on overlap"
 msgstr "Selecteer items op overlap"
 
-#: widgets/dialog/input/selectionsettingswidget.cpp:18
+#: widgets/dialog/input/selectionsettingswidget.cpp:19
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only items completely inside the selection box will be selected"
@@ -558,7 +579,17 @@ msgstr ""
 "Alleen items die zich volledig binnen het selectiekader bevinden, worden "
 "geselecteerd."
 
-#: widgets/dialog/input/selectionsettingswidget.cpp:19
+#: widgets/dialog/input/selectionsettingswidget.cpp:20
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Only items completely inside the selection box will be selected"
+msgctxt "@info:tooltip"
+msgid "Items mostly in the selection box will be selected"
+msgstr ""
+"Alleen items die zich volledig binnen het selectiekader bevinden, worden "
+"geselecteerd."
+
+#: widgets/dialog/input/selectionsettingswidget.cpp:21
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Any item touching the selection box will be selected"
@@ -594,250 +625,279 @@ msgstr ""
 "Geeft een overzicht van de beschikbare opties voor terugkoppeling van "
 "gebruikers"
 
-#: widgets/keybindings/actionmanager.cpp:87
-#: widgets/keybindings/actionmanager.cpp:92
+#: widgets/jobs/deserializejob.cpp:87
+#, kde-format
+msgid "Page 1"
+msgstr "Pagina 1"
+
+#: widgets/keybindings/actionmanager.cpp:93
+#: widgets/keybindings/actionmanager.cpp:98
 #, kde-format
 msgctxt "@action"
 msgid "Export as Image"
 msgstr "Exporteren als afbeelding"
 
-#: widgets/keybindings/actionmanager.cpp:94
+#: widgets/keybindings/actionmanager.cpp:100
 #, kde-format
 msgctxt "@action"
 msgid "Group Items"
 msgstr "Items groeperen"
 
-#: widgets/keybindings/actionmanager.cpp:97
+#: widgets/keybindings/actionmanager.cpp:103
 #, kde-format
 msgctxt "@action"
 msgid "Ungroup Items"
 msgstr "Groeperen van items ongedaan maken"
 
-#: widgets/keybindings/actionmanager.cpp:102
+#: widgets/keybindings/actionmanager.cpp:108
 #, kde-format
 msgctxt "@action"
 msgid "Delete"
 msgstr "Verwijderen"
 
-#: widgets/keybindings/actionmanager.cpp:104
+#: widgets/keybindings/actionmanager.cpp:110
 #, kde-format
 msgctxt "@action"
 msgid "Clear Canvas"
 msgstr "Werkveld wissen"
 
-#: widgets/keybindings/actionmanager.cpp:107
+#: widgets/keybindings/actionmanager.cpp:113
 #, kde-format
 msgctxt "@action"
 msgid "Freeform Tool"
 msgstr "Hulpmiddel voor vrije vorm"
 
-#: widgets/keybindings/actionmanager.cpp:110
+#: widgets/keybindings/actionmanager.cpp:116
 #, kde-format
 msgctxt "@action"
 msgid "Eraser Tool"
 msgstr "Hulpmiddel voor gum"
 
-#: widgets/keybindings/actionmanager.cpp:111
+#: widgets/keybindings/actionmanager.cpp:117
 #, kde-format
 msgctxt "@action"
 msgid "Selection Tool"
 msgstr "Selectiehulpmiddel"
 
-#: widgets/keybindings/actionmanager.cpp:112
+#: widgets/keybindings/actionmanager.cpp:118
 #, kde-format
 msgctxt "@action"
 msgid "Rectangle Tool"
 msgstr "Hulpmiddel voor rechthoek"
 
-#: widgets/keybindings/actionmanager.cpp:113
+#: widgets/keybindings/actionmanager.cpp:119
 #, kde-format
 msgctxt "@action"
 msgid "Ellipse Tool"
 msgstr "Gereedschap voor ellips"
 
-#: widgets/keybindings/actionmanager.cpp:114
+#: widgets/keybindings/actionmanager.cpp:120
 #, kde-format
 msgctxt "@action"
 msgid "Line Tool"
 msgstr "Lijnhulpmiddel"
 
-#: widgets/keybindings/actionmanager.cpp:115
+#: widgets/keybindings/actionmanager.cpp:121
 #, kde-format
 msgctxt "@action"
 msgid "Text Tool"
 msgstr "Hulpmiddel voor tekst"
 
-#: widgets/keybindings/actionmanager.cpp:116
+#: widgets/keybindings/actionmanager.cpp:122
 #, kde-format
 msgctxt "@action"
 msgid "Arrow Tool"
 msgstr "Hulpmiddel voor pijl"
 
-#: widgets/keybindings/actionmanager.cpp:117
+#: widgets/keybindings/actionmanager.cpp:123
 #, kde-format
 msgctxt "@action"
 msgid "Move Tool"
 msgstr "Hulpmiddel voor verplaatsen"
 
-#: widgets/keybindings/actionmanager.cpp:118
+#: widgets/keybindings/actionmanager.cpp:124
 #, kde-format
 msgctxt "@action"
 msgid "Image Tool"
 msgstr "Hulpmiddel voor afbeelding"
 
-#: widgets/keybindings/actionmanager.cpp:119
+#: widgets/keybindings/actionmanager.cpp:125
 #, kde-format
 msgctxt "@action"
 msgid "Diamond Tool"
 msgstr "Hulpmiddel voor ruit"
 
-#: widgets/keybindings/actionmanager.cpp:121
+#: widgets/keybindings/actionmanager.cpp:127
 #, kde-format
 msgctxt "@action"
 msgid "Send To Back"
 msgstr "Naar achtergrond brengen"
 
-#: widgets/keybindings/actionmanager.cpp:124
+#: widgets/keybindings/actionmanager.cpp:130
 #, kde-format
 msgctxt "@action"
 msgid "Send Backward"
 msgstr "Achterwaarts zenden"
 
-#: widgets/keybindings/actionmanager.cpp:127
+#: widgets/keybindings/actionmanager.cpp:133
 #, kde-format
 msgctxt "@action"
 msgid "Bring Forward"
 msgstr "Voorwaarts brengen"
 
-#: widgets/keybindings/actionmanager.cpp:130
+#: widgets/keybindings/actionmanager.cpp:136
 #, kde-format
 msgctxt "@action"
 msgid "Bring To Front"
 msgstr "Naar voorgrond brengen"
 
-#: widgets/keybindings/actionmanager.cpp:134
+#: widgets/keybindings/actionmanager.cpp:140
 #, kde-format
 msgctxt "@action"
 msgid "Align Top"
 msgstr "Boven uitlijnen"
 
-#: widgets/keybindings/actionmanager.cpp:137
+#: widgets/keybindings/actionmanager.cpp:143
 #, kde-format
 msgctxt "@action"
 msgid "Center Vertically"
 msgstr "Verticaal centreren"
 
-#: widgets/keybindings/actionmanager.cpp:140
+#: widgets/keybindings/actionmanager.cpp:146
 #, kde-format
 msgctxt "@action"
 msgid "Align Bottom"
 msgstr "Onder uitlijnen"
 
-#: widgets/keybindings/actionmanager.cpp:143
+#: widgets/keybindings/actionmanager.cpp:149
 #, kde-format
 msgctxt "@action"
 msgid "Align Left"
 msgstr "Links uitlijnen"
 
-#: widgets/keybindings/actionmanager.cpp:146
+#: widgets/keybindings/actionmanager.cpp:152
 #, kde-format
 msgctxt "@action"
 msgid "Center Horizontally"
 msgstr "Horizontaal centreren"
 
-#: widgets/keybindings/actionmanager.cpp:149
+#: widgets/keybindings/actionmanager.cpp:155
 #, kde-format
 msgctxt "@action"
 msgid "Align Right"
 msgstr "Rechts uitlijnen"
 
-#: widgets/keybindings/actionmanager.cpp:153
+#: widgets/keybindings/actionmanager.cpp:159
 #, kde-format
 msgctxt "@action"
-msgid "Locks"
-msgstr "Vergrendelingen"
+msgid "Lock"
+msgstr "Vergrendelen"
 
-#: widgets/keybindings/actionmanager.cpp:155
+#: widgets/keybindings/actionmanager.cpp:161
 #, kde-format
 msgctxt "@action"
 msgid "Unlock"
 msgstr "Ontgrendelen"
 
-#: widgets/keybindings/actionmanager.cpp:157
+#: widgets/keybindings/actionmanager.cpp:163
 #, kde-format
 msgctxt "@action"
 msgid "Add to Library"
 msgstr "Aan bibliotheek toevoegen"
 
-#: widgets/keybindings/actionmanager.cpp:159
+#: widgets/keybindings/actionmanager.cpp:166
+#, kde-format
+msgctxt "@action"
+msgid "Create New Page"
+msgstr "Nieuwe pagina aanmaken"
+
+#: widgets/keybindings/actionmanager.cpp:171 widgets/page/pageslistview.cpp:154
+#, kde-format
+msgctxt "@action"
+msgid "Delete Page"
+msgstr "Pagina verwijderen"
+
+#: widgets/keybindings/actionmanager.cpp:173
+#, kde-format
+msgctxt "@action"
+msgid "Next Page"
+msgstr "Volgende pagina"
+
+#: widgets/keybindings/actionmanager.cpp:179
+#, kde-format
+msgctxt "@action"
+msgid "Previous Page"
+msgstr "Vorige pagina"
+
+#: widgets/keybindings/actionmanager.cpp:185
 #, kde-format
 msgctxt "@action"
 msgid "Debug"
 msgstr "Debuggen"
 
-#: widgets/keybindings/actionmanager.cpp:161
+#: widgets/keybindings/actionmanager.cpp:187
 #, kde-format
 msgctxt "@action"
 msgid "What's new"
 msgstr "Wat is nieuw"
 
-#: widgets/keybindings/actionmanager.cpp:529
+#: widgets/keybindings/actionmanager.cpp:580
 #, kde-format
 msgid "Untitled.%1"
 msgstr "Naamloos.%1"
 
-#: widgets/keybindings/actionmanager.cpp:531
-#: widgets/keybindings/actionmanager.cpp:609
+#: widgets/keybindings/actionmanager.cpp:582
+#: widgets/keybindings/actionmanager.cpp:658
 #, kde-format
 msgid "Drawy (*.%1)"
 msgstr "Drawy (*.%1)"
 
-#: widgets/keybindings/actionmanager.cpp:532
+#: widgets/keybindings/actionmanager.cpp:583
 #, kde-format
 msgctxt "@title:window"
 msgid "Save File"
 msgstr "Bestand opslaan"
 
-#: widgets/keybindings/actionmanager.cpp:554
+#: widgets/keybindings/actionmanager.cpp:604
 #, kde-format
 msgctxt "@action"
 msgid "Do you really want to clear the canvas?"
 msgstr "Wilt u het werkveld wissen?"
 
-#: widgets/keybindings/actionmanager.cpp:555
+#: widgets/keybindings/actionmanager.cpp:605
 #, kde-format
 msgctxt "@action"
 msgid "Clear"
 msgstr "Wissen"
 
-#: widgets/keybindings/actionmanager.cpp:612
+#: widgets/keybindings/actionmanager.cpp:661
 #, kde-format
 msgctxt "@title:window"
 msgid "Open File"
 msgstr "Bestand openen"
 
-#: widgets/keybindings/actionmanager.cpp:625
+#: widgets/keybindings/actionmanager.cpp:674
 #, kde-format
 msgid "Untitled.svg"
 msgstr "Naamloze.svg"
 
-#: widgets/keybindings/actionmanager.cpp:628
+#: widgets/keybindings/actionmanager.cpp:677
 #, kde-format
 msgid "SVG (*.svg)"
 msgstr "SVG (*.svg)"
 
-#: widgets/keybindings/actionmanager.cpp:629
+#: widgets/keybindings/actionmanager.cpp:678
 #, kde-format
 msgid "PNG (*.png)"
 msgstr "PNG (*.png)"
 
-#: widgets/keybindings/actionmanager.cpp:633
+#: widgets/keybindings/actionmanager.cpp:682
 #, kde-format
 msgctxt "@title:window"
 msgid "Export to Image"
 msgstr "Exporteren naar afbeelding"
 
-#: widgets/keybindings/actionmanager.cpp:687
+#: widgets/keybindings/actionmanager.cpp:741
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
@@ -846,11 +906,57 @@ msgstr ""
 "Het document '%1' is gewijzigd.\n"
 "Wilt u de wijzigingen opslaan of verwerpen?"
 
-#: widgets/keybindings/actionmanager.cpp:691
+#: widgets/keybindings/actionmanager.cpp:747
 #, kde-format
 msgctxt "@title:window"
 msgid "Action Required"
 msgstr "Actie vereist"
+
+#: widgets/keybindings/actionmanager.cpp:765
+#, kde-format
+msgid "Unable to load \"%1\"."
+msgstr "Kon \"%1\" niet laden."
+
+#: widgets/keybindings/actionmanager.cpp:765
+#, kde-format
+msgctxt "@title:window"
+msgid "Load File"
+msgstr "Bestand laden"
+
+#: widgets/keybindings/actionmanager.cpp:794
+#, kde-format
+msgid "Do you really want to delete the page \"%1\" and its content?"
+msgstr "Wilt u werkelijk de pagina \"%1\" en zijn inhoud verwijderen?"
+
+#: widgets/keybindings/actionmanager.cpp:795
+#, kde-format
+msgctxt "@title:window"
+msgid "Delete Page"
+msgstr "Pagina verwijderen"
+
+#: widgets/page/page.cpp:43
+#, kde-format
+msgctxt "@label default page name"
+msgid "Page %1"
+msgstr "Pagina %1"
+
+#: widgets/page/pageslistview.cpp:141
+#, kde-format
+msgctxt "@action"
+msgid "Rename…"
+msgstr "Hernoemen…"
+
+#: widgets/page/pageslistview.cpp:144
+#, kde-format
+msgctxt "@action"
+msgid "Move Up"
+msgstr "Omhoog verplaatsen"
+
+#: widgets/page/pageslistview.cpp:148
+#, kde-format
+msgctxt "@action"
+msgid "Move Down"
+msgstr "Omlaag verplaatsen"
 
 #: widgets/properties/widgets/actionswidget.cpp:30
 #, kde-format
@@ -1001,31 +1107,31 @@ msgstr "Lettertypefamilie"
 msgid "Font Size"
 msgstr "Tekengrootte"
 
-#: widgets/properties/widgets/fontstylewidget.cpp:29
+#: widgets/properties/widgets/fontstylewidget.cpp:34
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Bold"
 msgstr "Vet"
 
-#: widgets/properties/widgets/fontstylewidget.cpp:38
+#: widgets/properties/widgets/fontstylewidget.cpp:43
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Italic"
 msgstr "Cursief"
 
-#: widgets/properties/widgets/fontstylewidget.cpp:47
+#: widgets/properties/widgets/fontstylewidget.cpp:52
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Underlined"
 msgstr "Onderstreept"
 
-#: widgets/properties/widgets/fontstylewidget.cpp:56
+#: widgets/properties/widgets/fontstylewidget.cpp:61
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Strikethrough"
 msgstr "Doorstrepen"
 
-#: widgets/properties/widgets/fontstylewidget.cpp:79
+#: widgets/properties/widgets/fontstylewidget.cpp:84
 #, kde-format
 msgid "Font Style"
 msgstr "Lettertypestijl"
@@ -1118,31 +1224,31 @@ msgstr "Kleur van streek"
 msgid "Thickness"
 msgstr "Dikte"
 
-#: widgets/properties/widgets/textalignmentwidget.cpp:31
+#: widgets/properties/widgets/textalignmentwidget.cpp:36
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Align Left"
 msgstr "Links uitlijnen"
 
-#: widgets/properties/widgets/textalignmentwidget.cpp:40
+#: widgets/properties/widgets/textalignmentwidget.cpp:45
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Align Center"
 msgstr "Centreren"
 
-#: widgets/properties/widgets/textalignmentwidget.cpp:49
+#: widgets/properties/widgets/textalignmentwidget.cpp:54
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Align Right"
 msgstr "Rechts uitlijnen"
 
-#: widgets/properties/widgets/textalignmentwidget.cpp:58
+#: widgets/properties/widgets/textalignmentwidget.cpp:63
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Justify"
 msgstr "Uitvullen"
 
-#: widgets/properties/widgets/textalignmentwidget.cpp:96
+#: widgets/properties/widgets/textalignmentwidget.cpp:101
 #, kde-format
 msgid "Text Alignment"
 msgstr "Uitlijning tekst"
@@ -1152,12 +1258,12 @@ msgstr "Uitlijning tekst"
 msgid "Order"
 msgstr "Volgorde"
 
-#: widgets/tools/imagetool.cpp:38
+#: widgets/tools/imagetool.cpp:39
 #, kde-format
 msgid "Image"
 msgstr "Afbeelding"
 
-#: widgets/tools/imagetool.cpp:57
+#: widgets/tools/imagetool.cpp:58
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert Image"
@@ -1168,11 +1274,19 @@ msgstr "Afbeelding invoegen"
 msgid "ctrl + click to open: %1"
 msgstr "ctrl + klik om te openen: %1"
 
-#: widgets/window/window.cpp:206
+#: widgets/window/window.cpp:207
 #, kde-format
 msgctxt "@title:window %1 is a filename"
 msgid "%1 — Drawy"
 msgstr "%1 — Drawy"
+
+#~ msgctxt "@action:button page name (index/count)"
+#~ msgid "%1 (%2/%3)"
+#~ msgstr "%1 (%2/%3)"
+
+#~ msgctxt "@label"
+#~ msgid "Pages"
+#~ msgstr "Pagina's"
 
 #~ msgctxt "@info:tooltip"
 #~ msgid "Align to Middle"
@@ -1281,14 +1395,6 @@ msgstr "%1 — Drawy"
 #~ msgctxt "ZOrderWidget|"
 #~ msgid "Move on Top"
 #~ msgstr "Naar de top verplaatsen"
-
-#~ msgctxt "ZOrderWidget|"
-#~ msgid "Move Up"
-#~ msgstr "Omhoog verplaatsen"
-
-#~ msgctxt "ZOrderWidget|"
-#~ msgid "Move Down"
-#~ msgstr "Omlaag verplaatsen"
 
 #~ msgctxt "ZOrderWidget|"
 #~ msgid "Move on Bottom"

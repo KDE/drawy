@@ -26,6 +26,7 @@
 #include "event/event.hpp"
 #include "item/arrow/arrow.hpp"
 #include "item/item.hpp"
+#include <utility>
 
 using namespace Qt::Literals::StringLiterals;
 SelectionTool::SelectionTool(ApplicationContext *context)
@@ -65,10 +66,10 @@ void SelectionTool::mousePressed(ApplicationContext *context)
         const auto &selectedItems{selectionContext->selectedItems()};
 
         if (!(event->modifiers() & Qt::ShiftModifier)) {
-            const QList<std::shared_ptr<Item>> items{selectedItems.begin(), selectedItems.end()};
+            QList<std::shared_ptr<Item>> items{selectedItems.begin(), selectedItems.end()};
 
             if (!items.empty()) {
-                commandHistory->push(std::make_shared<DeselectCommand>(items));
+                commandHistory->push(std::make_shared<DeselectCommand>(std::move(items)));
             }
         }
 
@@ -76,6 +77,7 @@ void SelectionTool::mousePressed(ApplicationContext *context)
 
         if (intersectingItems.empty()) {
             m_isSelecting = true;
+            m_dragAfterSelection = false;
         } else {
             auto &item{intersectingItems.back()};
 
@@ -86,11 +88,14 @@ void SelectionTool::mousePressed(ApplicationContext *context)
             }
 
             m_isSelecting = false;
+            m_dragAfterSelection = !(event->modifiers() & Qt::ShiftModifier);
             lockState = TransformHandler::State::Unlocked;
         }
 
         renderingContext->markForRender();
         renderingContext->markForUpdate();
+
+        renderHighlights(context);
 
         m_curHandlerState = lockState;
         return;
@@ -110,9 +115,31 @@ void SelectionTool::mouseMoved(ApplicationContext *context)
 
     m_lastMouseMoveTime = curTime;
 
-    updateCurrentHandler(context);
-
     auto uiContext{context->uiContext()};
+
+    if (m_dragAfterSelection) {
+        m_dragAfterSelection = false;
+
+        const auto originalButton = uiContext->appEvent()->button();
+        const auto curPos = uiContext->appEvent()->pos();
+        uiContext->appEvent()->setButton(Qt::LeftButton);
+        uiContext->appEvent()->setPos(m_lastPos.toPoint());
+
+        updateCurrentHandler(context);
+
+        if (m_curHandler) {
+            const auto &selectedItems{context->selectionContext()->selectedItems()};
+            const bool singleTextItem = selectedItems.size() == 1 && (*selectedItems.begin())->formType() == Item::FormType::Text;
+
+            context->selectionContext()->setShouldRenderHandles(singleTextItem);
+            m_curHandlerState = m_curHandler->mousePressed(context);
+        }
+
+        uiContext->appEvent()->setButton(originalButton);
+        uiContext->appEvent()->setPos(curPos);
+    } else {
+        updateCurrentHandler(context);
+    }
 
     renderHighlights(context);
 
@@ -139,16 +166,20 @@ void SelectionTool::mouseMoved(ApplicationContext *context)
     const QRectF selectionBox{m_lastPos, curPos};
     const QRectF worldSelectionBox{transformer.viewToWorld(selectionBox)};
 
-    const bool selectOnOverlap = DrawyGlobalConfig::self()->selectionMode() == DrawyGlobalConfig::EnumSelectionMode::Overlap;
+    const auto SelectionMode = DrawyGlobalConfig::self()->selectionMode();
 
     QList<std::shared_ptr<Item>> intersectingItems{
-        spatialContext->quadtree().queryItems(worldSelectionBox, [selectOnOverlap](const std::shared_ptr<Item> &item, const QRectF &rect) {
+        spatialContext->quadtree().queryItems(worldSelectionBox, [SelectionMode](const std::shared_ptr<Item> &item, const QRectF &rect) {
             if (item->locked()) {
                 return false;
             }
 
-            if (selectOnOverlap) {
+            if (SelectionMode == DrawyGlobalConfig::EnumSelectionMode::Overlap) {
                 return item->intersects(rect);
+            } else if (SelectionMode == DrawyGlobalConfig::EnumSelectionMode::MostlyContained) {
+                QRectF intersection = rect.intersected(item->boundingBox());
+                double threshold = DrawyGlobalConfig::self()->mostlyContainedThreshold();
+                return intersection.width() > item->boundingBox().width() * threshold && intersection.height() > item->boundingBox().height() * threshold;
             } else {
                 return rect.contains(item->boundingBox());
             }
@@ -171,6 +202,8 @@ void SelectionTool::mouseMoved(ApplicationContext *context)
 
 void SelectionTool::mouseReleased(ApplicationContext *context)
 {
+    m_dragAfterSelection = false;
+
     updateCurrentHandler(context);
 
     context->selectionContext()->setShouldRenderHandles(true);
@@ -198,7 +231,7 @@ void SelectionTool::mouseReleased(ApplicationContext *context)
             context->selectionContext()->reset();
 
             auto commandHistory{context->spatialContext()->commandHistory()};
-            commandHistory->push(std::make_shared<SelectCommand>(items));
+            commandHistory->push(std::make_shared<SelectCommand>(std::move(items)));
         }
 
         renderingContext->canvas()->setOverlayBg(Qt::transparent);
@@ -226,15 +259,20 @@ void SelectionTool::renderHighlights(ApplicationContext *context)
         auto transformer{context->spatialContext()->coordinateTransformer()};
 
         if (!intersectingItems.empty()) {
-            canvas->paintOverlay([&intersectingItems, &transformer](QPainter &painter) {
-                QPen pen{Common::selectionBorderColor};
-                pen.setStyle(Qt::DotLine);
+            const auto &item{intersectingItems.back()};
+            const auto &selectedItems{context->selectionContext()->selectedItems()};
 
-                painter.setPen(pen);
-                painter.drawPolygon(transformer.worldToView(intersectingItems.back()->displayBoundingBox()));
-            });
+            if (!selectedItems.contains(item)) {
+                canvas->paintOverlay([&item, &transformer](QPainter &painter) {
+                    QPen pen{Common::selectionBorderColor};
+                    pen.setStyle(Qt::DotLine);
 
-            m_highlightDrawn = true;
+                    painter.setPen(pen);
+                    painter.drawPolygon(transformer.worldToView(item->displayBoundingBox()));
+                });
+
+                m_highlightDrawn = true;
+            }
         }
 
         context->renderingContext()->markForUpdate();
@@ -286,7 +324,7 @@ void SelectionTool::keyPressed(ApplicationContext *context)
 
     auto event{context->uiContext()->appEvent()};
     auto commandHistory{context->spatialContext()->commandHistory()};
-    const QList<std::shared_ptr<Item>> items{selectedItems.begin(), selectedItems.end()};
+    QList<std::shared_ptr<Item>> items{selectedItems.begin(), selectedItems.end()};
 
     int delta{Common::translationDelta};
     if (event->modifiers() & Qt::ShiftModifier) {
@@ -316,7 +354,7 @@ void SelectionTool::keyPressed(ApplicationContext *context)
     }
 
     if (updated) {
-        commandHistory->push(std::make_shared<MoveItemCommand>(items, worldOriginalPos, worldFinalPos));
+        commandHistory->push(std::make_shared<MoveItemCommand>(std::move(items), worldOriginalPos, worldFinalPos));
         context->renderingContext()->markForRender();
         context->renderingContext()->markForUpdate();
     }

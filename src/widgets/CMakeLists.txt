@@ -55,8 +55,6 @@ target_sources(
         components/toolbar.hpp
         components/frame.cpp
         components/frame.hpp
-        components/clickablelabel.cpp
-        components/clickablelabel.hpp
         components/topwidgets.cpp
         components/topwidgets.hpp
         components/topleftwidgets.cpp
@@ -266,6 +264,16 @@ target_sources(
         customelementswidget/customelementslistview.cpp
         customelementswidget/customelementslistviewdelegate.hpp
         customelementswidget/customelementslistviewdelegate.cpp
+        page/page.hpp
+        page/page.cpp
+        page/pagemanager.hpp
+        page/pagemanager.cpp
+        page/pagemodel.hpp
+        page/pagemodel.cpp
+        page/pageslistview.hpp
+        page/pageslistview.cpp
+        page/pageswidget.hpp
+        page/pageswidget.cpp
 )
 
 if(USE_DBUS)
@@ -358,6 +366,10 @@ ecm_qt_declare_logging_category(libdrawywidgets HEADER drawy_powermanager_debug.
 
 ecm_qt_declare_logging_category(libdrawywidgets HEADER drawy_resize_debug.h IDENTIFIER DRAWY_RESIZE_LOG
     CATEGORY_NAME org.kde.drawy_resize DESCRIPTION "drawy (resize)" EXPORT DRAWY
+)
+
+ecm_qt_declare_logging_category(libdrawywidgets HEADER drawy_page_debug.h IDENTIFIER DRAWY_PAGE_LOG
+    CATEGORY_NAME org.kde.drawy_page DESCRIPTION "drawy (page)" EXPORT DRAWY
 )
 
 # install(FILES settings/drawyglobalconfig.kcfg DESTINATION ${KDE_INSTALL_KCFGDIR})

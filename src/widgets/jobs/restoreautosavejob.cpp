@@ -54,15 +54,21 @@ void RestoreAutoSaveJob::restoreFile()
     job->setFileName(AutoSaveJobUtil::temporaryFileName());
     job->setIsAutoSave(true);
 
-    connect(job, &LoadJob::loadDone, this, [this, lastSavedFile, lastSavedFileModified](const LoadJob::LoadInfo &info) {
+    connect(job, &LoadJob::loadDone, this, [this, lastSavedFile, lastSavedFileModified](const LoadJobUtil::DeserializeInfo &info) {
         LoadJobUtil::loadFile(m_context, info);
         if (!lastSavedFile.isEmpty()) {
             m_context->setCurrentFileName(lastSavedFile);
             m_context->setCurrentFileModified(lastSavedFileModified);
         } else {
-            // the last file was not saved which means we should mark it as modified
+            // the last file was not saved which means we should mark it as
+            // modified
             m_context->setCurrentFileModified(true);
         }
+        deleteLater();
+    });
+
+    connect(job, &LoadJob::loadFailed, this, [this]() {
+        removeAutoSaveFile();
     });
 
     job->start();

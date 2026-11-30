@@ -4,21 +4,21 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 #pragma once
-#include "item/item.hpp"
 #include "libdrawywidgets_private_export.h"
+#include <QList>
 #include <QObject>
-#include <QPointF>
+class Page;
 class QDebug;
 class QJsonObject;
 class ApplicationContext;
+class QJsonArray;
 class LIBDRAWYWIDGETS_TESTS_EXPORT SerializeJob : public QObject
 {
     Q_OBJECT
 public:
     struct SerializeInfo {
-        QPointF offsetPos{0, 0};
-        qreal zoomFactor{1.0};
-        QList<std::shared_ptr<Item>> items;
+        int currentPage = 0;
+        QList<Page *> pages;
     };
 
     explicit SerializeJob(ApplicationContext *context, QObject *parent = nullptr);
@@ -36,6 +36,7 @@ Q_SIGNALS:
 
 private:
     LIBDRAWYWIDGETS_NO_EXPORT void serializeItems();
+    [[nodiscard]] LIBDRAWYWIDGETS_NO_EXPORT QJsonArray serializePages() const;
     SerializeInfo mSerializeInfo;
     ApplicationContext *const mApplicationContext;
 };

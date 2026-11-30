@@ -19,6 +19,7 @@
 #include "item/text.hpp"
 #include <QPainter>
 #include <QRectF>
+#include <utility>
 
 using namespace Qt::StringLiterals;
 
@@ -30,13 +31,16 @@ void ResizeTransformHandler::renderHandles(ApplicationContext *context)
     }
 
     const auto viewSelectionBox{context->spatialContext()->coordinateTransformer().worldToView(context->selectionContext()->selectionBox())};
+    const auto viewRect{viewSelectionBox.boundingRect()};
+    const qreal minViewDim{std::min(viewRect.width(), viewRect.height())};
+    const qreal handleSize{minViewDim > 0.0 ? std::max(3.0, std::min(Common::selectionHandleSize, minViewDim * 0.25)) : Common::selectionHandleSize};
 
-    context->renderingContext()->canvas()->paintCanvas([viewSelectionBox, context](QPainter &painter) {
+    context->renderingContext()->canvas()->paintCanvas([viewSelectionBox, handleSize, context](QPainter &painter) {
         painter.setPen(Common::selectionBorderPen());
         painter.setBrush(context->renderingContext()->canvas()->canvasBg());
 
         for (const QPointF &point : viewSelectionBox) {
-            painter.drawRect(createHandle(point, Common::selectionHandleSize));
+            painter.drawRect(createHandle(point, handleSize));
         }
     });
 }
@@ -162,16 +166,19 @@ TransformHandler::State ResizeTransformHandler::mouseMoved(ApplicationContext *c
         const QTransform transformUpdate{invTransform * newTransform};
         const QTransform lockedTransformUpdate{invTransform * newTransformLocked};
 
-        const bool useLocked{uiContext->appEvent()->modifiers().testFlag(Qt::ShiftModifier) || selectedItems.size() > 1};
+        const bool anyItemLocksAspectRatio{std::ranges::any_of(selectedItems, [](const auto &item) {
+            return item->lockAspectRatioWhenResizing();
+        })};
+        const bool useLocked{
+            (uiContext->appEvent()->modifiers().testFlag(Qt::ShiftModifier) || !context->selectionContext()->hasSameOrientation() || anyItemLocksAspectRatio)
+            && !textWrap};
 
         QRectF dirtyRegion;
         for (const auto &item : selectedItems) {
             dirtyRegion |= item->boundingBox();
             quadtree.deleteItem(item);
 
-            const bool itemUseLocked = (useLocked || item->lockAspectRatioWhenResizing()) && !textWrap;
-
-            if (itemUseLocked) {
+            if (useLocked) {
                 item->resize(m_lastLockedTransformUpdate.inverted());
                 item->resize(lockedTransformUpdate);
                 m_aspectRatioLocked[item] = true;
@@ -223,8 +230,8 @@ TransformHandler::State ResizeTransformHandler::mouseReleased(ApplicationContext
         }
         auto commandHistory{context->spatialContext()->commandHistory()};
 
-        const QList<std::shared_ptr<Item>> items{selectedItems.begin(), selectedItems.end()};
-        commandHistory->push(std::make_shared<ResizeItemCommand>(items, m_lastTransformUpdate, m_lastLockedTransformUpdate, m_aspectRatioLocked));
+        QList<std::shared_ptr<Item>> items{selectedItems.begin(), selectedItems.end()};
+        commandHistory->push(std::make_shared<ResizeItemCommand>(std::move(items), m_lastTransformUpdate, m_lastLockedTransformUpdate, m_aspectRatioLocked));
 
         context->renderingContext()->markForRender();
         context->renderingContext()->markForUpdate();
@@ -275,7 +282,9 @@ std::tuple<qreal, qreal, QPointF> ResizeTransformHandler::topHandler(const QRect
 
 QList<ResizeTransformHandler::ResizeHandle> ResizeTransformHandler::getHandles(const QRectF selectionBox, const qreal zoom)
 {
-    const qreal handleSize{20.0 / zoom};
+    const qreal minDimension{std::min(selectionBox.width(), selectionBox.height())};
+    const qreal baseHandleSize{(20.0 * std::min(1.0, std::max(0.4, zoom))) / zoom};
+    const qreal handleSize{minDimension > 0.0 ? std::min(baseHandleSize, minDimension * 0.3) : baseHandleSize};
     const qreal handleSizeHalf{handleSize / 2.0};
 
     return {

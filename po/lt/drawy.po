@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: drawy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-10 00:42+0000\n"
-"PO-Revision-Date: 2026-07-08 13:32+0300\n"
+"POT-Creation-Date: 2026-11-30 00:57+0000\n"
+"PO-Revision-Date: 2026-11-04 16:20+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
 "Language: lt\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -29,63 +29,63 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "<>"
 
-#: apps/main.cpp:43 widgets/context/aboutdata.cpp:17
+#: apps/main.cpp:45 widgets/context/aboutdata.cpp:19
 #, kde-format
 msgctxt "Copyright text, keep the © symbol and the en dash for the year range"
 msgid "© 2025–%1 Drawy authors"
 msgstr "© 2025–%1 Drawy autoriai"
 
-#: apps/main.cpp:49
+#: apps/main.cpp:51
 #, kde-format
 msgctxt "@info:credit"
 msgid "Prayag Jain"
 msgstr "Prayag Jain"
 
-#: apps/main.cpp:49
+#: apps/main.cpp:51
 #, kde-format
 msgid "Maintainer"
 msgstr "Prižiūrėtojas"
 
-#: apps/main.cpp:50
+#: apps/main.cpp:52
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Laurent Montel"
 
-#: apps/main.cpp:50
+#: apps/main.cpp:52
 #, kde-format
 msgid "Developer"
 msgstr "Plėtotojas"
 
-#: apps/main.cpp:51
+#: apps/main.cpp:53
 #, kde-format
 msgctxt "@info:credit"
 msgid "Abdelhadi Wael"
-msgstr ""
+msgstr "Abdelhadi Wael"
 
-#: apps/main.cpp:51
+#: apps/main.cpp:53
 #, kde-format
 msgid "GSoc 2026 developper (Improve text component)"
-msgstr ""
+msgstr "GSoc 2026 plėtotojas (Patobulintas teksto komponentas)"
 
-#: apps/main.cpp:52
+#: apps/main.cpp:54
 #, kde-format
 msgctxt "@info:credit"
 msgid "Nikolay Kochulin"
-msgstr ""
+msgstr "Nikolay Kochulin"
 
-#: apps/main.cpp:52
+#: apps/main.cpp:54
 #, kde-format
 msgid "Bug Fixing. Import/Export Files"
-msgstr ""
+msgstr "Klaidų pataisymai. Failų importavimas/eksportavimas"
 
-#: apps/main.cpp:62
+#: apps/main.cpp:64
 #, kde-format
 msgctxt "@info:shell"
 msgid "An optional argument 'file' "
 msgstr "Pasirinktinis argumentas „file“ "
 
-#: apps/main.cpp:63
+#: apps/main.cpp:65
 #, kde-format
 msgid "Your handy, infinite brainstorming tool!"
 msgstr "Patogus, begalinis naujų idėjų svarstymo įrankis!"
@@ -106,10 +106,9 @@ msgid "Change Opacity"
 msgstr "Keisti nepermatomumą"
 
 #: gui/properties/property.cpp:123
-#, fuzzy, kde-format
-#| msgid "Change Font Size"
+#, kde-format
 msgid "Change Font Family"
-msgstr "Keisti šrifto dydį"
+msgstr "Keisti šriftą"
 
 #: gui/properties/property.cpp:125
 #, kde-format
@@ -117,10 +116,9 @@ msgid "Change Font Size"
 msgstr "Keisti šrifto dydį"
 
 #: gui/properties/property.cpp:127
-#, fuzzy, kde-format
-#| msgid "Change Font Size"
+#, kde-format
 msgid "Change Font Style"
-msgstr "Keisti šrifto dydį"
+msgstr "Keisti šrifto stilių"
 
 #: gui/properties/property.cpp:129
 #, kde-format
@@ -159,10 +157,9 @@ msgid "Change End Arrow Head"
 msgstr "Keisti galutinį rodyklės smaigalį"
 
 #: gui/properties/property.cpp:146
-#, fuzzy, kde-format
-#| msgid "Alignment"
+#, kde-format
 msgid "Change Text Alignment"
-msgstr "Lygiavimas"
+msgstr "Keisti teksto lygiavimą"
 
 #: gui/properties/property.cpp:148 widgets/command/zordercommand.cpp:87
 #, kde-format
@@ -175,23 +172,22 @@ msgid "Change Corner Rectangle Type"
 msgstr "Keisti stačiakampio kampų tipą"
 
 #: gui/properties/property.cpp:152
-#, fuzzy, kde-format
-#| msgid "Change Stroke Style"
+#, kde-format
 msgid "Change List Style"
-msgstr "Keisti brūkštelėjimo stilių"
+msgstr "Keisti sąrašo stilių"
 
 #: plugins/basicshapes/basicshapesplugin.cpp:31
 #, kde-format
 msgid "Basic Shapes"
 msgstr "Pagrindinės figūros"
 
-#: plugins/basicshapes/triangle/triangle.cpp:88
+#: plugins/basicshapes/triangle/triangle.cpp:83
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Triangle"
 msgstr "Trikampis"
 
-#: plugins/basicshapes/xbox/xbox.cpp:76
+#: plugins/basicshapes/xbox/xbox.cpp:71
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "X Box"
@@ -273,23 +269,36 @@ msgstr "Žymėti objektą"
 msgid "Ungroup Objects"
 msgstr "Išgrupuoti objektą"
 
-#: widgets/components/bottomleftwidgets.cpp:40
+#: widgets/components/bottomleftwidgets.cpp:49
+#: widgets/components/bottomleftwidgets.cpp:65
+#, kde-format
+msgctxt "@label, percent value"
+msgid "%1%"
+msgstr "%1%"
+
+#: widgets/components/bottomleftwidgets.cpp:51
 #, kde-format
 msgctxt "@label, percent text"
 msgid "100%"
 msgstr "100%"
 
-#: widgets/components/bottomleftwidgets.cpp:41
+#: widgets/components/bottomleftwidgets.cpp:53
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Reset Zoom"
 msgstr "Atstatyti mastelį"
 
-#: widgets/components/bottomleftwidgets.cpp:52
+#: widgets/components/bottomleftwidgets.cpp:89
 #, kde-format
-msgctxt "@label, percent value"
-msgid "%1%"
-msgstr "%1%"
+msgctxt "@info:tooltip"
+msgid "Manage Pages"
+msgstr "Tvarkyti puslapius"
+
+#: widgets/components/bottomleftwidgets.cpp:135
+#, kde-format
+msgctxt "@action:button page name"
+msgid "%1"
+msgstr "%1"
 
 #: widgets/components/toolbar.cpp:63
 #, kde-format
@@ -297,7 +306,7 @@ msgctxt "@action:button"
 msgid "Image"
 msgstr "Paveikslas"
 
-#: widgets/components/toolbuttonselectplugin.cpp:65
+#: widgets/components/toolbuttonselectplugin.cpp:64
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "More Tools"
@@ -319,73 +328,73 @@ msgstr "Drawy"
 msgid "Your handy, infinite  brainstorming tool!"
 msgstr "Patogus, begalinis naujų idėjų svarstymo įrankis!"
 
-#: widgets/context/applicationcontext.cpp:46
+#: widgets/context/applicationcontext.cpp:52
 #, kde-format
 msgctxt "Default unsaved file name"
 msgid "Untitled"
 msgstr "Be pavadinimo"
 
-#: widgets/context/uicontext.cpp:71
+#: widgets/context/uicontext.cpp:70
 #, kde-format
 msgctxt "@action:button"
 msgid "Selection"
 msgstr "Žymėjimas"
 
-#: widgets/context/uicontext.cpp:72
+#: widgets/context/uicontext.cpp:71
 #, kde-format
 msgctxt "@action:button"
 msgid "Free Form"
 msgstr "Laisvas piešimas"
 
-#: widgets/context/uicontext.cpp:73
+#: widgets/context/uicontext.cpp:72
 #, kde-format
 msgctxt "@action:button"
 msgid "Rectangle"
 msgstr "Stačiakampis"
 
-#: widgets/context/uicontext.cpp:74
+#: widgets/context/uicontext.cpp:73
 #, kde-format
 msgctxt "@action:button"
 msgid "Diamond"
 msgstr "Rombas"
 
-#: widgets/context/uicontext.cpp:75
+#: widgets/context/uicontext.cpp:74
 #, kde-format
 msgctxt "@action:button"
 msgid "Ellipse"
 msgstr "Elipsė"
 
-#: widgets/context/uicontext.cpp:76
+#: widgets/context/uicontext.cpp:75
 #, kde-format
 msgctxt "@action:button"
 msgid "Arrow"
 msgstr "Rodyklė"
 
-#: widgets/context/uicontext.cpp:77
+#: widgets/context/uicontext.cpp:76
 #, kde-format
 msgctxt "@action:button"
 msgid "Line"
 msgstr "Linija"
 
-#: widgets/context/uicontext.cpp:78
+#: widgets/context/uicontext.cpp:77
 #, kde-format
 msgctxt "@action:button"
 msgid "Eraser"
 msgstr "Trintukas"
 
-#: widgets/context/uicontext.cpp:79
+#: widgets/context/uicontext.cpp:78
 #, kde-format
 msgctxt "@action:button"
 msgid "Text"
 msgstr "Tekstas"
 
-#: widgets/context/uicontext.cpp:80
+#: widgets/context/uicontext.cpp:79
 #, kde-format
 msgctxt "@action:button"
 msgid "Move"
 msgstr "Perkelti"
 
-#: widgets/context/uicontext.cpp:271
+#: widgets/context/uicontext.cpp:272
 #, kde-format
 msgctxt ""
 "Title of a submenu inside the context menu which allows users to reorder "
@@ -393,29 +402,29 @@ msgctxt ""
 msgid "Reorder"
 msgstr "Pertvarkyti"
 
-#: widgets/context/uicontext.cpp:281
+#: widgets/context/uicontext.cpp:283
 #, kde-format
 msgctxt ""
 "Title of a submenu inside the context menu which allows users to align items"
 msgid "Align"
 msgstr "Lygiuoti"
 
-#: widgets/context/uicontext.cpp:371
+#: widgets/context/uicontext.cpp:373
 #, kde-format
 msgid "No Suggestions"
-msgstr ""
+msgstr "Nėra pasiūlymų"
 
-#: widgets/context/uicontext.cpp:376
+#: widgets/context/uicontext.cpp:378
 #, kde-format
 msgid "Add to Dictionary"
-msgstr ""
+msgstr "Įtraukti į žodyną"
 
-#: widgets/context/uicontext.cpp:381
+#: widgets/context/uicontext.cpp:383
 #, kde-format
 msgid "Ignore"
-msgstr ""
+msgstr "Nepaisyti"
 
-#: widgets/dbus/managepowermanagement.cpp:30
+#: widgets/dbus/managepowermanagement.cpp:33
 #, kde-format
 msgctxt ""
 "Reason for inhibiting the screensaver activation, when the presentation mode "
@@ -442,7 +451,7 @@ msgstr "Įvedimas"
 #: widgets/dialog/configuresettingsdialog.cpp:52
 #, kde-format
 msgid "Spell Checking"
-msgstr ""
+msgstr "Rašybos tikrinimas"
 
 #: widgets/dialog/configuresettingsdialog.cpp:58
 #, kde-format
@@ -546,36 +555,49 @@ msgid "Controls how much pressure changes line thickness."
 msgstr "Valdo, koks spaudimo kiekis keičia linijos storį."
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:14
-#, fuzzy, kde-format
-#| msgid "Freehand Settings"
+#, kde-format
 msgid "Selection Settings"
-msgstr "Piešimo ranka nuostatos"
+msgstr "Žymėjimo nuostatos"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:15
 #, kde-format
 msgctxt "@option:radio"
 msgid "Select items fully contained"
-msgstr ""
+msgstr "Žymėti elementus, esančius visiškai žymėjimo viduje"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:16
 #, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Selection Tool"
+#| msgctxt "@option:radio"
+#| msgid "Select items fully contained"
+msgctxt "@option:radio"
+msgid "Select items mostly contained"
+msgstr "Žymėti elementus, esančius visiškai žymėjimo viduje"
+
+#: widgets/dialog/input/selectionsettingswidget.cpp:17
+#, kde-format
 msgctxt "@option:radio"
 msgid "Select items on overlap"
-msgstr "Žymėjimo įrankis"
-
-#: widgets/dialog/input/selectionsettingswidget.cpp:18
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Only items completely inside the selection box will be selected"
-msgstr ""
+msgstr "Žymėti elementus, kuriuos žymėjimas priliečia"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:19
 #, kde-format
 msgctxt "@info:tooltip"
+msgid "Only items completely inside the selection box will be selected"
+msgstr "Bus pažymėti tik elementai, esantys visiškai žymėjimo srities viduje"
+
+#: widgets/dialog/input/selectionsettingswidget.cpp:20
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Only items completely inside the selection box will be selected"
+msgctxt "@info:tooltip"
+msgid "Items mostly in the selection box will be selected"
+msgstr "Bus pažymėti tik elementai, esantys visiškai žymėjimo srities viduje"
+
+#: widgets/dialog/input/selectionsettingswidget.cpp:21
+#, kde-format
+msgctxt "@info:tooltip"
 msgid "Any item touching the selection box will be selected"
-msgstr ""
+msgstr "Bus pažymėtas bet kuris žymėjimą liečiantis elementas"
 
 #: widgets/dialog/misc/powermanagerwidget.cpp:13
 #, kde-format
@@ -605,250 +627,279 @@ msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
 msgstr "Išvardija prieinamas naudotojo grįžtamojo ryšio parinktis"
 
-#: widgets/keybindings/actionmanager.cpp:87
-#: widgets/keybindings/actionmanager.cpp:92
+#: widgets/jobs/deserializejob.cpp:87
+#, kde-format
+msgid "Page 1"
+msgstr "Puslapis 1"
+
+#: widgets/keybindings/actionmanager.cpp:93
+#: widgets/keybindings/actionmanager.cpp:98
 #, kde-format
 msgctxt "@action"
 msgid "Export as Image"
 msgstr "Eksportuoti kaip paveikslą"
 
-#: widgets/keybindings/actionmanager.cpp:94
+#: widgets/keybindings/actionmanager.cpp:100
 #, kde-format
 msgctxt "@action"
 msgid "Group Items"
 msgstr "Grupuoti elementus"
 
-#: widgets/keybindings/actionmanager.cpp:97
+#: widgets/keybindings/actionmanager.cpp:103
 #, kde-format
 msgctxt "@action"
 msgid "Ungroup Items"
 msgstr "Išgrupuoti elementus"
 
-#: widgets/keybindings/actionmanager.cpp:102
+#: widgets/keybindings/actionmanager.cpp:108
 #, kde-format
 msgctxt "@action"
 msgid "Delete"
 msgstr "Ištrinti"
 
-#: widgets/keybindings/actionmanager.cpp:104
+#: widgets/keybindings/actionmanager.cpp:110
 #, kde-format
 msgctxt "@action"
 msgid "Clear Canvas"
 msgstr "Išvalyti piešimo drobę"
 
-#: widgets/keybindings/actionmanager.cpp:107
+#: widgets/keybindings/actionmanager.cpp:113
 #, kde-format
 msgctxt "@action"
 msgid "Freeform Tool"
 msgstr "Laisvo piešimo įrankis"
 
-#: widgets/keybindings/actionmanager.cpp:110
+#: widgets/keybindings/actionmanager.cpp:116
 #, kde-format
 msgctxt "@action"
 msgid "Eraser Tool"
 msgstr "Trintuko įrankis"
 
-#: widgets/keybindings/actionmanager.cpp:111
+#: widgets/keybindings/actionmanager.cpp:117
 #, kde-format
 msgctxt "@action"
 msgid "Selection Tool"
 msgstr "Žymėjimo įrankis"
 
-#: widgets/keybindings/actionmanager.cpp:112
+#: widgets/keybindings/actionmanager.cpp:118
 #, kde-format
 msgctxt "@action"
 msgid "Rectangle Tool"
 msgstr "Stačiakampio įrankis"
 
-#: widgets/keybindings/actionmanager.cpp:113
+#: widgets/keybindings/actionmanager.cpp:119
 #, kde-format
 msgctxt "@action"
 msgid "Ellipse Tool"
 msgstr "Elipsės įrankis"
 
-#: widgets/keybindings/actionmanager.cpp:114
+#: widgets/keybindings/actionmanager.cpp:120
 #, kde-format
 msgctxt "@action"
 msgid "Line Tool"
 msgstr "Linijos įrankis"
 
-#: widgets/keybindings/actionmanager.cpp:115
+#: widgets/keybindings/actionmanager.cpp:121
 #, kde-format
 msgctxt "@action"
 msgid "Text Tool"
 msgstr "Teksto įrankis"
 
-#: widgets/keybindings/actionmanager.cpp:116
+#: widgets/keybindings/actionmanager.cpp:122
 #, kde-format
 msgctxt "@action"
 msgid "Arrow Tool"
 msgstr "Rodyklės įrankis"
 
-#: widgets/keybindings/actionmanager.cpp:117
+#: widgets/keybindings/actionmanager.cpp:123
 #, kde-format
 msgctxt "@action"
 msgid "Move Tool"
 msgstr "Perkėlimo įrankis"
 
-#: widgets/keybindings/actionmanager.cpp:118
+#: widgets/keybindings/actionmanager.cpp:124
 #, kde-format
 msgctxt "@action"
 msgid "Image Tool"
 msgstr "Paveikslo įrankis"
 
-#: widgets/keybindings/actionmanager.cpp:119
+#: widgets/keybindings/actionmanager.cpp:125
 #, kde-format
 msgctxt "@action"
 msgid "Diamond Tool"
 msgstr "Rombo įrankis"
 
-#: widgets/keybindings/actionmanager.cpp:121
+#: widgets/keybindings/actionmanager.cpp:127
 #, kde-format
 msgctxt "@action"
 msgid "Send To Back"
 msgstr "Perkelti į užnugarį"
 
-#: widgets/keybindings/actionmanager.cpp:124
+#: widgets/keybindings/actionmanager.cpp:130
 #, kde-format
 msgctxt "@action"
 msgid "Send Backward"
 msgstr "Perkelti užnugario link"
 
-#: widgets/keybindings/actionmanager.cpp:127
+#: widgets/keybindings/actionmanager.cpp:133
 #, kde-format
 msgctxt "@action"
 msgid "Bring Forward"
 msgstr "Perkelti priekio link"
 
-#: widgets/keybindings/actionmanager.cpp:130
+#: widgets/keybindings/actionmanager.cpp:136
 #, kde-format
 msgctxt "@action"
 msgid "Bring To Front"
 msgstr "Perkelti į priekį"
 
-#: widgets/keybindings/actionmanager.cpp:134
+#: widgets/keybindings/actionmanager.cpp:140
 #, kde-format
 msgctxt "@action"
 msgid "Align Top"
 msgstr "Lygiuoti viršuje"
 
-#: widgets/keybindings/actionmanager.cpp:137
+#: widgets/keybindings/actionmanager.cpp:143
 #, kde-format
 msgctxt "@action"
 msgid "Center Vertically"
 msgstr "Centruoti vertikaliai"
 
-#: widgets/keybindings/actionmanager.cpp:140
+#: widgets/keybindings/actionmanager.cpp:146
 #, kde-format
 msgctxt "@action"
 msgid "Align Bottom"
 msgstr "Lygiuoti apačioje"
 
-#: widgets/keybindings/actionmanager.cpp:143
+#: widgets/keybindings/actionmanager.cpp:149
 #, kde-format
 msgctxt "@action"
 msgid "Align Left"
 msgstr "Lygiuoti kairėje"
 
-#: widgets/keybindings/actionmanager.cpp:146
+#: widgets/keybindings/actionmanager.cpp:152
 #, kde-format
 msgctxt "@action"
 msgid "Center Horizontally"
 msgstr "Centruoti horizontaliai"
 
-#: widgets/keybindings/actionmanager.cpp:149
+#: widgets/keybindings/actionmanager.cpp:155
 #, kde-format
 msgctxt "@action"
 msgid "Align Right"
 msgstr "Lygiuoti dešinėje"
 
-#: widgets/keybindings/actionmanager.cpp:153
+#: widgets/keybindings/actionmanager.cpp:159
 #, kde-format
 msgctxt "@action"
-msgid "Locks"
-msgstr ""
+msgid "Lock"
+msgstr "Užrakinti"
 
-#: widgets/keybindings/actionmanager.cpp:155
+#: widgets/keybindings/actionmanager.cpp:161
 #, kde-format
 msgctxt "@action"
 msgid "Unlock"
-msgstr ""
+msgstr "Atrakinti"
 
-#: widgets/keybindings/actionmanager.cpp:157
+#: widgets/keybindings/actionmanager.cpp:163
 #, kde-format
 msgctxt "@action"
 msgid "Add to Library"
-msgstr ""
+msgstr "Pridėti į biblioteką"
 
-#: widgets/keybindings/actionmanager.cpp:159
+#: widgets/keybindings/actionmanager.cpp:166
+#, kde-format
+msgctxt "@action"
+msgid "Create New Page"
+msgstr "Sukurti naują puslapį"
+
+#: widgets/keybindings/actionmanager.cpp:171 widgets/page/pageslistview.cpp:154
+#, kde-format
+msgctxt "@action"
+msgid "Delete Page"
+msgstr "Ištrinti puslapį"
+
+#: widgets/keybindings/actionmanager.cpp:173
+#, kde-format
+msgctxt "@action"
+msgid "Next Page"
+msgstr "Kitas puslapis"
+
+#: widgets/keybindings/actionmanager.cpp:179
+#, kde-format
+msgctxt "@action"
+msgid "Previous Page"
+msgstr "Ankstesnis puslapis"
+
+#: widgets/keybindings/actionmanager.cpp:185
 #, kde-format
 msgctxt "@action"
 msgid "Debug"
 msgstr "Derinti"
 
-#: widgets/keybindings/actionmanager.cpp:161
+#: widgets/keybindings/actionmanager.cpp:187
 #, kde-format
 msgctxt "@action"
 msgid "What's new"
 msgstr "Kas naujo"
 
-#: widgets/keybindings/actionmanager.cpp:529
+#: widgets/keybindings/actionmanager.cpp:580
 #, kde-format
 msgid "Untitled.%1"
 msgstr "Be pavadinimo.%1"
 
-#: widgets/keybindings/actionmanager.cpp:531
-#: widgets/keybindings/actionmanager.cpp:609
+#: widgets/keybindings/actionmanager.cpp:582
+#: widgets/keybindings/actionmanager.cpp:658
 #, kde-format
 msgid "Drawy (*.%1)"
 msgstr "Drawy (*.%1)"
 
-#: widgets/keybindings/actionmanager.cpp:532
+#: widgets/keybindings/actionmanager.cpp:583
 #, kde-format
 msgctxt "@title:window"
 msgid "Save File"
 msgstr "Įrašyti failą"
 
-#: widgets/keybindings/actionmanager.cpp:554
+#: widgets/keybindings/actionmanager.cpp:604
 #, kde-format
 msgctxt "@action"
 msgid "Do you really want to clear the canvas?"
 msgstr "Ar tikrai norite išvalyti piešimo drobę?"
 
-#: widgets/keybindings/actionmanager.cpp:555
+#: widgets/keybindings/actionmanager.cpp:605
 #, kde-format
 msgctxt "@action"
 msgid "Clear"
 msgstr "Išvalyti"
 
-#: widgets/keybindings/actionmanager.cpp:612
+#: widgets/keybindings/actionmanager.cpp:661
 #, kde-format
 msgctxt "@title:window"
 msgid "Open File"
 msgstr "Atverti failą"
 
-#: widgets/keybindings/actionmanager.cpp:625
+#: widgets/keybindings/actionmanager.cpp:674
 #, kde-format
 msgid "Untitled.svg"
 msgstr "Be pavadinimo.svg"
 
-#: widgets/keybindings/actionmanager.cpp:628
+#: widgets/keybindings/actionmanager.cpp:677
 #, kde-format
 msgid "SVG (*.svg)"
 msgstr "SVG (*.svg)"
 
-#: widgets/keybindings/actionmanager.cpp:629
+#: widgets/keybindings/actionmanager.cpp:678
 #, kde-format
 msgid "PNG (*.png)"
 msgstr "PNG (*.png)"
 
-#: widgets/keybindings/actionmanager.cpp:633
+#: widgets/keybindings/actionmanager.cpp:682
 #, kde-format
 msgctxt "@title:window"
 msgid "Export to Image"
 msgstr "Eksportuoti į paveikslą"
 
-#: widgets/keybindings/actionmanager.cpp:687
+#: widgets/keybindings/actionmanager.cpp:741
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
@@ -857,11 +908,57 @@ msgstr ""
 "Dokumentas „%1“ buvo modifikuotas.\n"
 "Ar norite pakeitimus įrašyti, ar juos atmesti?"
 
-#: widgets/keybindings/actionmanager.cpp:691
+#: widgets/keybindings/actionmanager.cpp:747
 #, kde-format
 msgctxt "@title:window"
 msgid "Action Required"
 msgstr "Reikalingas veiksmas"
+
+#: widgets/keybindings/actionmanager.cpp:765
+#, kde-format
+msgid "Unable to load \"%1\"."
+msgstr "Nepavyko įkelti „%1“."
+
+#: widgets/keybindings/actionmanager.cpp:765
+#, kde-format
+msgctxt "@title:window"
+msgid "Load File"
+msgstr "Įkelti failą"
+
+#: widgets/keybindings/actionmanager.cpp:794
+#, kde-format
+msgid "Do you really want to delete the page \"%1\" and its content?"
+msgstr "Ar tikrai norite ištrinti puslapį „%1“ ir jo turinį?"
+
+#: widgets/keybindings/actionmanager.cpp:795
+#, kde-format
+msgctxt "@title:window"
+msgid "Delete Page"
+msgstr "Ištrinti puslapį"
+
+#: widgets/page/page.cpp:43
+#, kde-format
+msgctxt "@label default page name"
+msgid "Page %1"
+msgstr "Puslapis %1"
+
+#: widgets/page/pageslistview.cpp:141
+#, kde-format
+msgctxt "@action"
+msgid "Rename…"
+msgstr "Pervadinti…"
+
+#: widgets/page/pageslistview.cpp:144
+#, kde-format
+msgctxt "@action"
+msgid "Move Up"
+msgstr "Pakelti"
+
+#: widgets/page/pageslistview.cpp:148
+#, kde-format
+msgctxt "@action"
+msgid "Move Down"
+msgstr "Nuleisti"
 
 #: widgets/properties/widgets/actionswidget.cpp:30
 #, kde-format
@@ -1003,98 +1100,93 @@ msgid "Eraser Size"
 msgstr "Trintuko dydis"
 
 #: widgets/properties/widgets/fontfamilywidget.cpp:79
-#, fuzzy, kde-format
-#| msgid "Font Size"
+#, kde-format
 msgid "Font Family"
-msgstr "Šrifto dydis"
+msgstr "Šriftas"
 
 #: widgets/properties/widgets/fontsizewidget.cpp:39
 #, kde-format
 msgid "Font Size"
 msgstr "Šrifto dydis"
 
-#: widgets/properties/widgets/fontstylewidget.cpp:29
+#: widgets/properties/widgets/fontstylewidget.cpp:34
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Bold"
-msgstr ""
+msgstr "Pusjuodis"
 
-#: widgets/properties/widgets/fontstylewidget.cpp:38
+#: widgets/properties/widgets/fontstylewidget.cpp:43
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Italic"
-msgstr ""
+msgstr "Kursyvas"
 
-#: widgets/properties/widgets/fontstylewidget.cpp:47
+#: widgets/properties/widgets/fontstylewidget.cpp:52
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Underlined"
-msgstr ""
+msgstr "Pabrauktas"
 
-#: widgets/properties/widgets/fontstylewidget.cpp:56
+#: widgets/properties/widgets/fontstylewidget.cpp:61
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Strikethrough"
-msgstr ""
+msgstr "Perbrauktas"
 
-#: widgets/properties/widgets/fontstylewidget.cpp:79
-#, fuzzy, kde-format
-#| msgid "Font Size"
+#: widgets/properties/widgets/fontstylewidget.cpp:84
+#, kde-format
 msgid "Font Style"
-msgstr "Šrifto dydis"
+msgstr "Šrifto stilius"
 
 #: widgets/properties/widgets/liststylewidget.cpp:26
-#, fuzzy, kde-format
-#| msgctxt "Tooltip for arrow head"
-#| msgid "None"
+#, kde-format
 msgid "None"
 msgstr "Nėra"
 
 #: widgets/properties/widgets/liststylewidget.cpp:27
 #, kde-format
 msgid "Bullet (Disc)"
-msgstr ""
+msgstr "Ženklintas (Diskas)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:28
 #, kde-format
 msgid "Bullet (Circle)"
-msgstr ""
+msgstr "Ženklintas (Apskritimas)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:29
 #, kde-format
 msgid "Bullet (Square)"
-msgstr ""
+msgstr "Ženklintas (Kvadratas)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:30
 #, kde-format
 msgid "Numbered (Decimal)"
-msgstr ""
+msgstr "Sunumeruotas (Dešimtainiai skaitmenys)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:31
 #, kde-format
 msgid "Numbered (Lower Alpha)"
-msgstr ""
+msgstr "Sunumeruotas (Mažosios raidės)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:32
 #, kde-format
 msgid "Numbered (Upper Alpha)"
-msgstr ""
+msgstr "Sunumeruotas (Didžiosios raidės)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:33
 #, kde-format
 msgid "Numbered (Lower Roman)"
-msgstr ""
+msgstr "Sunumeruotas (Mažieji romėniški skaitmenys)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:34
 #, kde-format
 msgid "Numbered (Upper Roman)"
-msgstr ""
+msgstr "Sunumeruotas (Didieji romėniški skaitmenys)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:59
-#, fuzzy, kde-format
-#| msgid "Stroke Style"
+#, kde-format
 msgid "List Style"
-msgstr "Brūkštelėjimo stilius"
+msgstr "Sąrašo stilius"
 
 #: widgets/properties/widgets/opacitywidget.cpp:99
 #, kde-format
@@ -1134,52 +1226,46 @@ msgstr "Brūkštelėjimo spalva"
 msgid "Thickness"
 msgstr "Storis"
 
-#: widgets/properties/widgets/textalignmentwidget.cpp:31
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Align Left"
+#: widgets/properties/widgets/textalignmentwidget.cpp:36
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align Left"
 msgstr "Lygiuoti kairėje"
 
-#: widgets/properties/widgets/textalignmentwidget.cpp:40
-#, fuzzy, kde-format
-#| msgid "Alignment"
+#: widgets/properties/widgets/textalignmentwidget.cpp:45
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align Center"
-msgstr "Lygiavimas"
+msgstr "Lygiuoti centre"
 
-#: widgets/properties/widgets/textalignmentwidget.cpp:49
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Align Right"
+#: widgets/properties/widgets/textalignmentwidget.cpp:54
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align Right"
 msgstr "Lygiuoti dešinėje"
 
-#: widgets/properties/widgets/textalignmentwidget.cpp:58
+#: widgets/properties/widgets/textalignmentwidget.cpp:63
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Justify"
-msgstr ""
+msgstr "Abipusė lygiuotė"
 
-#: widgets/properties/widgets/textalignmentwidget.cpp:96
-#, fuzzy, kde-format
-#| msgid "Alignment"
+#: widgets/properties/widgets/textalignmentwidget.cpp:101
+#, kde-format
 msgid "Text Alignment"
-msgstr "Lygiavimas"
+msgstr "Teksto lygiavimas"
 
 #: widgets/properties/widgets/zorderwidget.cpp:46
 #, kde-format
 msgid "Order"
 msgstr "Tvarka"
 
-#: widgets/tools/imagetool.cpp:38
+#: widgets/tools/imagetool.cpp:39
 #, kde-format
 msgid "Image"
 msgstr "Paveikslas"
 
-#: widgets/tools/imagetool.cpp:57
+#: widgets/tools/imagetool.cpp:58
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert Image"
@@ -1188,10 +1274,18 @@ msgstr "Įterpti paveikslą"
 #: widgets/tools/texttool.cpp:152
 #, kde-format
 msgid "ctrl + click to open: %1"
-msgstr ""
+msgstr "vald + spustelėjimas norint atverti: %1"
 
-#: widgets/window/window.cpp:206
+#: widgets/window/window.cpp:207
 #, kde-format
 msgctxt "@title:window %1 is a filename"
 msgid "%1 — Drawy"
 msgstr "%1 – Drawy"
+
+#~ msgctxt "@action:button page name (index/count)"
+#~ msgid "%1 (%2/%3)"
+#~ msgstr "%1 (%2/%3)"
+
+#~ msgctxt "@label"
+#~ msgid "Pages"
+#~ msgstr "Puslapiai"
