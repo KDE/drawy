@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 00:57+0000\n"
-"PO-Revision-Date: 2026-11-02 12:28+0100\n"
-"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2026-11-30 18:09+0100\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.04.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -558,12 +558,10 @@ msgid "Select items fully contained"
 msgstr "Selecteer volledig omsloten items"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:16
-#, fuzzy, kde-format
-#| msgctxt "@option:radio"
-#| msgid "Select items fully contained"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Select items mostly contained"
-msgstr "Selecteer volledig omsloten items"
+msgstr "Selecteer meest omsloten items"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:17
 #, kde-format
@@ -580,14 +578,12 @@ msgstr ""
 "geselecteerd."
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:20
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Only items completely inside the selection box will be selected"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Items mostly in the selection box will be selected"
 msgstr ""
-"Alleen items die zich volledig binnen het selectiekader bevinden, worden "
-"geselecteerd."
+"Items die zich het meest binnen het selectiekader bevinden worden "
+"geselecteerd"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:21
 #, kde-format

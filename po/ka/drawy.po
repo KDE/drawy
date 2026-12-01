@@ -557,12 +557,10 @@ msgid "Select items fully contained"
 msgstr "მონიშვნა ელემენტების, რომლებსაც სრულად შეიცავს"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:16
-#, fuzzy, kde-format
-#| msgctxt "@option:radio"
-#| msgid "Select items fully contained"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Select items mostly contained"
-msgstr "მონიშვნა ელემენტების, რომლებსაც სრულად შეიცავს"
+msgstr "მონიშვნა ელემენტების, რომლებსაც ძირითადად შეიცავს"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:17
 #, kde-format
@@ -579,14 +577,11 @@ msgstr ""
 "მოხვდა"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:20
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Only items completely inside the selection box will be selected"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Items mostly in the selection box will be selected"
 msgstr ""
-"მოინიშნება, მხოლოდ, ელემენტები, რომლებიც მონიშვნის მართკუთხედში მთლიანად "
-"მოხვდა"
+"მოინიშნება, მხოლოდ, ელემენტები, რომლებიც ძირითადად მონიშვნის მართკუთხედშია"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:21
 #, kde-format
