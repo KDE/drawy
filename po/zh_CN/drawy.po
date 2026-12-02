@@ -576,12 +576,10 @@ msgid "Only items completely inside the selection box will be selected"
 msgstr "只有元素完全位于选区内才能被选中"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:20
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Only items completely inside the selection box will be selected"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Items mostly in the selection box will be selected"
-msgstr "只有元素完全位于选区内才能被选中"
+msgstr ""
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:21
 #, kde-format

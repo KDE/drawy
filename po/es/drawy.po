@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: drawy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 00:57+0000\n"
-"PO-Revision-Date: 2026-11-03 00:11+0100\n"
+"PO-Revision-Date: 2026-12-01 21:53+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -563,12 +563,10 @@ msgid "Select items fully contained"
 msgstr "Seleccionar elementos totalmente contenidos"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:16
-#, fuzzy, kde-format
-#| msgctxt "@option:radio"
-#| msgid "Select items fully contained"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Select items mostly contained"
-msgstr "Seleccionar elementos totalmente contenidos"
+msgstr "Seleccionar elementos contenidos en su mayor parte"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:17
 #, kde-format
@@ -585,14 +583,11 @@ msgstr ""
 "cuadro de selección"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:20
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Only items completely inside the selection box will be selected"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Items mostly in the selection box will be selected"
 msgstr ""
-"Solo se seleccionarán los elementos que estén completamente dentro del "
-"cuadro de selección"
+"Se seleccionarán los elementos que estén mayormente en el cuadro de selección"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:21
 #, kde-format
