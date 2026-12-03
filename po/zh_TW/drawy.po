@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 00:57+0000\n"
-"PO-Revision-Date: 2026-11-03 20:46+0900\n"
+"PO-Revision-Date: 2026-12-02 17:13+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -558,12 +558,10 @@ msgid "Select items fully contained"
 msgstr "選取完全包含在其中的項目"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:16
-#, fuzzy, kde-format
-#| msgctxt "@option:radio"
-#| msgid "Select items fully contained"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Select items mostly contained"
-msgstr "選取完全包含在其中的項目"
+msgstr "選取大部分包含在其中的項目"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:17
 #, kde-format
@@ -578,12 +576,10 @@ msgid "Only items completely inside the selection box will be selected"
 msgstr "只會選取完全在選取方塊裡面的項目"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:20
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Only items completely inside the selection box will be selected"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Items mostly in the selection box will be selected"
-msgstr "只會選取完全在選取方塊裡面的項目"
+msgstr "會選取大部分在選取方塊裡面的項目"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:21
 #, kde-format
