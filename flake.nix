@@ -52,6 +52,7 @@
               fi
 
               export PATH="$RELEASEME_DIR:$PATH"
+              export QT_PLUGIN_PATH="${pkgs.qt6.qtbase}/lib/qt-6/plugins:${pkgs.qt6.qtsvg}/lib/qt-6/plugins:${pkgs.kdePackages.plasma-integration}/lib/qt-6/plugins:${pkgs.kdePackages.breeze}/lib/qt-6/plugins''${QT_PLUGIN_PATH:+:$QT_PLUGIN_PATH}"
             '';
 
             buildInputs =
@@ -60,6 +61,7 @@
                 # Qt
                 qt6.qttools
                 qt6.qtbase
+                qt6.qtsvg
                 qtcreator
 
                 pre-commit
@@ -80,6 +82,9 @@
                 kdePackages.kxmlgui
                 kdePackages.syntax-highlighting
                 kdePackages.kdoctools
+                kdePackages.breeze
+                kdePackages.breeze-icons
+                kdePackages.plasma-integration
 
                 # for releaseme
                 ruby
