@@ -1,4 +1,4 @@
-﻿// SPDX-FileCopyrightText: 2025 Prayag Jain <prayagjain2@gmail.com>
+// SPDX-FileCopyrightText: 2025 Prayag Jain <prayagjain2@gmail.com>
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -14,7 +14,6 @@ RectangleTool::RectangleTool(ApplicationContext *context)
     m_itemFactory = std::make_unique<RectangleFactory>();
     m_properties += Property::Type::BackgroundColor;
     m_properties += Property::Type::BackgroundStyle;
-    m_properties += Property::Type::CornerRectangleType;
 }
 
 QString RectangleTool::icon() const

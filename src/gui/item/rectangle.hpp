@@ -10,7 +10,7 @@
 class LIBDRAWYGUI_EXPORT RectangleItem : public PolygonItem
 {
 public:
-    RectangleItem();
+    RectangleItem() = default;
     ~RectangleItem() override = default;
 
     [[nodiscard]] bool intersects(const QRectF &rect) override;

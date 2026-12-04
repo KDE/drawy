@@ -23,9 +23,8 @@ void RectangleItemTest::shouldHaveDefaultValues()
     const RectangleItem i;
     QCOMPARE(i.formType(), Item::FormType::Rectangle);
     const auto properties = QList<Property::Type>() << Property::Type::StrokeWidth << Property::Type::StrokeColor << Property::Type::Opacity
-                                                    << Property::Type::StrokeStyle << Property::Type::BackgroundColor << Property::Type::BackgroundStyle
-                                                    << Property::Type::CornerRectangleType;
-    QCOMPARE(i.allPropertyTypes().count(), 7);
+                                                    << Property::Type::StrokeStyle << Property::Type::BackgroundColor << Property::Type::BackgroundStyle;
+    QCOMPARE(i.allPropertyTypes().count(), 6);
     for (const auto &prop : properties) {
         QVERIFY(i.allPropertyTypes().contains(prop));
     }

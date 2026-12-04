@@ -54,8 +54,6 @@ Property::Type Property::convertStringToEnum(const QString &str)
         return Property::Type::ZOrder;
     } else if (str == u"FontStyle") {
         return Property::Type::FontStyle;
-    } else if (str == u"CornerRectangleType") {
-        return Property::Type::CornerRectangleType;
     } else if (str == u"ListStyle") {
         return Property::Type::ListStyle;
     } else {
@@ -100,8 +98,6 @@ QString Property::convertEnumToString(Property::Type type)
         return u"TextAlignment"_s;
     case Property::Type::ZOrder:
         return u"ZOrder"_s;
-    case Property::Type::CornerRectangleType:
-        return u"CornerRectangleType"_s;
     case Property::Type::ListStyle:
         return u"ListStyle"_s;
     case Property::Type::Null:
@@ -146,8 +142,6 @@ QString Property::information(Type type)
         return i18n("Change Text Alignment");
     case Property::Type::ZOrder:
         return i18n("Change ZOrder");
-    case Property::Type::CornerRectangleType:
-        return i18n("Change Corner Rectangle Type");
     case Property::Type::ListStyle:
         return i18n("Change List Style");
     case Property::Type::Null:

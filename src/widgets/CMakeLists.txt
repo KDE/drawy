@@ -146,8 +146,6 @@ target_sources(
         properties/widgets/textalignmentwidget.cpp
         properties/widgets/liststylewidget.hpp
         properties/widgets/liststylewidget.cpp
-        properties/widgets/cornerrectangletypewidget.hpp
-        properties/widgets/cornerrectangletypewidget.cpp
         tools/arrowtool.cpp
         tools/arrowtool.hpp
         tools/drawingtool.cpp

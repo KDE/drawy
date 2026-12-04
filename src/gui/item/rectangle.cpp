@@ -4,27 +4,15 @@
 
 #include "rectangle.hpp"
 
-#include "item/itemutils.hpp"
 #include "serializer/rectangledeserializer.hpp"
 #include "serializer/rectangleserializer.hpp"
 #include <QJsonObject>
 #include <QPainterPath>
 
-RectangleItem::RectangleItem()
-{
-    m_properties[Property::Type::CornerRectangleType] =
-        Property{ItemUtils::convertItemCornerRectangleTypeEnumToString(Item::CornerRectangleType::Pointed), Property::Type::CornerRectangleType};
-}
-
 void RectangleItem::drawItem(QPainter &painter, const QPointF &offset) const
 {
     prepareBackground(painter);
-    if (ItemUtils::convertItemCornerRectangleTypeStringToEnum(property(Property::Type::CornerRectangleType).value<QString>())
-        == Item::CornerRectangleType::Rounded) {
-        painter.drawRoundedRect(QRectF(start() - offset, end() - offset), 45, 45);
-    } else {
-        painter.drawRect(QRectF(start() - offset, end() - offset));
-    }
+    painter.drawRect(QRectF(start() - offset, end() - offset));
 }
 
 bool RectangleItem::intersects(const QRectF &rect)
@@ -34,12 +22,7 @@ bool RectangleItem::intersects(const QRectF &rect)
     }
 
     QPainterPath path;
-    if (ItemUtils::convertItemCornerRectangleTypeStringToEnum(property(Property::Type::CornerRectangleType).value<QString>())
-        == Item::CornerRectangleType::Rounded) {
-        path.addRoundedRect(QRectF{start(), end()}, 45, 45);
-    } else {
-        path.addRect(QRectF{start(), end()});
-    }
+    path.addRect(QRectF{start(), end()});
 
     path = transformObj().map(path);
 

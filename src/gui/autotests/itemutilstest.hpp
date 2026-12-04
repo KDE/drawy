@@ -32,9 +32,6 @@ private Q_SLOTS:
     void shouldConvertTextAlignmentToString();
     void shouldConvertStringToTextAlignment();
 
-    void shouldConvertItemCornerRectangleTypeStringToEnum();
-    void shouldConvertItemCornerRectangleTypeEnumToString();
-
     void shouldConvertListStyleToString();
     void shouldConvertStringToListStyle();
 };

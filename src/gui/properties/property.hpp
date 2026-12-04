@@ -34,7 +34,6 @@ public:
         StrokeWidth,
         TextAlignment,
         ZOrder,
-        CornerRectangleType,
         ListStyle,
     };
 
@@ -84,10 +83,8 @@ public:
             return 16;
         case Type::Actions:
             return 17;
-        case Type::CornerRectangleType:
-            return 18;
         case Type::Null:
-            return 19;
+            return 18;
         }
 
         return 0;
