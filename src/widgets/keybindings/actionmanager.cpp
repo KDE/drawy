@@ -31,7 +31,6 @@
 #include "command/ungroupcommand.hpp"
 #include "command/zordercommand.hpp"
 #include "common/constants.hpp"
-#include "customelements/customelementsmanager.hpp"
 #include "dialog/configuresettingsdialog.hpp"
 #include "event/event.hpp"
 #include "jobs/serializejob.hpp"
@@ -159,8 +158,6 @@ ActionManager::ActionManager(KActionCollection *actionCollection, ApplicationCon
     createAction(Action::LockItems, i18nc("@action", "Lock"), {}, this, &ActionManager::slotLock)->setIcon(QIcon::fromTheme(u"lock"_s));
 
     createAction(Action::UnLockItem, i18nc("@action", "Unlock"), {}, this, &ActionManager::slotUnLock)->setIcon(QIcon::fromTheme(u"unlock"_s));
-
-    createAction(Action::AddCustomElement, i18nc("@action", "Add to Library"), {}, this, &ActionManager::slotAddCustomElement);
 
     createAction(Action::NewPage,
                  i18nc("@action", "Create New Page"),
@@ -293,8 +290,6 @@ QString ActionManager::actionName(Action type) const
         return u"lock_items"_s;
     case Action::UnLockItem:
         return u"unlock_item"_s;
-    case Action::AddCustomElement:
-        return u"add_custom_element"_s;
     case Action::NewPage:
         return u"new_page"_s;
     case Action::DeletePage:
@@ -960,15 +955,6 @@ void ActionManager::slotUpdateZorderAndGroupButtons()
 
     action(Action::GroupItems)->setEnabled(selectedItems.size() > 1);
     action(Action::UngroupItems)->setEnabled(atLeastOneGroup);
-}
-
-void ActionManager::slotAddCustomElement()
-{
-    const QList<std::shared_ptr<Item>> items = dynamic_cast<SelectionTool &>(m_context->uiContext()->toolBar()->curTool()).getItemsUnderCursor(m_context);
-    if (items.size() == 1) {
-        auto manager = m_context->uiContext()->customElementsManager();
-        manager->addItem(items.constFirst());
-    }
 }
 
 #include "moc_actionmanager.cpp"

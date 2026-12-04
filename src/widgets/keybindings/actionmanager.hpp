@@ -56,7 +56,6 @@ public:
         WhatsNew,
         LockItems,
         UnLockItem,
-        AddCustomElement,
         NewPage,
         DeletePage,
         NextPage,
@@ -125,7 +124,6 @@ private:
     void configureShortcuts();
     void exportSelectedElementsToImage();
     void exportToImageElements(const QList<std::shared_ptr<Item>> &items);
-    void slotAddCustomElement();
     void slotLoadFailed(const QString &fileName);
     void slotNewPage();
     void slotDeletePage();

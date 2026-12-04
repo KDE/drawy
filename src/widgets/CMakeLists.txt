@@ -256,12 +256,6 @@ target_sources(
         libdrawywidgets_private_export.h
         common/renderitems.cpp
         common/renderitems.hpp
-        customelementswidget/customelementswidget.hpp
-        customelementswidget/customelementswidget.cpp
-        customelementswidget/customelementslistview.hpp
-        customelementswidget/customelementslistview.cpp
-        customelementswidget/customelementslistviewdelegate.hpp
-        customelementswidget/customelementslistviewdelegate.cpp
         page/page.hpp
         page/page.cpp
         page/pagemanager.hpp

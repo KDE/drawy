@@ -295,27 +295,6 @@
         <p xml:lang="tr">Ögeleri kilitleme desteği eklendi.</p>
         <p xml:lang="uk">Уможливлено блокування записів</p>
         <p xml:lang="zh-TW">新增鎖定項目的功能</p>
-        <p>Allow to draw rounded rectangle</p>
-        <p xml:lang="ar">السماح برسم مستطيل مدور الزوايا</p>
-        <p xml:lang="ca">Permet dibuixar un rectangle arrodonit</p>
-        <p xml:lang="ca-valencia">Permet dibuixar un rectangle arredonit</p>
-        <p xml:lang="cs">Umožněno nakreslit zaoblený obdélník</p>
-        <p xml:lang="es">Permitir dibujar rectángulos redondeados.</p>
-        <p xml:lang="fi">Mahdollistetaan pyöristetyn nelikulmion piirtäminen</p>
-        <p xml:lang="he">לאפשר לצייר מרובעים מעוגלים</p>
-        <p xml:lang="ia">Permitte designar rectangulos arrotundate</p>
-        <p xml:lang="it">Consenti di disegnare un rettangolo arrotondato</p>
-        <p xml:lang="ka">მომრგვალებული მართკუთხედის დახატვის დაშვება</p>
-        <p xml:lang="lt">Leisti piešti stačiakampį apvaliais kampais</p>
-        <p xml:lang="nb">Tillat tegning av avrundede rektangler</p>
-        <p xml:lang="nl">Sta afgeronde rechthoek tekenen toe</p>
-        <p xml:lang="pt-BR">Permitir desenhar um retângulo arredondado</p>
-        <p xml:lang="ru">Добавлено рисование скруглённых прямоугольников</p>
-        <p xml:lang="sk">Možnosť kresliť zaoblený obdĺžnik</p>
-        <p xml:lang="sl">Omogoča risanje zaobljenega pravokotnika</p>
-        <p xml:lang="tr">Yuvarlatılmış dörtgen çizme olanağı sağlandı.</p>
-        <p xml:lang="uk">Уможливлено малювання прямокутника зі скругленими кутами</p>
-        <p xml:lang="zh-TW">新增繪製圓角矩形的功能</p>
         <p>Improve selected basic shape (bug 519895)</p>
         <p xml:lang="ar">تحسين الشكل الأساسي المحدد (العلة 519895)</p>
         <p xml:lang="ca">Millora la forma bàsica seleccionada (error 519895)</p>
