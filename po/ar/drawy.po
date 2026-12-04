@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: drawy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 00:57+0000\n"
-"PO-Revision-Date: 2026-11-05 09:01+0400\n"
+"PO-Revision-Date: 2026-12-03 09:25+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -569,12 +569,10 @@ msgid "Select items fully contained"
 msgstr "حدد العناصر المضمنة بالكامل"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:16
-#, fuzzy, kde-format
-#| msgctxt "@option:radio"
-#| msgid "Select items fully contained"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Select items mostly contained"
-msgstr "حدد العناصر المضمنة بالكامل"
+msgstr "تتضمن العناصر المحددة في الغالب"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:17
 #, kde-format
@@ -589,12 +587,10 @@ msgid "Only items completely inside the selection box will be selected"
 msgstr "سيُحدد فقط العناصر الموجودة بالكامل داخل مربع التحديد"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:20
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Only items completely inside the selection box will be selected"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Items mostly in the selection box will be selected"
-msgstr "سيُحدد فقط العناصر الموجودة بالكامل داخل مربع التحديد"
+msgstr "سيُحدد العناصر الموجودة في مربع التحديد بشكل أساسي"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:21
 #, kde-format
