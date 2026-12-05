@@ -233,7 +233,7 @@
     </screenshot>
   </screenshots>
   <releases>
-    <release version="1.1.0" type="2026-12-04">
+    <release version="1.1.0" date="2026-12-04">
       <description>
         <p>Thanks to Abdelhadi Wael, text editing has been overhauled with rich text formatting (bold, italic, underline, strikethrough, font family, alignment, and lists), word wrapping, undo/redo, spell checking, HTML paste with clickable hyperlinks, and improved Input Method (IME) support.</p>
         <p>Added multi-page support, allowing you to create, switch between, rename, and save multiple pages in a single document.</p>
