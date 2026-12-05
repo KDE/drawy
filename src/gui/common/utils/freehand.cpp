@@ -5,6 +5,10 @@
 #include "freehand.hpp"
 #include "drawyglobalconfig.h"
 #include "math.hpp"
+#include <QtMath>
+#include <algorithm>
+#include <numbers>
+#include <stdexcept>
 
 namespace Common::Utils::Freehand
 {
@@ -42,77 +46,74 @@ QList<StrokePoint> getStrokePoints(const QList<QPointF> &points, const QList<qre
     }
 
     QList<StrokePoint> result;
-    result.push_back(StrokePoint{points[0], pressures[0]});
+    result.reserve(points.size());
+
+    const qreal initialPressure{simulatePressure ? 0.5 : pressures[0]};
+    result.push_back(StrokePoint{points[0], QPointF{0.0, 0.0}, initialPressure});
 
     if (points.size() == 1) {
         return result;
     }
 
-    const qreal minLength{thickness};
-    qreal runningLength{0};
+    const qreal streamlineFactor{minStreamline + (1.0 - std::clamp(streamline, 0.0, 1.0)) * streamlineRange};
+    const qreal safeThickness{qMax(1.0, thickness)};
+    constexpr qreal minStepSquared{1e-6};
+
+    const auto appendPoint = [&](const QPointF &target, const qreal rawPressure, const qreal stepT) -> bool {
+        const StrokePoint &prev{result.back()};
+        const QPointF interpolated{(stepT >= 1.0) ? target : lerp(prev.point, target, stepT)};
+        const QPointF delta{interpolated - prev.point};
+        const qreal distSq{delta.x() * delta.x() + delta.y() * delta.y()};
+
+        if (distSq < minStepSquared) {
+            return false;
+        }
+
+        qreal press{rawPressure};
+        if (simulatePressure) {
+            const qreal speed{qMin(1.0, qSqrt(distSq) / safeThickness)};
+            const qreal change{qMin(1.0, 1.0 - speed)};
+            press = qMin(1.0, prev.pressure + (change - prev.pressure) * (speed * 0.275));
+        }
+
+        result.push_back(StrokePoint{interpolated, unitVector(delta), press});
+        return true;
+    };
 
     for (qsizetype pos = 1; pos < points.size(); pos++) {
-        const QPointF prev{result.back().point};
-        const QPointF interpolated{lerp(prev, points[pos], t)};
-
-        if (interpolated == prev) {
-            continue;
-        }
-
-        const qreal dist{Math::dist(interpolated, prev)};
-        runningLength += dist;
-
-        if (runningLength < minLength) {
-            continue;
-        }
-
-        if (simulatePressure) {
-            const qreal speed{qMin(1.0, dist / thickness)};
-            const qreal change{qMin(1.0, 1 - speed)};
-
-            const qreal press{qMin(1.0, result.back().pressure + (change - result.back().pressure) * (speed * 0.275))};
-
-            result.push_back(StrokePoint{interpolated, press});
-        } else {
-            result.push_back(StrokePoint{interpolated, pressures[pos]});
-        }
+        appendPoint(points[pos], pressures[pos], streamlineFactor);
     }
 
-    qreal reverseRunningLength{0};
-
-    // removing noise from the end
-    while (result.size() > 1) {
-        const qreal dist{Math::dist(result.back().point, points.back())};
-        reverseRunningLength += dist;
-
-        if (reverseRunningLength < minLength) {
-            result.pop_back();
-        } else {
-            break;
+    if (streamlineFactor < 1.0) {
+        constexpr int maxCatchupSteps{8};
+        for (int step = 0; step < maxCatchupSteps; step++) {
+            if (!appendPoint(points.back(), pressures.back(), streamlineFactor)) {
+                break;
+            }
         }
+        appendPoint(points.back(), pressures.back(), 1.0);
     }
 
-    if (result.size() > 1 || Math::dist(points.back(), result.back().point) >= minLength) {
-        result.push_back(StrokePoint{points.back(), pressures.back()});
+    if (result.size() > 1) {
+        result[0].vector = result[1].vector;
     }
 
-    // smoothing out the pressures for a better result
-    constexpr qsizetype windowSize{10};
-    qreal pressureSum{};
-    for (qsizetype pos = 0; pos < windowSize; pos++) {
-        if (pos >= result.size()) {
-            break;
+    if (!simulatePressure && result.size() > 2) {
+        QList<qreal> rawPressures;
+        rawPressures.reserve(result.size());
+        for (qsizetype pos = 0; pos < result.size(); pos++) {
+            rawPressures.push_back(result[pos].pressure);
         }
 
-        pressureSum += result[pos].pressure;
-    }
-
-    for (qsizetype pos = 0; pos < result.size(); pos++) {
-        if (pos >= windowSize) {
-            pressureSum += result[pos].pressure - result[pos - windowSize].pressure;
-            result[pos].pressure = pressureSum / static_cast<qreal>(windowSize);
-        } else {
-            result[pos].pressure = pressureSum / static_cast<qreal>(std::min(result.size(), windowSize));
+        constexpr qsizetype halfWindow{2};
+        for (qsizetype pos = 0; pos < result.size(); pos++) {
+            const qsizetype start{qMax(qsizetype{0}, pos - halfWindow)};
+            const qsizetype end{qMin(result.size() - 1, pos + halfWindow)};
+            qreal pressureSum{0.0};
+            for (qsizetype k = start; k <= end; k++) {
+                pressureSum += rawPressures[k];
+            }
+            result[pos].pressure = pressureSum / static_cast<qreal>(end - start + 1);
         }
     }
 
@@ -126,17 +127,20 @@ QList<QPointF> getStrokePolygon(const QList<StrokePoint> &points, const qreal th
         return QList<QPointF>();
     }
 
-    const qreal dist{thickness};
+    const auto clampedRadius = [&](const StrokePoint &pt) -> qreal {
+        return qMax(0.01, getStrokeRadius(thickness, pt.pressure));
+    };
 
     // if there is only one point, draw a circle
     if (points.size() == 1) {
         QList<QPointF> polygonPoints;
-        const QPointF radiusVector{getStrokeRadius(thickness, points[0].pressure), 0};
+        const QPointF radiusVector{clampedRadius(points[0]), 0.0};
 
-        constexpr int steps{26};
-        for (int i = 0; i <= steps; i++) {
+        constexpr int steps{24};
+        polygonPoints.reserve(steps);
+        for (int i = 0; i < steps; i++) {
             const qreal delta{static_cast<qreal>(i) / steps};
-            const QPointF point{QPointF{rotateVector(radiusVector, 2 * PI * delta) + points.back().point}};
+            const QPointF point{rotateVector(radiusVector, 2.0 * std::numbers::pi * delta) + points[0].point};
             polygonPoints.push_back(point);
         }
         return polygonPoints;
@@ -144,131 +148,106 @@ QList<QPointF> getStrokePolygon(const QList<StrokePoint> &points, const qreal th
 
     QList<QPointF> leftPoints;
     QList<QPointF> rightPoints;
+    leftPoints.reserve(points.size() + 32);
+    rightPoints.reserve(points.size() + 32);
 
-    const auto insertCap = [&](const StrokePoint &prev, const StrokePoint &cur, const StrokePoint &next) -> bool {
-        const QPointF prevVector{cur.point - prev.point};
-        const QPointF nextVector{next.point - cur.point};
+    const qreal minDistance{qMax(0.5, thickness * smoothing * 0.5)};
 
-        if (Math::dist(prevVector, QPointF{0, 0}) == 0.0 || Math::dist(nextVector, QPointF{0, 0}) == 0.0) {
-            return false;
-        }
-
-        const QPointF prevUnit{unitVector(prevVector)};
-        const QPointF nextUnit{unitVector(nextVector)};
-
-        const qreal dot = dotProduct(prevUnit, nextUnit);
-
-        // Sharp turn detected
-        if (dot < 0.0) {
-            const qreal radius{getStrokeRadius(dist, cur.pressure)};
-
-            const qreal sweepAngle = qAcos(std::max(-1.0, std::min(1.0, dot)));
-
-            const qreal cross = prevUnit.x() * nextUnit.y() - prevUnit.y() * nextUnit.x();
-            const bool isRightTurn = (cross > 0);
-
-            const QPointF prevLeftNormal{prevUnit.y(), -prevUnit.x()};
-            const QPointF prevRightNormal{-prevUnit.y(), prevUnit.x()};
-
-            constexpr int steps{13};
-
-            if (isRightTurn) {
-                const QPointF startRadiusVector = prevLeftNormal * radius;
-
-                for (int i = 0; i <= steps; i++) {
-                    const qreal delta = static_cast<qreal>(i) / steps;
-                    const QPointF rotated = rotateVector(startRadiusVector, sweepAngle * delta);
-                    leftPoints.push_back(cur.point + rotated);
-                }
-
-                rightPoints.push_back(cur.point);
-            } else {
-                leftPoints.push_back(cur.point);
-
-                const QPointF startRadiusVector = prevRightNormal * radius;
-
-                for (int i = 0; i <= steps; i++) {
-                    const qreal delta = static_cast<qreal>(i) / steps;
-                    const QPointF rotated = rotateVector(startRadiusVector, -sweepAngle * delta);
-                    rightPoints.push_back(cur.point + rotated);
-                }
-            }
-
-            return true;
-        }
-
-        return false;
-    };
-
-    // we want the rate of growth of minDistance to slow down
-    // as thickness increases
-    const qreal exponent{3 - 0.2 * thickness};
-    const qreal minDistance{qPow(qMax(1.0, thickness * smoothing), exponent)};
-
-    const auto insertRegularPoint = [&](const StrokePoint &prev, const StrokePoint &cur, const StrokePoint &next, bool isLast = false) -> void {
-        const qreal thickness{getStrokeRadius(dist, cur.pressure)};
-        const QPointF vector{unitVector(next.point - cur.point)};
-        const QPointF prevVector{unitVector(cur.point - prev.point)};
-
-        const QPointF lerped{lerp(vector, prevVector, dotProduct(vector, prevVector))};
-        const QPointF perp{QPointF{lerped.y(), -lerped.x()} * thickness};
-
-        const auto newLeftPoint{cur.point + perp};
-        if (isLast || leftPoints.empty() || Math::dist(leftPoints.back(), newLeftPoint) >= minDistance) {
-            leftPoints.push_back(newLeftPoint);
-        }
-
-        const auto newRightPoint{cur.point - perp};
-        if (isLast || rightPoints.empty() || Math::dist(rightPoints.back(), newRightPoint) >= minDistance) {
-            rightPoints.push_back(newRightPoint);
-        }
+    const auto appendEndpoint = [&](const StrokePoint &pt) -> void {
+        const qreal radius{clampedRadius(pt)};
+        const QPointF perpVec{QPointF{pt.vector.y(), -pt.vector.x()} * radius};
+        leftPoints.push_back(pt.point + perpVec);
+        rightPoints.push_back(pt.point - perpVec);
     };
 
     // inserting points
-    insertRegularPoint(points[0], points[0], points[1]);
+    appendEndpoint(points.front());
+
     for (qsizetype pos = 1; pos < points.size() - 1; pos++) {
-        if (!insertCap(points[pos - 1], points[pos], points[pos + 1])) {
-            insertRegularPoint(points[pos - 1], points[pos], points[pos + 1]);
+        const StrokePoint &cur{points[pos]};
+        const QPointF &prevUnit{cur.vector};
+        const QPointF &nextUnit{points[pos + 1].vector};
+        const qreal dot{std::clamp(dotProduct(prevUnit, nextUnit), -1.0, 1.0)};
+        const qreal radius{clampedRadius(cur)};
+
+        if (dot < 0.0) {
+            const qreal sweepAngle{qAcos(dot)};
+            const qreal cross{prevUnit.x() * nextUnit.y() - prevUnit.y() * nextUnit.x()};
+            const bool isRightTurn{cross > 0.0};
+
+            const QPointF prevLeftNormal{prevUnit.y(), -prevUnit.x()};
+            const QPointF nextLeftNormal{nextUnit.y(), -nextUnit.x()};
+            const QPointF outerNormal{isRightTurn ? prevLeftNormal : -prevLeftNormal};
+            const QPointF innerPrevNormal{isRightTurn ? -prevLeftNormal : prevLeftNormal};
+            const QPointF innerNextNormal{isRightTurn ? -nextLeftNormal : nextLeftNormal};
+            const qreal signedSweep{isRightTurn ? sweepAngle : -sweepAngle};
+
+            QList<QPointF> &outerPoints{isRightTurn ? leftPoints : rightPoints};
+            QList<QPointF> &innerPoints{isRightTurn ? rightPoints : leftPoints};
+
+            const int capSteps{std::clamp(static_cast<int>(qCeil(sweepAngle * radius / minDistance)), 3, 13)};
+            const QPointF startRadiusVec{outerNormal * radius};
+            for (int i = 0; i <= capSteps; i++) {
+                const qreal delta{static_cast<qreal>(i) / capSteps};
+                const QPointF outerPt{cur.point + rotateVector(startRadiusVec, signedSweep * delta)};
+                if (i == capSteps || Math::dist(outerPoints.back(), outerPt) >= minDistance) {
+                    outerPoints.push_back(outerPt);
+                }
+            }
+
+            const QPointF innerEntry{cur.point + innerPrevNormal * radius};
+            const QPointF innerExit{cur.point + innerNextNormal * radius};
+            if (Math::dist(innerPoints.back(), innerEntry) >= minDistance) {
+                innerPoints.push_back(innerEntry);
+            }
+            if (Math::dist(innerPoints.back(), innerExit) >= minDistance) {
+                innerPoints.push_back(innerExit);
+            }
+        } else {
+            const QPointF tangent{unitVector(prevUnit + nextUnit)};
+            const QPointF perpVec{QPointF{tangent.y(), -tangent.x()} * radius};
+            const QPointF newLeft{cur.point + perpVec};
+            const QPointF newRight{cur.point - perpVec};
+
+            if (dotProduct(newLeft - leftPoints.back(), tangent) >= 0.0 && Math::dist(leftPoints.back(), newLeft) >= minDistance) {
+                leftPoints.push_back(newLeft);
+            }
+            if (dotProduct(newRight - rightPoints.back(), tangent) >= 0.0 && Math::dist(rightPoints.back(), newRight) >= minDistance) {
+                rightPoints.push_back(newRight);
+            }
         }
     }
-    insertRegularPoint(points.back(), points.back(), *std::prev(points.end(), 2), true);
-    std::swap(leftPoints.back(), rightPoints.back());
 
-    constexpr int steps{26};
+    appendEndpoint(points.back());
+
+    const auto appendSemiCircleCap = [&](QList<QPointF> &targetPoints, const QPointF &center, const qreal capRadius) -> void {
+        const int steps{std::clamp(static_cast<int>(qCeil(std::numbers::pi * capRadius / minDistance)), 6, 24)};
+        const QPointF radiusVector{targetPoints.back() - center};
+        for (int i = 1; i < steps; i++) {
+            const qreal delta{static_cast<qreal>(i) / steps};
+            targetPoints.push_back(rotateVector(radiusVector, std::numbers::pi * delta) + center);
+        }
+    };
 
     // drawing the end cap
-    {
-        const QPointF radiusVector{leftPoints.back() - points.back().point};
-        for (int i = 0; i <= steps; i++) {
-            const qreal delta{static_cast<qreal>(i) / steps};
-            const QPointF point{QPointF{rotateVector(radiusVector, PI * delta) + points.back().point}};
-            leftPoints.push_back(point);
-        }
-    }
+    appendSemiCircleCap(leftPoints, points.back().point, clampedRadius(points.back()));
 
     std::reverse(rightPoints.begin(), rightPoints.end());
 
     // drawing the start cap
-    {
-        const QPointF radiusVector{rightPoints.back() - points.front().point};
-        for (int i = 0; i <= steps; i++) {
-            const qreal delta{static_cast<qreal>(i) / steps};
-            const QPointF point{QPointF{rotateVector(radiusVector, PI * delta) + points.front().point}};
-            rightPoints.push_back(point);
-        }
-    }
+    appendSemiCircleCap(rightPoints, points.front().point, clampedRadius(points.front()));
 
     return leftPoints + rightPoints;
 }
 
 QPainterPath getStrokePath(const QList<QPointF> &points)
 {
-    if (points.isEmpty()) {
+    if (points.size() < 3) {
         return {};
     }
 
     QPainterPath path;
-    path.moveTo(points[0]);
+    path.moveTo((points.back() + points.front()) / 2.0);
 
     for (qsizetype pos = 0; pos < points.size(); pos++) {
         const QPointF curPoint{points[pos]};
@@ -286,12 +265,21 @@ QPainterPath getStrokePath(const QList<QPointF> &points)
 
 QPainterPath getStrokeOutline(const QList<StrokePoint> &points)
 {
+    if (points.isEmpty()) {
+        return {};
+    }
+
     QPainterPath path;
     path.moveTo(points[0].point);
 
+    if (points.size() == 1) {
+        path.lineTo(points[0].point);
+        return path;
+    }
+
     for (qsizetype pos = 0; pos < points.size() - 1; pos++) {
         const QPointF curPoint{points[pos].point};
-        const QPointF nextPoint{points[(pos + 1) % points.size()].point};
+        const QPointF nextPoint{points[pos + 1].point};
         const QPointF midPoint{(curPoint + nextPoint) / 2.0};
 
         path.quadTo(curPoint, midPoint);

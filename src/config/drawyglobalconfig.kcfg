@@ -42,7 +42,7 @@
   </group>
   <group name="Freehand">
    <entry name="Streamline" type="Double">
-     <default>0.5</default>
+     <default>0.7</default>
    </entry>
    <entry name="Thinning" type="Double">
      <default>0.5</default>
