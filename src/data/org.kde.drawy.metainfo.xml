@@ -237,16 +237,17 @@
       <description>
         <p>Thanks to Abdelhadi Wael, text editing has been overhauled with rich text formatting (bold, italic, underline, strikethrough, font family, alignment, and lists), word wrapping, undo/redo, spell checking, HTML paste with clickable hyperlinks, and improved Input Method (IME) support.</p>
         <p>Added multi-page support, allowing you to create, switch between, rename, and save multiple pages in a single document.</p>
-        <p>Added the ability to lock and unlock items to prevent accidental selection, movement, or editing.</p>
-        <p>Fixed an issue where basic shapes could not be changed once selected (bug 519895).</p>
-        <p>Added support for exporting only the selected elements as an image.</p>
-        <p>Added a "What's New" dialog to highlight recent changes.</p>
+        <p>Improved the freehand drawing experience by making strokes look and feel much better than before</p>
         <p>Added trackpad pinch-to-zoom and horizontal canvas scrolling using Shift + scroll.</p>
+        <p>Added the ability to lock and unlock items to prevent accidental selection, movement, or editing.</p>
+        <p>Added support for exporting only the selected elements as an image.</p>
         <p>Added a partially contained selection mode and made overlap selection the default behavior.</p>
+        <p>Added a "What's New" dialog to highlight recent changes.</p>
+        <p>Added KDE User Feedback integration and Undo/Redo tooltips (bug 519894), along with various UI consistency improvements.</p>
         <p>Allowed dragging items directly without selecting them first, and improved resizing for multiple objects.</p>
+        <p>Fixed an issue where basic shapes could not be changed once selected (bug 519895).</p>
         <p>Fixed transform handle hit boxes to scale consistently with zoom, and prevented lines from jumping when clicking a handle.</p>
         <p>Fixed image aspect ratio preservation, multi-item drag-and-drop positioning, and incorrect initial canvas scaling on launch.</p>
-        <p>Added KDE User Feedback integration and Undo/Redo tooltips (bug 519894), along with various UI consistency improvements.</p>
       </description>
     </release>
     <release version="1.0.2" date="2026-06-23">
