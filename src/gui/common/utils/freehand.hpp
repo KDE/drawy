@@ -14,19 +14,16 @@ namespace Common::Utils::Freehand
 {
 struct StrokePoint {
     QPointF point;
+    QPointF vector;
     qreal pressure{1.0};
 };
 
 inline constexpr qreal minStreamline = 0.15;
 inline constexpr qreal streamlineRange = 0.85;
 
-inline qreal streamline = 0.5;
+inline qreal streamline = 0.7;
 inline qreal thinning = 0.5;
 inline constexpr qreal smoothing = 0.5;
-
-inline const qreal t = minStreamline + (1 - streamline) * streamlineRange;
-inline constexpr qreal epsilon = 1e3; // for precision
-inline constexpr qreal PI = 3.14592654;
 
 LIBDRAWYGUI_EXPORT void updateSettings();
 
@@ -54,8 +51,8 @@ getStroke(const QList<QPointF> &points, const QList<qreal> &pressures, const boo
  * @param pressures a QList of pressure values from 0.0 to 1.0
  * @param simulatePressure whether to simulate pressure based on distance or use
  * values from `pressures`
- * @returns a QList of QPointF with the same number of points but with less
- * noise and smoother
+ * @param thickness thickness of the polygon in pixels
+ * @returns a QList of smoothed StrokePoints
  */
 [[nodiscard]] QList<StrokePoint>
 getStrokePoints(const QList<QPointF> &points, const QList<qreal> &pressures, const bool simulatePressure, const qreal thickness);
