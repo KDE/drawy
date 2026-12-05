@@ -54,11 +54,11 @@ public:
             return 1;
         case Type::StrokeStyle:
             return 2;
-        case Type::BackgroundColor:
-            return 3;
-        case Type::BackgroundStyle:
-            return 4;
         case Type::StrokeWidth:
+            return 3;
+        case Type::BackgroundColor:
+            return 4;
+        case Type::BackgroundStyle:
             return 5;
         case Type::StartArrowType:
             return 6;
