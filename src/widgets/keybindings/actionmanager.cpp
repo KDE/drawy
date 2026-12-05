@@ -114,13 +114,19 @@ ActionManager::ActionManager(KActionCollection *actionCollection, ApplicationCon
                      {QKeySequence(QKeyCombination(Qt::Key_P)), QKeySequence(QKeyCombination(Qt::Key_B))},
                      Tool::Type::Freeform);
     createToolAction(Action::SwitchToEraserTool, i18nc("@action", "Eraser Tool"), {QKeySequence(QKeyCombination(Qt::Key_E))}, Tool::Type::Eraser);
-    createToolAction(Action::SwitchToSelectionTool, i18nc("@action", "Selection Tool"), {QKeySequence(QKeyCombination(Qt::Key_S))}, Tool::Type::Selection);
+    createToolAction(Action::SwitchToSelectionTool,
+                     i18nc("@action", "Selection Tool"),
+                     {QKeySequence(QKeyCombination(Qt::Key_S)), QKeySequence(QKeyCombination(Qt::Key_V))},
+                     Tool::Type::Selection);
     createToolAction(Action::SwitchToRectangleTool, i18nc("@action", "Rectangle Tool"), {QKeySequence(QKeyCombination(Qt::Key_R))}, Tool::Type::Rectangle);
     createToolAction(Action::SwitchToEllipseTool, i18nc("@action", "Ellipse Tool"), {QKeySequence(QKeyCombination(Qt::Key_O))}, Tool::Type::Ellipse);
     createToolAction(Action::SwitchToLineTool, i18nc("@action", "Line Tool"), {QKeySequence(QKeyCombination(Qt::Key_L))}, Tool::Type::Line);
     createToolAction(Action::SwitchToTextTool, i18nc("@action", "Text Tool"), {QKeySequence(QKeyCombination(Qt::Key_T))}, Tool::Type::Text);
     createToolAction(Action::SwitchToArrowTool, i18nc("@action", "Arrow Tool"), {QKeySequence(QKeyCombination(Qt::Key_A))}, Tool::Type::Arrow);
-    createToolAction(Action::SwitchToMoveTool, i18nc("@action", "Move Tool"), {QKeySequence(QKeyCombination(Qt::Key_M))}, Tool::Type::Move);
+    createToolAction(Action::SwitchToMoveTool,
+                     i18nc("@action", "Move Tool"),
+                     {QKeySequence(QKeyCombination(Qt::Key_M)), QKeySequence(QKeyCombination(Qt::Key_H))},
+                     Tool::Type::Move);
     createToolAction(Action::SwitchToImageTool, i18nc("@action", "Image Tool"), {QKeySequence(QKeyCombination(Qt::Key_I))}, Tool::Type::Image);
     createToolAction(Action::SwitchToDiamondTool, i18nc("@action", "Diamond Tool"), {QKeySequence(QKeyCombination(Qt::Key_D))}, Tool::Type::Diamond);
 
