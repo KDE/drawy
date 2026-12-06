@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 00:57+0000\n"
-"PO-Revision-Date: 2026-11-30 19:56+0300\n"
+"POT-Creation-Date: 2026-12-06 03:21+0000\n"
+"PO-Revision-Date: 2026-06-26 19:06+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.04.2\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -57,23 +57,23 @@ msgstr "Geliştirici"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Abdelhadi Wael"
-msgstr "Abdelhadi Wael"
+msgstr ""
 
 #: apps/main.cpp:53
 #, kde-format
 msgid "GSoc 2026 developper (Improve text component)"
-msgstr "GSoC 2026 geliştiricisi (metin bileşeni iyileştirmeleri)"
+msgstr ""
 
 #: apps/main.cpp:54
 #, kde-format
 msgctxt "@info:credit"
 msgid "Nikolay Kochulin"
-msgstr "Nikolay Koçulin"
+msgstr ""
 
 #: apps/main.cpp:54
 #, kde-format
 msgid "Bug Fixing. Import/Export Files"
-msgstr "Hata düzeltmeleri, içe/dışa aktarma düzeltmeleri"
+msgstr ""
 
 #: apps/main.cpp:64
 #, kde-format
@@ -86,91 +86,90 @@ msgstr "İsteğe bağlı bir “dosya” argümanı "
 msgid "Your handy, infinite brainstorming tool!"
 msgstr "Kullanışlı, sınırsız beyin fırtınası aracın!"
 
-#: gui/properties/property.cpp:117
+#: gui/properties/property.cpp:113
 #, kde-format
 msgid "Change Stroke Width"
 msgstr "Vuruş Genişliğini Değiştir"
 
-#: gui/properties/property.cpp:119
+#: gui/properties/property.cpp:115
 #, kde-format
 msgid "Change Stroke Color"
 msgstr "Vuruş Rengini Değiştir"
 
-#: gui/properties/property.cpp:121
+#: gui/properties/property.cpp:117
 #, kde-format
 msgid "Change Opacity"
 msgstr "Matlığı Değiştir"
 
-#: gui/properties/property.cpp:123
-#, kde-format
+#: gui/properties/property.cpp:119
+#, fuzzy, kde-format
+#| msgid "Change Font Size"
 msgid "Change Font Family"
-msgstr "Yazı Tipi Ailesini Değiştir"
+msgstr "Yazıtipi Puntosunu Değiştir"
 
-#: gui/properties/property.cpp:125
+#: gui/properties/property.cpp:121
 #, kde-format
 msgid "Change Font Size"
-msgstr "Yazı Tipi Puntosunu Değiştir"
+msgstr "Yazıtipi Puntosunu Değiştir"
 
-#: gui/properties/property.cpp:127
-#, kde-format
+#: gui/properties/property.cpp:123
+#, fuzzy, kde-format
+#| msgid "Change Font Size"
 msgid "Change Font Style"
-msgstr "Yazı Tipi Stilini Değiştir"
+msgstr "Yazıtipi Puntosunu Değiştir"
 
-#: gui/properties/property.cpp:129
+#: gui/properties/property.cpp:125
 #, kde-format
 msgid "Change Eraser Size"
 msgstr "Silgi Boyutunu Değiştir"
 
-#: gui/properties/property.cpp:131
+#: gui/properties/property.cpp:127
 #: widgets/properties/widgets/actionswidget.cpp:49
 #, kde-format
 msgid "Actions"
 msgstr "Eylemler"
 
-#: gui/properties/property.cpp:133
+#: gui/properties/property.cpp:129
 #, kde-format
 msgid "Change Stroke Style"
-msgstr "Vuruş Stilini Değiştir"
+msgstr "Vuruş Biçemini Değiştir"
 
-#: gui/properties/property.cpp:135
+#: gui/properties/property.cpp:131
 #, kde-format
 msgid "Change Background Color"
 msgstr "Arka Plan Rengini Değiştir"
 
-#: gui/properties/property.cpp:137
+#: gui/properties/property.cpp:133
 #, kde-format
 msgid "Change Background Style"
-msgstr "Arka Plan Stilini Değiştir"
+msgstr "Arka Plan Biçemini Değiştir"
 
-#: gui/properties/property.cpp:139
+#: gui/properties/property.cpp:135
 #, kde-format
 msgid "Change Start Arrow Head"
 msgstr "Ok Kuyruğunu Değiştir"
 
-#: gui/properties/property.cpp:141
+#: gui/properties/property.cpp:137
 #, kde-format
 msgid "Change End Arrow Head"
 msgstr "Ok Başını Değiştir"
 
-#: gui/properties/property.cpp:146
-#, kde-format
+#: gui/properties/property.cpp:142
+#, fuzzy, kde-format
+#| msgid "Alignment"
 msgid "Change Text Alignment"
-msgstr "Metin Hizalamasını Değiştir"
+msgstr "Hizalama"
 
-#: gui/properties/property.cpp:148 widgets/command/zordercommand.cpp:87
+#: gui/properties/property.cpp:144 widgets/command/zordercommand.cpp:87
 #, kde-format
 msgid "Change ZOrder"
 msgstr "Z Sırasını Değiştir"
 
-#: gui/properties/property.cpp:150
-#, kde-format
-msgid "Change Corner Rectangle Type"
-msgstr "Dörtgen Köşesi Türünü Değiştir"
-
-#: gui/properties/property.cpp:152
-#, kde-format
+#: gui/properties/property.cpp:146
+#, fuzzy, kde-format
+#| msgid "Change Stroke Style"
 msgid "Change List Style"
-msgstr "Liste Stilini Değiştir"
+msgstr "Vuruş Biçemini Değiştir"
 
 #: plugins/basicshapes/basicshapesplugin.cpp:31
 #, kde-format
@@ -195,16 +194,20 @@ msgid "Align Items"
 msgstr "Ögeleri Hizala"
 
 #: widgets/command/commandhistory.cpp:72
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "UIContext|"
+#| msgid "Undo"
 msgctxt "@info:tooltip"
 msgid "Undo: %1"
-msgstr "Geri Al: %1"
+msgstr "Koyu Kip"
 
 #: widgets/command/commandhistory.cpp:73
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "UIContext|"
+#| msgid "Redo"
 msgctxt "@info:tooltip"
 msgid "Redo: %1"
-msgstr "Yinele: %1"
+msgstr "Yinele"
 
 #: widgets/command/deselectcommand.cpp:48
 #, kde-format
@@ -280,19 +283,21 @@ msgstr "%​100"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Reset Zoom"
-msgstr "Yakınlaştırmayı sıfırla"
+msgstr "Yakınlaştırmayı Sıfırla"
 
 #: widgets/components/bottomleftwidgets.cpp:89
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Manage Pages"
-msgstr "Sayfaları yönet"
+msgstr ""
 
 #: widgets/components/bottomleftwidgets.cpp:135
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label, percent value"
+#| msgid "%1%"
 msgctxt "@action:button page name"
 msgid "%1"
-msgstr "%1"
+msgstr "%​%1"
 
 #: widgets/components/toolbar.cpp:63
 #, kde-format
@@ -310,7 +315,7 @@ msgstr "Daha fazla araç"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Open Menu"
-msgstr "Menüyü aç"
+msgstr "Menüyü Aç"
 
 #: widgets/context/aboutdata.cpp:13
 #, kde-format
@@ -323,72 +328,73 @@ msgid "Your handy, infinite  brainstorming tool!"
 msgstr "Kullanışlı, sınırsız beyin fırtınası aracın!"
 
 #: widgets/context/applicationcontext.cpp:52
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Untitled.%1"
 msgctxt "Default unsaved file name"
 msgid "Untitled"
-msgstr "Başlıksız"
+msgstr "Başlıksız.%1"
 
-#: widgets/context/uicontext.cpp:70
+#: widgets/context/uicontext.cpp:68
 #, kde-format
 msgctxt "@action:button"
 msgid "Selection"
 msgstr "Seçim"
 
-#: widgets/context/uicontext.cpp:71
+#: widgets/context/uicontext.cpp:69
 #, kde-format
 msgctxt "@action:button"
 msgid "Free Form"
-msgstr "Serbest çizim"
+msgstr "Serbest Çizim"
 
-#: widgets/context/uicontext.cpp:72
+#: widgets/context/uicontext.cpp:70
 #, kde-format
 msgctxt "@action:button"
 msgid "Rectangle"
 msgstr "Dörtgen"
 
-#: widgets/context/uicontext.cpp:73
+#: widgets/context/uicontext.cpp:71
 #, kde-format
 msgctxt "@action:button"
 msgid "Diamond"
 msgstr "Elmas"
 
-#: widgets/context/uicontext.cpp:74
+#: widgets/context/uicontext.cpp:72
 #, kde-format
 msgctxt "@action:button"
 msgid "Ellipse"
 msgstr "Elips"
 
-#: widgets/context/uicontext.cpp:75
+#: widgets/context/uicontext.cpp:73
 #, kde-format
 msgctxt "@action:button"
 msgid "Arrow"
 msgstr "Ok"
 
-#: widgets/context/uicontext.cpp:76
+#: widgets/context/uicontext.cpp:74
 #, kde-format
 msgctxt "@action:button"
 msgid "Line"
 msgstr "Çizgi"
 
-#: widgets/context/uicontext.cpp:77
+#: widgets/context/uicontext.cpp:75
 #, kde-format
 msgctxt "@action:button"
 msgid "Eraser"
 msgstr "Silgi"
 
-#: widgets/context/uicontext.cpp:78
+#: widgets/context/uicontext.cpp:76
 #, kde-format
 msgctxt "@action:button"
 msgid "Text"
 msgstr "Metin"
 
-#: widgets/context/uicontext.cpp:79
+#: widgets/context/uicontext.cpp:77
 #, kde-format
 msgctxt "@action:button"
 msgid "Move"
-msgstr "Taşı"
+msgstr "Taşıma"
 
-#: widgets/context/uicontext.cpp:272
+#: widgets/context/uicontext.cpp:265
 #, kde-format
 msgctxt ""
 "Title of a submenu inside the context menu which allows users to reorder "
@@ -396,25 +402,27 @@ msgctxt ""
 msgid "Reorder"
 msgstr "Yeniden Sırala"
 
-#: widgets/context/uicontext.cpp:283
+#: widgets/context/uicontext.cpp:276
 #, kde-format
 msgctxt ""
 "Title of a submenu inside the context menu which allows users to align items"
 msgid "Align"
 msgstr "Hizala"
 
-#: widgets/context/uicontext.cpp:373
+#: widgets/context/uicontext.cpp:364
 #, kde-format
 msgid "No Suggestions"
-msgstr "Öneri Yok"
+msgstr ""
 
-#: widgets/context/uicontext.cpp:378
+#: widgets/context/uicontext.cpp:369
 #, kde-format
 msgid "Add to Dictionary"
-msgstr "Sözlüğe Ekle"
+msgstr ""
 
-#: widgets/context/uicontext.cpp:383
-#, kde-format
+#: widgets/context/uicontext.cpp:374
+#, fuzzy, kde-format
+#| msgctxt "MainWindow|"
+#| msgid "Ignore"
 msgid "Ignore"
 msgstr "Yok Say"
 
@@ -445,7 +453,7 @@ msgstr "Giriş"
 #: widgets/dialog/configuresettingsdialog.cpp:52
 #, kde-format
 msgid "Spell Checking"
-msgstr "Yazım Denetimi"
+msgstr ""
 
 #: widgets/dialog/configuresettingsdialog.cpp:58
 #, kde-format
@@ -456,7 +464,7 @@ msgstr "Çeşitli"
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "User Feedback"
-msgstr "Kullanıcı Geri Bildirimi"
+msgstr ""
 
 #: widgets/dialog/general/autosavewidget.cpp:22
 #, kde-format
@@ -548,45 +556,48 @@ msgstr ""
 "Basıncın çizgi kalınlığında ne kadar değişikliğe yol açacağını denetler."
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Freehand Settings"
 msgid "Selection Settings"
-msgstr "Seçim Ayarları"
+msgstr "Serbest Çizim Ayarları"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:15
 #, kde-format
 msgctxt "@option:radio"
 msgid "Select items fully contained"
-msgstr "Tümüyle içerilmiş ögeleri seç"
+msgstr ""
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:16
 #, kde-format
 msgctxt "@option:radio"
 msgid "Select items mostly contained"
-msgstr "Çoğu içerilmiş ögeleri seç"
+msgstr ""
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:17
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Selection Tool"
 msgctxt "@option:radio"
 msgid "Select items on overlap"
-msgstr "Üzerine gelinen ögeleri seç"
+msgstr "Seçim Aracı"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:19
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only items completely inside the selection box will be selected"
-msgstr "Yalnızca tümüyle seçim kutusunun içinde olan ögeler seçilir"
+msgstr ""
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:20
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Items mostly in the selection box will be selected"
-msgstr "Çoğunluğu seçim kutusunun içinde olan ögeler seçilir"
+msgstr ""
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:21
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Any item touching the selection box will be selected"
-msgstr "Seçim kutusuna dokunan herhangi bir öge seçilir"
+msgstr ""
 
 #: widgets/dialog/misc/powermanagerwidget.cpp:13
 #, kde-format
@@ -614,281 +625,277 @@ msgstr "Hata ayıklama kipini etkinleştir"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
-msgstr "Kullanıcı geri bildirimi seçeneklerini listeler"
+msgstr ""
 
 #: widgets/jobs/deserializejob.cpp:87
 #, kde-format
 msgid "Page 1"
-msgstr "Sayfa 1"
+msgstr ""
 
-#: widgets/keybindings/actionmanager.cpp:93
-#: widgets/keybindings/actionmanager.cpp:98
+#: widgets/keybindings/actionmanager.cpp:92
+#: widgets/keybindings/actionmanager.cpp:97
 #, kde-format
 msgctxt "@action"
 msgid "Export as Image"
-msgstr "Görsel Olarak Dışa Aktar"
+msgstr "GÖrsel Olarak Dışa Aktar"
 
-#: widgets/keybindings/actionmanager.cpp:100
+#: widgets/keybindings/actionmanager.cpp:99
 #, kde-format
 msgctxt "@action"
 msgid "Group Items"
 msgstr "Ögeleri Grupla"
 
-#: widgets/keybindings/actionmanager.cpp:103
+#: widgets/keybindings/actionmanager.cpp:102
 #, kde-format
 msgctxt "@action"
 msgid "Ungroup Items"
 msgstr "Ögeleri Gruptan Çıkar"
 
-#: widgets/keybindings/actionmanager.cpp:108
+#: widgets/keybindings/actionmanager.cpp:107
 #, kde-format
 msgctxt "@action"
 msgid "Delete"
 msgstr "Sil"
 
-#: widgets/keybindings/actionmanager.cpp:110
+#: widgets/keybindings/actionmanager.cpp:109
 #, kde-format
 msgctxt "@action"
 msgid "Clear Canvas"
 msgstr "Tuvali Temizle"
 
-#: widgets/keybindings/actionmanager.cpp:113
+#: widgets/keybindings/actionmanager.cpp:112
 #, kde-format
 msgctxt "@action"
 msgid "Freeform Tool"
 msgstr "Serbest Çizim Aracı"
 
-#: widgets/keybindings/actionmanager.cpp:116
+#: widgets/keybindings/actionmanager.cpp:115
 #, kde-format
 msgctxt "@action"
 msgid "Eraser Tool"
 msgstr "Silgi Aracı"
 
-#: widgets/keybindings/actionmanager.cpp:117
+#: widgets/keybindings/actionmanager.cpp:116
 #, kde-format
 msgctxt "@action"
 msgid "Selection Tool"
 msgstr "Seçim Aracı"
 
-#: widgets/keybindings/actionmanager.cpp:118
+#: widgets/keybindings/actionmanager.cpp:117
 #, kde-format
 msgctxt "@action"
 msgid "Rectangle Tool"
 msgstr "Dörtgen Aracı"
 
-#: widgets/keybindings/actionmanager.cpp:119
+#: widgets/keybindings/actionmanager.cpp:118
 #, kde-format
 msgctxt "@action"
 msgid "Ellipse Tool"
 msgstr "Elips Aracı"
 
-#: widgets/keybindings/actionmanager.cpp:120
+#: widgets/keybindings/actionmanager.cpp:119
 #, kde-format
 msgctxt "@action"
 msgid "Line Tool"
 msgstr "Çizgi Aracı"
 
-#: widgets/keybindings/actionmanager.cpp:121
+#: widgets/keybindings/actionmanager.cpp:120
 #, kde-format
 msgctxt "@action"
 msgid "Text Tool"
 msgstr "Metin Aracı"
 
-#: widgets/keybindings/actionmanager.cpp:122
+#: widgets/keybindings/actionmanager.cpp:121
 #, kde-format
 msgctxt "@action"
 msgid "Arrow Tool"
 msgstr "Ok Aracı"
 
-#: widgets/keybindings/actionmanager.cpp:123
+#: widgets/keybindings/actionmanager.cpp:122
 #, kde-format
 msgctxt "@action"
 msgid "Move Tool"
 msgstr "Taşıma Aracı"
 
-#: widgets/keybindings/actionmanager.cpp:124
+#: widgets/keybindings/actionmanager.cpp:123
 #, kde-format
 msgctxt "@action"
 msgid "Image Tool"
 msgstr "Görsel Aracı"
 
-#: widgets/keybindings/actionmanager.cpp:125
+#: widgets/keybindings/actionmanager.cpp:124
 #, kde-format
 msgctxt "@action"
 msgid "Diamond Tool"
 msgstr "Elmas Aracı"
 
-#: widgets/keybindings/actionmanager.cpp:127
+#: widgets/keybindings/actionmanager.cpp:126
 #, kde-format
 msgctxt "@action"
 msgid "Send To Back"
 msgstr "Arkaya Gönder"
 
-#: widgets/keybindings/actionmanager.cpp:130
+#: widgets/keybindings/actionmanager.cpp:129
 #, kde-format
 msgctxt "@action"
 msgid "Send Backward"
 msgstr "Arkaya Doğru Gönder"
 
-#: widgets/keybindings/actionmanager.cpp:133
+#: widgets/keybindings/actionmanager.cpp:132
 #, kde-format
 msgctxt "@action"
 msgid "Bring Forward"
 msgstr "Öne Doğru Getir"
 
-#: widgets/keybindings/actionmanager.cpp:136
+#: widgets/keybindings/actionmanager.cpp:135
 #, kde-format
 msgctxt "@action"
 msgid "Bring To Front"
 msgstr "Öne Getir"
 
-#: widgets/keybindings/actionmanager.cpp:140
+#: widgets/keybindings/actionmanager.cpp:139
 #, kde-format
 msgctxt "@action"
 msgid "Align Top"
 msgstr "Üste Hizala"
 
-#: widgets/keybindings/actionmanager.cpp:143
+#: widgets/keybindings/actionmanager.cpp:142
 #, kde-format
 msgctxt "@action"
 msgid "Center Vertically"
 msgstr "Dikey Olarak Hizala"
 
-#: widgets/keybindings/actionmanager.cpp:146
+#: widgets/keybindings/actionmanager.cpp:145
 #, kde-format
 msgctxt "@action"
 msgid "Align Bottom"
 msgstr "Alta Hizala"
 
-#: widgets/keybindings/actionmanager.cpp:149
+#: widgets/keybindings/actionmanager.cpp:148
 #, kde-format
 msgctxt "@action"
 msgid "Align Left"
 msgstr "Sola Hizala"
 
-#: widgets/keybindings/actionmanager.cpp:152
+#: widgets/keybindings/actionmanager.cpp:151
 #, kde-format
 msgctxt "@action"
 msgid "Center Horizontally"
 msgstr "Yatay Olarak Hizala"
 
-#: widgets/keybindings/actionmanager.cpp:155
+#: widgets/keybindings/actionmanager.cpp:154
 #, kde-format
 msgctxt "@action"
 msgid "Align Right"
 msgstr "Sağa Hizala"
 
-#: widgets/keybindings/actionmanager.cpp:159
+#: widgets/keybindings/actionmanager.cpp:158
 #, kde-format
 msgctxt "@action"
 msgid "Lock"
-msgstr "Kilitle"
+msgstr ""
 
-#: widgets/keybindings/actionmanager.cpp:161
+#: widgets/keybindings/actionmanager.cpp:160
 #, kde-format
 msgctxt "@action"
 msgid "Unlock"
-msgstr "Kilidi Aç"
+msgstr ""
 
 #: widgets/keybindings/actionmanager.cpp:163
 #, kde-format
 msgctxt "@action"
-msgid "Add to Library"
-msgstr "Kitaplığa Ekle"
-
-#: widgets/keybindings/actionmanager.cpp:166
-#, kde-format
-msgctxt "@action"
 msgid "Create New Page"
-msgstr "Yeni Sayfa Oluştur"
+msgstr ""
 
-#: widgets/keybindings/actionmanager.cpp:171 widgets/page/pageslistview.cpp:154
-#, kde-format
+#: widgets/keybindings/actionmanager.cpp:168 widgets/page/pageslistview.cpp:154
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Delete"
 msgctxt "@action"
 msgid "Delete Page"
-msgstr "Sayfayı Sil"
+msgstr "Sil"
 
-#: widgets/keybindings/actionmanager.cpp:173
+#: widgets/keybindings/actionmanager.cpp:170
 #, kde-format
 msgctxt "@action"
 msgid "Next Page"
-msgstr "Sonraki Sayfa"
+msgstr ""
 
-#: widgets/keybindings/actionmanager.cpp:179
+#: widgets/keybindings/actionmanager.cpp:176
 #, kde-format
 msgctxt "@action"
 msgid "Previous Page"
-msgstr "Önceki Sayfa"
+msgstr ""
 
-#: widgets/keybindings/actionmanager.cpp:185
+#: widgets/keybindings/actionmanager.cpp:182
 #, kde-format
 msgctxt "@action"
 msgid "Debug"
 msgstr "Hata Ayıkla"
 
-#: widgets/keybindings/actionmanager.cpp:187
+#: widgets/keybindings/actionmanager.cpp:184
 #, kde-format
 msgctxt "@action"
 msgid "What's new"
-msgstr "Neler Yeni"
+msgstr ""
 
-#: widgets/keybindings/actionmanager.cpp:580
+#: widgets/keybindings/actionmanager.cpp:575
 #, kde-format
 msgid "Untitled.%1"
 msgstr "Başlıksız.%1"
 
-#: widgets/keybindings/actionmanager.cpp:582
-#: widgets/keybindings/actionmanager.cpp:658
+#: widgets/keybindings/actionmanager.cpp:577
+#: widgets/keybindings/actionmanager.cpp:653
 #, kde-format
 msgid "Drawy (*.%1)"
 msgstr "Drawy (*.%1)"
 
-#: widgets/keybindings/actionmanager.cpp:583
+#: widgets/keybindings/actionmanager.cpp:578
 #, kde-format
 msgctxt "@title:window"
 msgid "Save File"
 msgstr "Dosyayı Kaydet"
 
-#: widgets/keybindings/actionmanager.cpp:604
+#: widgets/keybindings/actionmanager.cpp:599
 #, kde-format
 msgctxt "@action"
 msgid "Do you really want to clear the canvas?"
 msgstr "Tuvali temizlemeyi gerçekten istiyor musunuz?"
 
-#: widgets/keybindings/actionmanager.cpp:605
+#: widgets/keybindings/actionmanager.cpp:600
 #, kde-format
 msgctxt "@action"
 msgid "Clear"
 msgstr "Temizle"
 
-#: widgets/keybindings/actionmanager.cpp:661
+#: widgets/keybindings/actionmanager.cpp:656
 #, kde-format
 msgctxt "@title:window"
 msgid "Open File"
 msgstr "Dosya Aç"
 
-#: widgets/keybindings/actionmanager.cpp:674
+#: widgets/keybindings/actionmanager.cpp:669
 #, kde-format
 msgid "Untitled.svg"
 msgstr "Başlıksız.svg"
 
-#: widgets/keybindings/actionmanager.cpp:677
+#: widgets/keybindings/actionmanager.cpp:672
 #, kde-format
 msgid "SVG (*.svg)"
 msgstr "SVG (*.svg)"
 
-#: widgets/keybindings/actionmanager.cpp:678
+#: widgets/keybindings/actionmanager.cpp:673
 #, kde-format
 msgid "PNG (*.png)"
 msgstr "PNG (*.png)"
 
-#: widgets/keybindings/actionmanager.cpp:682
+#: widgets/keybindings/actionmanager.cpp:677
 #, kde-format
 msgctxt "@title:window"
 msgid "Export to Image"
 msgstr "Görsel Olarak Dışa Aktar"
 
-#: widgets/keybindings/actionmanager.cpp:741
+#: widgets/keybindings/actionmanager.cpp:736
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
@@ -897,54 +904,64 @@ msgstr ""
 "“%1” belgesinde değişiklikler yapıldı.\n"
 "Değişikliklerinizi kaydetmek mi yoksa atmak mı istiyorsunuz?"
 
-#: widgets/keybindings/actionmanager.cpp:747
+#: widgets/keybindings/actionmanager.cpp:742
 #, kde-format
 msgctxt "@title:window"
 msgid "Action Required"
 msgstr "Eylem Gerekiyor"
 
-#: widgets/keybindings/actionmanager.cpp:765
+#: widgets/keybindings/actionmanager.cpp:760
 #, kde-format
 msgid "Unable to load \"%1\"."
-msgstr "“%1” yüklenemedi."
+msgstr ""
 
-#: widgets/keybindings/actionmanager.cpp:765
-#, kde-format
+#: widgets/keybindings/actionmanager.cpp:760
+#, fuzzy, kde-format
+#| msgctxt "@title:window"
+#| msgid "Save File"
 msgctxt "@title:window"
 msgid "Load File"
-msgstr "Dosya Yükle"
+msgstr "Dosyayı Kaydet"
 
-#: widgets/keybindings/actionmanager.cpp:794
-#, kde-format
+#: widgets/keybindings/actionmanager.cpp:789
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Do you really want to clear the canvas?"
 msgid "Do you really want to delete the page \"%1\" and its content?"
-msgstr "“%1” sayfasını ve içeriğini silmeyi gerçekten istiyor musunuz?"
+msgstr "Tuvali temizlemeyi gerçekten istiyor musunuz?"
 
-#: widgets/keybindings/actionmanager.cpp:795
-#, kde-format
+#: widgets/keybindings/actionmanager.cpp:790
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Delete"
 msgctxt "@title:window"
 msgid "Delete Page"
-msgstr "Sayfayı Sil"
+msgstr "Sil"
 
 #: widgets/page/page.cpp:43
 #, kde-format
 msgctxt "@label default page name"
 msgid "Page %1"
-msgstr "Sayfa %1"
+msgstr ""
 
 #: widgets/page/pageslistview.cpp:141
 #, kde-format
 msgctxt "@action"
 msgid "Rename…"
-msgstr "Yeniden Adlandır…"
+msgstr ""
 
 #: widgets/page/pageslistview.cpp:144
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "ZOrderWidget|"
+#| msgid "Move Up"
 msgctxt "@action"
 msgid "Move Up"
 msgstr "Yukarı Taşı"
 
 #: widgets/page/pageslistview.cpp:148
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "ZOrderWidget|"
+#| msgid "Move Down"
 msgctxt "@action"
 msgid "Move Down"
 msgstr "Aşağı Taşı"
@@ -1047,7 +1064,7 @@ msgstr "Köşegenel"
 #: widgets/properties/widgets/backgroundstylewidget.cpp:78
 #, kde-format
 msgid "Background Style"
-msgstr "Arka Plan Stili"
+msgstr "Arka Plan Biçemi"
 
 #: widgets/properties/widgets/colorwidgetbase.cpp:70
 #, kde-format
@@ -1059,23 +1076,6 @@ msgstr "Özel renk seç"
 #, kde-format
 msgid "Color"
 msgstr "Renk"
-
-#: widgets/properties/widgets/cornerrectangletypewidget.cpp:26
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Rounded Corner"
-msgstr "Yuvarlatılmış Köşe"
-
-#: widgets/properties/widgets/cornerrectangletypewidget.cpp:34
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Pointed Corner"
-msgstr "Sivri Köşe"
-
-#: widgets/properties/widgets/cornerrectangletypewidget.cpp:53
-#, kde-format
-msgid "Corner Type"
-msgstr "Köşe Türü"
 
 #: widgets/properties/widgets/endarrowtypewidget.cpp:20
 #, kde-format
@@ -1089,93 +1089,99 @@ msgid "Eraser Size"
 msgstr "Silgi Boyutu"
 
 #: widgets/properties/widgets/fontfamilywidget.cpp:79
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Font Size"
 msgid "Font Family"
-msgstr "Yazı Tipi Ailesi"
+msgstr "Yazıtipi Puntosu"
 
 #: widgets/properties/widgets/fontsizewidget.cpp:39
 #, kde-format
 msgid "Font Size"
-msgstr "Yazı Tipi Puntosu"
+msgstr "Yazıtipi Puntosu"
 
 #: widgets/properties/widgets/fontstylewidget.cpp:34
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Bold"
-msgstr "Kalın"
+msgstr ""
 
 #: widgets/properties/widgets/fontstylewidget.cpp:43
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Italic"
-msgstr "Yatık"
+msgstr ""
 
 #: widgets/properties/widgets/fontstylewidget.cpp:52
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Underlined"
-msgstr "Altı Çizili"
+msgstr ""
 
 #: widgets/properties/widgets/fontstylewidget.cpp:61
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Strikethrough"
-msgstr "Üzeri Çizili"
+msgstr ""
 
 #: widgets/properties/widgets/fontstylewidget.cpp:84
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Font Size"
 msgid "Font Style"
-msgstr "Yazı Tipi Stili"
+msgstr "Yazıtipi Puntosu"
 
 #: widgets/properties/widgets/liststylewidget.cpp:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Tooltip for arrow head"
+#| msgid "None"
 msgid "None"
 msgstr "Yok"
 
 #: widgets/properties/widgets/liststylewidget.cpp:27
 #, kde-format
 msgid "Bullet (Disc)"
-msgstr "Madde İmi (Disk)"
+msgstr ""
 
 #: widgets/properties/widgets/liststylewidget.cpp:28
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Full Circle"
 msgid "Bullet (Circle)"
-msgstr "Madde İmi (Daire)"
+msgstr "Tam Çember"
 
 #: widgets/properties/widgets/liststylewidget.cpp:29
 #, kde-format
 msgid "Bullet (Square)"
-msgstr "Madde İmi (Kare)"
+msgstr ""
 
 #: widgets/properties/widgets/liststylewidget.cpp:30
 #, kde-format
 msgid "Numbered (Decimal)"
-msgstr "Numaralandırılmış (Ondalık)"
+msgstr ""
 
 #: widgets/properties/widgets/liststylewidget.cpp:31
 #, kde-format
 msgid "Numbered (Lower Alpha)"
-msgstr "Numaralandırılmış (Küçük Alfa)"
+msgstr ""
 
 #: widgets/properties/widgets/liststylewidget.cpp:32
 #, kde-format
 msgid "Numbered (Upper Alpha)"
-msgstr "Numaralandırılmış (Büyük Alfa)"
+msgstr ""
 
 #: widgets/properties/widgets/liststylewidget.cpp:33
 #, kde-format
 msgid "Numbered (Lower Roman)"
-msgstr "Numaralandırılmış (Küçük Romen)"
+msgstr ""
 
 #: widgets/properties/widgets/liststylewidget.cpp:34
 #, kde-format
 msgid "Numbered (Upper Roman)"
-msgstr "Numaralandırılmış (Büyük Romen)"
+msgstr ""
 
 #: widgets/properties/widgets/liststylewidget.cpp:59
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Stroke Style"
 msgid "List Style"
-msgstr "Liste Stili"
+msgstr "Vuruş Biçemi"
 
 #: widgets/properties/widgets/opacitywidget.cpp:99
 #, kde-format
@@ -1203,7 +1209,7 @@ msgstr "Noktalı"
 #: widgets/properties/widgets/stokestylewidget.cpp:63
 #, kde-format
 msgid "Stroke Style"
-msgstr "Vuruş Stili"
+msgstr "Vuruş Biçemi"
 
 #: widgets/properties/widgets/strokecolorwidget.cpp:19
 #, kde-format
@@ -1216,19 +1222,25 @@ msgid "Thickness"
 msgstr "Kalınlık"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:36
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Align Left"
 msgctxt "@info:tooltip"
 msgid "Align Left"
 msgstr "Sola Hizala"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:45
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Align to Center"
 msgctxt "@info:tooltip"
 msgid "Align Center"
-msgstr "Ortaya Hizala"
+msgstr "Merkeze hizala"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:54
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Align Right"
 msgctxt "@info:tooltip"
 msgid "Align Right"
 msgstr "Sağa Hizala"
@@ -1237,12 +1249,13 @@ msgstr "Sağa Hizala"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Justify"
-msgstr "İki Yana Yasla"
+msgstr ""
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:101
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Alignment"
 msgid "Text Alignment"
-msgstr "Metin Hizalaması"
+msgstr "Hizalama"
 
 #: widgets/properties/widgets/zorderwidget.cpp:46
 #, kde-format
@@ -1263,21 +1276,13 @@ msgstr "Görsel Ekle"
 #: widgets/tools/texttool.cpp:152
 #, kde-format
 msgid "ctrl + click to open: %1"
-msgstr "Açmak için Kontrol+Tık: %1"
+msgstr ""
 
 #: widgets/window/window.cpp:207
 #, kde-format
 msgctxt "@title:window %1 is a filename"
 msgid "%1 — Drawy"
 msgstr "%1 — Drawy"
-
-#~ msgctxt "@action:button page name (index/count)"
-#~ msgid "%1 (%2/%3)"
-#~ msgstr "%1 (%2/%3)"
-
-#~ msgctxt "@label"
-#~ msgid "Pages"
-#~ msgstr "Sayfalar"
 
 #~ msgctxt "@info:tooltip"
 #~ msgid "Align to Middle"
@@ -1295,3 +1300,368 @@ msgstr "%1 — Drawy"
 
 #~ msgid "Line"
 #~ msgstr "Çizgi"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Arrow Tool"
+#~ msgstr "Ok aracı"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Diamond Tool"
+#~ msgstr "Elmas aracı"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Ellipse Tool"
+#~ msgstr "Elips aracı"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Eraser Tool"
+#~ msgstr "Silgi aracı"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Pen Tool"
+#~ msgstr "Kalem aracı"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Image Tool"
+#~ msgstr "Görsel Aracı"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Line Tool"
+#~ msgstr "Çizgi aracı"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Rectangle Tool"
+#~ msgstr "Dörtgen aracı"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Selection Tool"
+#~ msgstr "Seçim aracı"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Text Tool"
+#~ msgstr "Metin aracı"
+
+#~ msgid "Update Property"
+#~ msgstr "Özelliği Güncelle"
+
+#~ msgctxt "ActionsWidget|"
+#~ msgid "Actions"
+#~ msgstr "Eylemler"
+
+#~ msgctxt "ArrowStyleWidget|"
+#~ msgid "Arrow"
+#~ msgstr "Ok"
+
+#~ msgctxt "StokeStyleWidget|"
+#~ msgid "Solid"
+#~ msgstr "Katı"
+
+#~ msgctxt "QObject|"
+#~ msgid "Arrow Tool"
+#~ msgstr "Ok Aracı"
+
+#~ msgctxt "QObject|"
+#~ msgid "Ellipse Tool"
+#~ msgstr "Elips Aracı"
+
+#~ msgctxt "QObject|"
+#~ msgid "Eraser Tool"
+#~ msgstr "Silgi Aracı"
+
+#~ msgctxt "QObject|"
+#~ msgid "Line Tool"
+#~ msgstr "Çizgi Aracı"
+
+#~ msgctxt "QObject|"
+#~ msgid "Move Tool"
+#~ msgstr "Taşıma Aracı"
+
+#~ msgctxt "QObject|"
+#~ msgid "Rectangle Tool"
+#~ msgstr "Dörtgen Aracı"
+
+#~ msgctxt "QObject|"
+#~ msgid "Selection Tool"
+#~ msgstr "Seçim Aracı"
+
+#~ msgctxt "QObject|"
+#~ msgid "Text Tool"
+#~ msgstr "Metin Aracı"
+
+#~ msgctxt "ZOrderWidget|"
+#~ msgid "Move on Top"
+#~ msgstr "Üste Taşı"
+
+#~ msgctxt "ZOrderWidget|"
+#~ msgid "Move on Bottom"
+#~ msgstr "Alta Taşı"
+
+#~ msgctxt "QObject|"
+#~ msgid "Your handy, infinite, brainstorming tool!"
+#~ msgstr "Kullanışlı, sınırsız beyin fırtınası aracın"
+
+#~ msgctxt "UIContext|"
+#~ msgid "Save to File"
+#~ msgstr "Dosyaya Kaydet"
+
+#~ msgctxt "UIContext|"
+#~ msgid "Zoom Out"
+#~ msgstr "Uzaklaştır"
+
+#~ msgctxt "UIContext|"
+#~ msgid "Zoom In"
+#~ msgstr "Yakınlaştır"
+
+#~ msgctxt "ConfigureGeneralWidget|"
+#~ msgid "Auto-save"
+#~ msgstr "Otomatik Kayıt"
+
+#~ msgctxt "RestoreAutoSaveJob|"
+#~ msgid "Do you want to restore autosave file?"
+#~ msgstr ""
+#~ "Daha önceden kendiliğinden kaydedilen dosyayı geri yüklemek istiyor "
+#~ "musunuz?"
+
+#~ msgctxt "RestoreAutoSaveJob|"
+#~ msgid "Restore"
+#~ msgstr "Geri Yükle"
+
+#~ msgctxt "MainWindow|"
+#~ msgid "Do you want to save file?"
+#~ msgstr "Dosyayı kaydetmek istiyor musunuz?"
+
+#~ msgctxt "MainWindow|"
+#~ msgid "Close"
+#~ msgstr "Kapat"
+
+#~ msgctxt "MainWindow|"
+#~ msgid "Save And Close"
+#~ msgstr "Kaydet ve Kapat"
+
+#~ msgctxt "MainWindow|"
+#~ msgid "Export to Svg"
+#~ msgstr "SVG Olarak Dışa Aktar"
+
+#~ msgctxt "MainWindow|"
+#~ msgid "Eraser Tool"
+#~ msgstr "Silgi Aracı"
+
+#~ msgctxt "MainWindow|"
+#~ msgid "Selection Tool"
+#~ msgstr "Seçim Aracı"
+
+#~ msgctxt "MainWindow|"
+#~ msgid "Rectangle Tool"
+#~ msgstr "Dörtgen Aracı"
+
+#~ msgctxt "MainWindow|"
+#~ msgid "Ellipse Tool"
+#~ msgstr "Elips Aracı"
+
+#~ msgctxt "MainWindow|"
+#~ msgid "Line Tool"
+#~ msgstr "Çizgi Aracı"
+
+#~ msgctxt "MainWindow|"
+#~ msgid "Text Tool"
+#~ msgstr "Metin Aracı"
+
+#~ msgctxt "MainWindow|"
+#~ msgid "Arrow Tool"
+#~ msgstr "Ok Aracı"
+
+#~ msgctxt "MainWindow|"
+#~ msgid "Move Tool"
+#~ msgstr "Taşıma Aracı"
+
+#~ msgctxt "AlignmentWidget|"
+#~ msgid "Align Horizontal Center"
+#~ msgstr "Yatay Merkeze Hizala"
+
+#~ msgctxt "AlignmentWidget|"
+#~ msgid "Align Vertical Center"
+#~ msgstr "Dikey Merkeze Hizala"
+
+#~ msgctxt "StokeStyleWidget|"
+#~ msgid "Dot Line"
+#~ msgstr "Noktalı Çizgi"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Switch to freeform drawing tool"
+#~ msgstr "Serbest çizim aracına geç"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Switch to eraser tool"
+#~ msgstr "Silgi aracına geç"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Switch to selection tool"
+#~ msgstr "Seçim aracına geç"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Switch to rectangle drawing tool"
+#~ msgstr "Dörtgen çizim aracına geç"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Switch to ellipse drawing tool"
+#~ msgstr "Elips çizim aracına geç"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Switch to line drawing tool"
+#~ msgstr "Çizgi çizim aracına geç"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Switch to the text tool"
+#~ msgstr "Metin aracına geç"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Switch to arrow drawing tool"
+#~ msgstr "Ok çizim aracına geç"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Switch to move tool"
+#~ msgstr "Taşıma aracına geç"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Groups selected items"
+#~ msgstr "Seçili ögeleri gruplar"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Ungroups selected groups"
+#~ msgstr "Seçili grupları bozar"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Deletes selected items"
+#~ msgstr "Seçili ögeleri siler"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Undo"
+#~ msgstr "Geri Al"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Undo last action"
+#~ msgstr "Son eylemi geri al"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Redo"
+#~ msgstr "Yinele"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Redo last undone action"
+#~ msgstr "Son geri alınan eylemi yinele"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Zoom In"
+#~ msgstr "Yakınlaştır"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Zoom in"
+#~ msgstr "Yakınlaştır"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Zoom Out"
+#~ msgstr "Uzaklaştır"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Zoom out"
+#~ msgstr "Uzaklaştır"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Select all items"
+#~ msgstr "Tüm ögeleri seç"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Save"
+#~ msgstr "Kaydet"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Open File"
+#~ msgstr "Dosya Aç"
+
+#~ msgctxt "ActionManager|"
+#~ msgid "Open an existing file"
+#~ msgstr "Var olan bir dosyayı aç"
+
+#~ msgctxt "ActionManager|keybinding for the undo action"
+#~ msgid "Ctrl+Z"
+#~ msgstr "Kontrol+Z"
+
+#~ msgctxt "ActionManager|keybinding for the redo action"
+#~ msgid "Ctrl+Y"
+#~ msgstr "Kontrol+Y"
+
+#~ msgctxt "ActionManager|keybinding for the redo action"
+#~ msgid "Ctrl+Shift+Z"
+#~ msgstr "Kontrol+Üst Karakter+Z"
+
+#~ msgctxt "ActionManager|keybinding for the zoom in action"
+#~ msgid "Ctrl++"
+#~ msgstr "Kontrol++"
+
+#~ msgctxt "ActionManager|keybinding for the zoom out action"
+#~ msgid "Ctrl+-"
+#~ msgstr "Kontrol+−"
+
+#~ msgctxt "ActionManager|keybinding for the text tool"
+#~ msgid "T"
+#~ msgstr "T"
+
+#~ msgctxt "ActionManager|keybinding for the freeform drawing tool"
+#~ msgid "P"
+#~ msgstr "P"
+
+#~ msgctxt "ActionManager|keybinding for the freeform drawing tool"
+#~ msgid "B"
+#~ msgstr "B"
+
+#~ msgctxt "ActionManager|keybinding for the eraser tool"
+#~ msgid "E"
+#~ msgstr "E"
+
+#~ msgctxt "ActionManager|keybinding for the selection tool"
+#~ msgid "S"
+#~ msgstr "S"
+
+#~ msgctxt "ActionManager|keybinding for the rectangle drawing tool"
+#~ msgid "R"
+#~ msgstr "R"
+
+#~ msgctxt "ActionManager|keybinding for the ellipse drawing tool"
+#~ msgid "O"
+#~ msgstr "O"
+
+#~ msgctxt "ActionManager|keybinding for the line drawing tool"
+#~ msgid "L"
+#~ msgstr "L"
+
+#~ msgctxt "ActionManager|keybinding for the arrow drawing tool"
+#~ msgid "A"
+#~ msgstr "A"
+
+#~ msgctxt "ActionManager|keybinding for the move tool"
+#~ msgid "M"
+#~ msgstr "M"
+
+#~ msgctxt "ActionManager|keybinding for the select all action"
+#~ msgid "Ctrl+A"
+#~ msgstr "Kontrol+A"
+
+#~ msgctxt "ActionManager|keybinding for the delete action"
+#~ msgid "Del"
+#~ msgstr "Sil"
+
+#~ msgctxt "ActionManager|keybinding for the save action"
+#~ msgid "Ctrl+S"
+#~ msgstr "Kontrol+S"
+
+#~ msgctxt "ActionManager|keybinding for the open file action"
+#~ msgid "Ctrl+O"
+#~ msgstr "Kontrol+O"
+
+#~ msgctxt "ActionManager|keybinding for the group action"
+#~ msgid "Ctrl+G"
+#~ msgstr "Kontrol+G"
+
+#~ msgctxt "ActionManager|keybinding for the ungroup action"
+#~ msgid "Ctrl+Shift+G"
+#~ msgstr "Kontrol+Üst Karakter+G"

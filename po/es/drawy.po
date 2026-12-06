@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: drawy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 00:57+0000\n"
-"PO-Revision-Date: 2026-12-01 21:53+0100\n"
+"POT-Creation-Date: 2026-12-06 03:21+0000\n"
+"PO-Revision-Date: 2026-06-23 12:49+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.04.2\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -61,23 +61,23 @@ msgstr "Desarrollador"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Abdelhadi Wael"
-msgstr "Abdelhadi Wael"
+msgstr ""
 
 #: apps/main.cpp:53
 #, kde-format
 msgid "GSoc 2026 developper (Improve text component)"
-msgstr "Desarrollador del GSoc 2026 (mejora del componente de texto)."
+msgstr ""
 
 #: apps/main.cpp:54
 #, kde-format
 msgctxt "@info:credit"
 msgid "Nikolay Kochulin"
-msgstr "Nikolay Kochulin"
+msgstr ""
 
 #: apps/main.cpp:54
 #, kde-format
 msgid "Bug Fixing. Import/Export Files"
-msgstr "Corrección de fallos. Importación/exportación de archivos."
+msgstr ""
 
 #: apps/main.cpp:64
 #, kde-format
@@ -90,91 +90,90 @@ msgstr "Un argumento «archivo» opcional "
 msgid "Your handy, infinite brainstorming tool!"
 msgstr "Herramienta práctica y sin límites para generar lluvia de ideas"
 
-#: gui/properties/property.cpp:117
+#: gui/properties/property.cpp:113
 #, kde-format
 msgid "Change Stroke Width"
 msgstr "Cambiar anchura del trazo"
 
-#: gui/properties/property.cpp:119
+#: gui/properties/property.cpp:115
 #, kde-format
 msgid "Change Stroke Color"
 msgstr "Cambiar color del trazo"
 
-#: gui/properties/property.cpp:121
+#: gui/properties/property.cpp:117
 #, kde-format
 msgid "Change Opacity"
 msgstr "Cambiar opacidad"
 
-#: gui/properties/property.cpp:123
-#, kde-format
+#: gui/properties/property.cpp:119
+#, fuzzy, kde-format
+#| msgid "Change Font Size"
 msgid "Change Font Family"
-msgstr "Cambiar familia del tipo de letra"
+msgstr "Cambiar tamaño del texto"
 
-#: gui/properties/property.cpp:125
+#: gui/properties/property.cpp:121
 #, kde-format
 msgid "Change Font Size"
 msgstr "Cambiar tamaño del texto"
 
-#: gui/properties/property.cpp:127
-#, kde-format
+#: gui/properties/property.cpp:123
+#, fuzzy, kde-format
+#| msgid "Change Font Size"
 msgid "Change Font Style"
-msgstr "Cambiar estilo del texto"
+msgstr "Cambiar tamaño del texto"
 
-#: gui/properties/property.cpp:129
+#: gui/properties/property.cpp:125
 #, kde-format
 msgid "Change Eraser Size"
 msgstr "Cambiar tamaño del borrador"
 
-#: gui/properties/property.cpp:131
+#: gui/properties/property.cpp:127
 #: widgets/properties/widgets/actionswidget.cpp:49
 #, kde-format
 msgid "Actions"
 msgstr "Acciones"
 
-#: gui/properties/property.cpp:133
+#: gui/properties/property.cpp:129
 #, kde-format
 msgid "Change Stroke Style"
 msgstr "Cambiar estilo del trazo"
 
-#: gui/properties/property.cpp:135
+#: gui/properties/property.cpp:131
 #, kde-format
 msgid "Change Background Color"
 msgstr "Cambiar color del fondo"
 
-#: gui/properties/property.cpp:137
+#: gui/properties/property.cpp:133
 #, kde-format
 msgid "Change Background Style"
 msgstr "Cambiar estilo del fondo"
 
-#: gui/properties/property.cpp:139
+#: gui/properties/property.cpp:135
 #, kde-format
 msgid "Change Start Arrow Head"
 msgstr "Cambiar punta de flecha inicial"
 
-#: gui/properties/property.cpp:141
+#: gui/properties/property.cpp:137
 #, kde-format
 msgid "Change End Arrow Head"
 msgstr "Cambiar punta de flecha final"
 
-#: gui/properties/property.cpp:146
-#, kde-format
+#: gui/properties/property.cpp:142
+#, fuzzy, kde-format
+#| msgid "Alignment"
 msgid "Change Text Alignment"
-msgstr "Cambiar alineación del texto"
+msgstr "Alineación"
 
-#: gui/properties/property.cpp:148 widgets/command/zordercommand.cpp:87
+#: gui/properties/property.cpp:144 widgets/command/zordercommand.cpp:87
 #, kde-format
 msgid "Change ZOrder"
 msgstr "Cambiar orden Z"
 
-#: gui/properties/property.cpp:150
-#, kde-format
-msgid "Change Corner Rectangle Type"
-msgstr "Cambiar tipo de rectángulo de esquina"
-
-#: gui/properties/property.cpp:152
-#, kde-format
+#: gui/properties/property.cpp:146
+#, fuzzy, kde-format
+#| msgid "Change Stroke Style"
 msgid "Change List Style"
-msgstr "Cambiar estilo de lista"
+msgstr "Cambiar estilo del trazo"
 
 #: plugins/basicshapes/basicshapesplugin.cpp:31
 #, kde-format
@@ -202,13 +201,13 @@ msgstr "Alinear elementos"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Undo: %1"
-msgstr "Deshacer: %1"
+msgstr ""
 
 #: widgets/command/commandhistory.cpp:73
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Redo: %1"
-msgstr "Rehacer %1"
+msgstr ""
 
 #: widgets/command/deselectcommand.cpp:48
 #, kde-format
@@ -290,13 +289,15 @@ msgstr "Reiniciar ampliación"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Manage Pages"
-msgstr "Gestión de páginas"
+msgstr ""
 
 #: widgets/components/bottomleftwidgets.cpp:135
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label, percent value"
+#| msgid "%1%"
 msgctxt "@action:button page name"
 msgid "%1"
-msgstr "%1"
+msgstr "%1 %"
 
 #: widgets/components/toolbar.cpp:63
 #, kde-format
@@ -327,72 +328,73 @@ msgid "Your handy, infinite  brainstorming tool!"
 msgstr "Herramienta práctica y sin límites para generar lluvia de ideas"
 
 #: widgets/context/applicationcontext.cpp:52
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Untitled.%1"
 msgctxt "Default unsaved file name"
 msgid "Untitled"
-msgstr "Sin título"
+msgstr "Sin título.%1"
 
-#: widgets/context/uicontext.cpp:70
+#: widgets/context/uicontext.cpp:68
 #, kde-format
 msgctxt "@action:button"
 msgid "Selection"
 msgstr "Selección"
 
-#: widgets/context/uicontext.cpp:71
+#: widgets/context/uicontext.cpp:69
 #, kde-format
 msgctxt "@action:button"
 msgid "Free Form"
 msgstr "Forma libre"
 
-#: widgets/context/uicontext.cpp:72
+#: widgets/context/uicontext.cpp:70
 #, kde-format
 msgctxt "@action:button"
 msgid "Rectangle"
 msgstr "Rectángulo"
 
-#: widgets/context/uicontext.cpp:73
+#: widgets/context/uicontext.cpp:71
 #, kde-format
 msgctxt "@action:button"
 msgid "Diamond"
 msgstr "Diamante"
 
-#: widgets/context/uicontext.cpp:74
+#: widgets/context/uicontext.cpp:72
 #, kde-format
 msgctxt "@action:button"
 msgid "Ellipse"
 msgstr "Elipse"
 
-#: widgets/context/uicontext.cpp:75
+#: widgets/context/uicontext.cpp:73
 #, kde-format
 msgctxt "@action:button"
 msgid "Arrow"
 msgstr "Flecha"
 
-#: widgets/context/uicontext.cpp:76
+#: widgets/context/uicontext.cpp:74
 #, kde-format
 msgctxt "@action:button"
 msgid "Line"
 msgstr "Línea"
 
-#: widgets/context/uicontext.cpp:77
+#: widgets/context/uicontext.cpp:75
 #, kde-format
 msgctxt "@action:button"
 msgid "Eraser"
 msgstr "Borrador"
 
-#: widgets/context/uicontext.cpp:78
+#: widgets/context/uicontext.cpp:76
 #, kde-format
 msgctxt "@action:button"
 msgid "Text"
 msgstr "Texto"
 
-#: widgets/context/uicontext.cpp:79
+#: widgets/context/uicontext.cpp:77
 #, kde-format
 msgctxt "@action:button"
 msgid "Move"
 msgstr "Mover"
 
-#: widgets/context/uicontext.cpp:272
+#: widgets/context/uicontext.cpp:265
 #, kde-format
 msgctxt ""
 "Title of a submenu inside the context menu which allows users to reorder "
@@ -400,27 +402,27 @@ msgctxt ""
 msgid "Reorder"
 msgstr "Reordenar"
 
-#: widgets/context/uicontext.cpp:283
+#: widgets/context/uicontext.cpp:276
 #, kde-format
 msgctxt ""
 "Title of a submenu inside the context menu which allows users to align items"
 msgid "Align"
 msgstr "Alineación"
 
-#: widgets/context/uicontext.cpp:373
+#: widgets/context/uicontext.cpp:364
 #, kde-format
 msgid "No Suggestions"
-msgstr "No hay sugerencias"
+msgstr ""
 
-#: widgets/context/uicontext.cpp:378
+#: widgets/context/uicontext.cpp:369
 #, kde-format
 msgid "Add to Dictionary"
-msgstr "Añadir al diccionario"
+msgstr ""
 
-#: widgets/context/uicontext.cpp:383
+#: widgets/context/uicontext.cpp:374
 #, kde-format
 msgid "Ignore"
-msgstr "Ignorar"
+msgstr ""
 
 #: widgets/dbus/managepowermanagement.cpp:33
 #, kde-format
@@ -449,7 +451,7 @@ msgstr "Entrada"
 #: widgets/dialog/configuresettingsdialog.cpp:52
 #, kde-format
 msgid "Spell Checking"
-msgstr "Comprobación ortográfica"
+msgstr ""
 
 #: widgets/dialog/configuresettingsdialog.cpp:58
 #, kde-format
@@ -460,7 +462,7 @@ msgstr "Varios"
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "User Feedback"
-msgstr "Comentarios del usuario"
+msgstr ""
 
 #: widgets/dialog/general/autosavewidget.cpp:22
 #, kde-format
@@ -552,48 +554,48 @@ msgid "Controls how much pressure changes line thickness."
 msgstr "Controla la cantidad de presión que modifica el grosor de la línea."
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Freehand Settings"
 msgid "Selection Settings"
-msgstr "Preferencias de selección"
+msgstr "Preferencias de a mano alzada"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:15
 #, kde-format
 msgctxt "@option:radio"
 msgid "Select items fully contained"
-msgstr "Seleccionar elementos totalmente contenidos"
+msgstr ""
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:16
 #, kde-format
 msgctxt "@option:radio"
 msgid "Select items mostly contained"
-msgstr "Seleccionar elementos contenidos en su mayor parte"
+msgstr ""
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:17
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Selection Tool"
 msgctxt "@option:radio"
 msgid "Select items on overlap"
-msgstr "Seleccionar elementos solapados"
+msgstr "Herramienta de selección"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:19
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only items completely inside the selection box will be selected"
 msgstr ""
-"Solo se seleccionarán los elementos que estén completamente dentro del "
-"cuadro de selección"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:20
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Items mostly in the selection box will be selected"
 msgstr ""
-"Se seleccionarán los elementos que estén mayormente en el cuadro de selección"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:21
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Any item touching the selection box will be selected"
-msgstr "Se seleccionará cualquier elemento que toque el cuadro de selección"
+msgstr ""
 
 #: widgets/dialog/misc/powermanagerwidget.cpp:13
 #, kde-format
@@ -621,281 +623,277 @@ msgstr "Activar el modo de depuración"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
-msgstr "Lista todas las opciones disponibles para los comentarios del usuario"
+msgstr ""
 
 #: widgets/jobs/deserializejob.cpp:87
 #, kde-format
 msgid "Page 1"
-msgstr "Página 1"
+msgstr ""
 
-#: widgets/keybindings/actionmanager.cpp:93
-#: widgets/keybindings/actionmanager.cpp:98
+#: widgets/keybindings/actionmanager.cpp:92
+#: widgets/keybindings/actionmanager.cpp:97
 #, kde-format
 msgctxt "@action"
 msgid "Export as Image"
 msgstr "Exportar como imagen"
 
-#: widgets/keybindings/actionmanager.cpp:100
+#: widgets/keybindings/actionmanager.cpp:99
 #, kde-format
 msgctxt "@action"
 msgid "Group Items"
 msgstr "Agrupar elementos"
 
-#: widgets/keybindings/actionmanager.cpp:103
+#: widgets/keybindings/actionmanager.cpp:102
 #, kde-format
 msgctxt "@action"
 msgid "Ungroup Items"
 msgstr "Desagrupar elementos"
 
-#: widgets/keybindings/actionmanager.cpp:108
+#: widgets/keybindings/actionmanager.cpp:107
 #, kde-format
 msgctxt "@action"
 msgid "Delete"
 msgstr "Borrar"
 
-#: widgets/keybindings/actionmanager.cpp:110
+#: widgets/keybindings/actionmanager.cpp:109
 #, kde-format
 msgctxt "@action"
 msgid "Clear Canvas"
 msgstr "Borrar el lienzo"
 
-#: widgets/keybindings/actionmanager.cpp:113
+#: widgets/keybindings/actionmanager.cpp:112
 #, kde-format
 msgctxt "@action"
 msgid "Freeform Tool"
 msgstr "Herramienta de forma libre"
 
-#: widgets/keybindings/actionmanager.cpp:116
+#: widgets/keybindings/actionmanager.cpp:115
 #, kde-format
 msgctxt "@action"
 msgid "Eraser Tool"
 msgstr "Herramienta de borrador"
 
-#: widgets/keybindings/actionmanager.cpp:117
+#: widgets/keybindings/actionmanager.cpp:116
 #, kde-format
 msgctxt "@action"
 msgid "Selection Tool"
 msgstr "Herramienta de selección"
 
-#: widgets/keybindings/actionmanager.cpp:118
+#: widgets/keybindings/actionmanager.cpp:117
 #, kde-format
 msgctxt "@action"
 msgid "Rectangle Tool"
 msgstr "Herramienta de rectángulo"
 
-#: widgets/keybindings/actionmanager.cpp:119
+#: widgets/keybindings/actionmanager.cpp:118
 #, kde-format
 msgctxt "@action"
 msgid "Ellipse Tool"
 msgstr "Herramienta de elipse"
 
-#: widgets/keybindings/actionmanager.cpp:120
+#: widgets/keybindings/actionmanager.cpp:119
 #, kde-format
 msgctxt "@action"
 msgid "Line Tool"
 msgstr "Herramienta de línea"
 
-#: widgets/keybindings/actionmanager.cpp:121
+#: widgets/keybindings/actionmanager.cpp:120
 #, kde-format
 msgctxt "@action"
 msgid "Text Tool"
 msgstr "Herramienta de texto"
 
-#: widgets/keybindings/actionmanager.cpp:122
+#: widgets/keybindings/actionmanager.cpp:121
 #, kde-format
 msgctxt "@action"
 msgid "Arrow Tool"
 msgstr "Herramienta de flecha"
 
-#: widgets/keybindings/actionmanager.cpp:123
+#: widgets/keybindings/actionmanager.cpp:122
 #, kde-format
 msgctxt "@action"
 msgid "Move Tool"
 msgstr "Herramienta de mover"
 
-#: widgets/keybindings/actionmanager.cpp:124
+#: widgets/keybindings/actionmanager.cpp:123
 #, kde-format
 msgctxt "@action"
 msgid "Image Tool"
 msgstr "Herramienta de imagen"
 
-#: widgets/keybindings/actionmanager.cpp:125
+#: widgets/keybindings/actionmanager.cpp:124
 #, kde-format
 msgctxt "@action"
 msgid "Diamond Tool"
 msgstr "Herramienta de diamante"
 
-#: widgets/keybindings/actionmanager.cpp:127
+#: widgets/keybindings/actionmanager.cpp:126
 #, kde-format
 msgctxt "@action"
 msgid "Send To Back"
 msgstr "Enviar al fondo"
 
-#: widgets/keybindings/actionmanager.cpp:130
+#: widgets/keybindings/actionmanager.cpp:129
 #, kde-format
 msgctxt "@action"
 msgid "Send Backward"
 msgstr "Mover hacia atrás"
 
-#: widgets/keybindings/actionmanager.cpp:133
+#: widgets/keybindings/actionmanager.cpp:132
 #, kde-format
 msgctxt "@action"
 msgid "Bring Forward"
 msgstr "Mover hacia adelante"
 
-#: widgets/keybindings/actionmanager.cpp:136
+#: widgets/keybindings/actionmanager.cpp:135
 #, kde-format
 msgctxt "@action"
 msgid "Bring To Front"
 msgstr "Traer al frente"
 
-#: widgets/keybindings/actionmanager.cpp:140
+#: widgets/keybindings/actionmanager.cpp:139
 #, kde-format
 msgctxt "@action"
 msgid "Align Top"
 msgstr "Alinear a la parte superior"
 
-#: widgets/keybindings/actionmanager.cpp:143
+#: widgets/keybindings/actionmanager.cpp:142
 #, kde-format
 msgctxt "@action"
 msgid "Center Vertically"
 msgstr "Centrar verticalmente"
 
-#: widgets/keybindings/actionmanager.cpp:146
+#: widgets/keybindings/actionmanager.cpp:145
 #, kde-format
 msgctxt "@action"
 msgid "Align Bottom"
 msgstr "Alinear a la parte inferior"
 
-#: widgets/keybindings/actionmanager.cpp:149
+#: widgets/keybindings/actionmanager.cpp:148
 #, kde-format
 msgctxt "@action"
 msgid "Align Left"
 msgstr "Alinear a la izquierda"
 
-#: widgets/keybindings/actionmanager.cpp:152
+#: widgets/keybindings/actionmanager.cpp:151
 #, kde-format
 msgctxt "@action"
 msgid "Center Horizontally"
 msgstr "Centrar horizontalmente"
 
-#: widgets/keybindings/actionmanager.cpp:155
+#: widgets/keybindings/actionmanager.cpp:154
 #, kde-format
 msgctxt "@action"
 msgid "Align Right"
 msgstr "Alinear a la derecha"
 
-#: widgets/keybindings/actionmanager.cpp:159
+#: widgets/keybindings/actionmanager.cpp:158
 #, kde-format
 msgctxt "@action"
 msgid "Lock"
-msgstr "Bloquear"
+msgstr ""
 
-#: widgets/keybindings/actionmanager.cpp:161
+#: widgets/keybindings/actionmanager.cpp:160
 #, kde-format
 msgctxt "@action"
 msgid "Unlock"
-msgstr "Desbloquear"
+msgstr ""
 
 #: widgets/keybindings/actionmanager.cpp:163
 #, kde-format
 msgctxt "@action"
-msgid "Add to Library"
-msgstr "Añadir a la biblioteca"
-
-#: widgets/keybindings/actionmanager.cpp:166
-#, kde-format
-msgctxt "@action"
 msgid "Create New Page"
-msgstr "Crear nueva página"
+msgstr ""
 
-#: widgets/keybindings/actionmanager.cpp:171 widgets/page/pageslistview.cpp:154
-#, kde-format
+#: widgets/keybindings/actionmanager.cpp:168 widgets/page/pageslistview.cpp:154
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Delete"
 msgctxt "@action"
 msgid "Delete Page"
-msgstr "Borrar página"
+msgstr "Borrar"
 
-#: widgets/keybindings/actionmanager.cpp:173
+#: widgets/keybindings/actionmanager.cpp:170
 #, kde-format
 msgctxt "@action"
 msgid "Next Page"
-msgstr "Página siguiente"
+msgstr ""
 
-#: widgets/keybindings/actionmanager.cpp:179
+#: widgets/keybindings/actionmanager.cpp:176
 #, kde-format
 msgctxt "@action"
 msgid "Previous Page"
-msgstr "Página anterior"
+msgstr ""
 
-#: widgets/keybindings/actionmanager.cpp:185
+#: widgets/keybindings/actionmanager.cpp:182
 #, kde-format
 msgctxt "@action"
 msgid "Debug"
 msgstr "Depurar"
 
-#: widgets/keybindings/actionmanager.cpp:187
+#: widgets/keybindings/actionmanager.cpp:184
 #, kde-format
 msgctxt "@action"
 msgid "What's new"
-msgstr "Novedades"
+msgstr ""
 
-#: widgets/keybindings/actionmanager.cpp:580
+#: widgets/keybindings/actionmanager.cpp:575
 #, kde-format
 msgid "Untitled.%1"
 msgstr "Sin título.%1"
 
-#: widgets/keybindings/actionmanager.cpp:582
-#: widgets/keybindings/actionmanager.cpp:658
+#: widgets/keybindings/actionmanager.cpp:577
+#: widgets/keybindings/actionmanager.cpp:653
 #, kde-format
 msgid "Drawy (*.%1)"
 msgstr "Drawy (*.%1)"
 
-#: widgets/keybindings/actionmanager.cpp:583
+#: widgets/keybindings/actionmanager.cpp:578
 #, kde-format
 msgctxt "@title:window"
 msgid "Save File"
 msgstr "Guardar archivo"
 
-#: widgets/keybindings/actionmanager.cpp:604
+#: widgets/keybindings/actionmanager.cpp:599
 #, kde-format
 msgctxt "@action"
 msgid "Do you really want to clear the canvas?"
 msgstr "¿Realmente quiere borrar el lienzo?"
 
-#: widgets/keybindings/actionmanager.cpp:605
+#: widgets/keybindings/actionmanager.cpp:600
 #, kde-format
 msgctxt "@action"
 msgid "Clear"
 msgstr "Borrar"
 
-#: widgets/keybindings/actionmanager.cpp:661
+#: widgets/keybindings/actionmanager.cpp:656
 #, kde-format
 msgctxt "@title:window"
 msgid "Open File"
 msgstr "Abrir archivo"
 
-#: widgets/keybindings/actionmanager.cpp:674
+#: widgets/keybindings/actionmanager.cpp:669
 #, kde-format
 msgid "Untitled.svg"
 msgstr "Sin título.svg"
 
-#: widgets/keybindings/actionmanager.cpp:677
+#: widgets/keybindings/actionmanager.cpp:672
 #, kde-format
 msgid "SVG (*.svg)"
 msgstr "SVG (*.svg)"
 
-#: widgets/keybindings/actionmanager.cpp:678
+#: widgets/keybindings/actionmanager.cpp:673
 #, kde-format
 msgid "PNG (*.png)"
 msgstr "PNG (*.png)"
 
-#: widgets/keybindings/actionmanager.cpp:682
+#: widgets/keybindings/actionmanager.cpp:677
 #, kde-format
 msgctxt "@title:window"
 msgid "Export to Image"
 msgstr "Exportar a imagen"
 
-#: widgets/keybindings/actionmanager.cpp:741
+#: widgets/keybindings/actionmanager.cpp:736
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
@@ -904,57 +902,67 @@ msgstr ""
 "El documento «%1» contiene modificaciones.\n"
 "¿Quiere guardar los cambios o descartarlos?"
 
-#: widgets/keybindings/actionmanager.cpp:747
+#: widgets/keybindings/actionmanager.cpp:742
 #, kde-format
 msgctxt "@title:window"
 msgid "Action Required"
 msgstr "Se requiere acción"
 
-#: widgets/keybindings/actionmanager.cpp:765
+#: widgets/keybindings/actionmanager.cpp:760
 #, kde-format
 msgid "Unable to load \"%1\"."
-msgstr "No se ha podido cargar «%1»."
+msgstr ""
 
-#: widgets/keybindings/actionmanager.cpp:765
-#, kde-format
+#: widgets/keybindings/actionmanager.cpp:760
+#, fuzzy, kde-format
+#| msgctxt "@title:window"
+#| msgid "Save File"
 msgctxt "@title:window"
 msgid "Load File"
-msgstr "Cargar archivo"
+msgstr "Guardar archivo"
 
-#: widgets/keybindings/actionmanager.cpp:794
-#, kde-format
+#: widgets/keybindings/actionmanager.cpp:789
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Do you really want to clear the canvas?"
 msgid "Do you really want to delete the page \"%1\" and its content?"
-msgstr "¿Realmente quiere borrar la página «%1» y su contenido?"
+msgstr "¿Realmente quiere borrar el lienzo?"
 
-#: widgets/keybindings/actionmanager.cpp:795
-#, kde-format
+#: widgets/keybindings/actionmanager.cpp:790
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Delete"
 msgctxt "@title:window"
 msgid "Delete Page"
-msgstr "Borrar página"
+msgstr "Borrar"
 
 #: widgets/page/page.cpp:43
 #, kde-format
 msgctxt "@label default page name"
 msgid "Page %1"
-msgstr "Página %1"
+msgstr ""
 
 #: widgets/page/pageslistview.cpp:141
 #, kde-format
 msgctxt "@action"
 msgid "Rename…"
-msgstr "Cambiar nombre…"
+msgstr ""
 
 #: widgets/page/pageslistview.cpp:144
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Move"
 msgctxt "@action"
 msgid "Move Up"
-msgstr "Subir"
+msgstr "Mover"
 
 #: widgets/page/pageslistview.cpp:148
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Move Tool"
 msgctxt "@action"
 msgid "Move Down"
-msgstr "Bajar"
+msgstr "Herramienta de mover"
 
 #: widgets/properties/widgets/actionswidget.cpp:30
 #, kde-format
@@ -1067,23 +1075,6 @@ msgstr "Seleccionar color personalizado"
 msgid "Color"
 msgstr "Color"
 
-#: widgets/properties/widgets/cornerrectangletypewidget.cpp:26
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Rounded Corner"
-msgstr "Esquina redondeada"
-
-#: widgets/properties/widgets/cornerrectangletypewidget.cpp:34
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Pointed Corner"
-msgstr "Esquina en punta"
-
-#: widgets/properties/widgets/cornerrectangletypewidget.cpp:53
-#, kde-format
-msgid "Corner Type"
-msgstr "Tipo de esquina"
-
 #: widgets/properties/widgets/endarrowtypewidget.cpp:20
 #, kde-format
 msgctxt "Name of a property"
@@ -1096,9 +1087,10 @@ msgid "Eraser Size"
 msgstr "Tamaño del borrador"
 
 #: widgets/properties/widgets/fontfamilywidget.cpp:79
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Font Size"
 msgid "Font Family"
-msgstr "Familia del tipo de letra"
+msgstr "Tamaño del texto"
 
 #: widgets/properties/widgets/fontsizewidget.cpp:39
 #, kde-format
@@ -1109,80 +1101,84 @@ msgstr "Tamaño del texto"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Bold"
-msgstr "Negrita"
+msgstr ""
 
 #: widgets/properties/widgets/fontstylewidget.cpp:43
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Italic"
-msgstr "Cursiva"
+msgstr ""
 
 #: widgets/properties/widgets/fontstylewidget.cpp:52
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Underlined"
-msgstr "Subrayado"
+msgstr ""
 
 #: widgets/properties/widgets/fontstylewidget.cpp:61
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Strikethrough"
-msgstr "Tachado"
+msgstr ""
 
 #: widgets/properties/widgets/fontstylewidget.cpp:84
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Font Size"
 msgid "Font Style"
-msgstr "Estilo del tipo de letra"
+msgstr "Tamaño del texto"
 
 #: widgets/properties/widgets/liststylewidget.cpp:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Tooltip for arrow head"
+#| msgid "None"
 msgid "None"
-msgstr "Ninguno"
+msgstr "Ninguna"
 
 #: widgets/properties/widgets/liststylewidget.cpp:27
 #, kde-format
 msgid "Bullet (Disc)"
-msgstr "Viñeta (disco)"
+msgstr ""
 
 #: widgets/properties/widgets/liststylewidget.cpp:28
 #, kde-format
 msgid "Bullet (Circle)"
-msgstr "Viñeta (círculo)"
+msgstr ""
 
 #: widgets/properties/widgets/liststylewidget.cpp:29
 #, kde-format
 msgid "Bullet (Square)"
-msgstr "Viñeta (cuadrado)"
+msgstr ""
 
 #: widgets/properties/widgets/liststylewidget.cpp:30
 #, kde-format
 msgid "Numbered (Decimal)"
-msgstr "Número (decimal)"
+msgstr ""
 
 #: widgets/properties/widgets/liststylewidget.cpp:31
 #, kde-format
 msgid "Numbered (Lower Alpha)"
-msgstr "Número (alfa minúscula)"
+msgstr ""
 
 #: widgets/properties/widgets/liststylewidget.cpp:32
 #, kde-format
 msgid "Numbered (Upper Alpha)"
-msgstr "Número (alfa mayúscula)"
+msgstr ""
 
 #: widgets/properties/widgets/liststylewidget.cpp:33
 #, kde-format
 msgid "Numbered (Lower Roman)"
-msgstr "Número (romano en minúsculas)"
+msgstr ""
 
 #: widgets/properties/widgets/liststylewidget.cpp:34
 #, kde-format
 msgid "Numbered (Upper Roman)"
-msgstr "Número (romano en mayúsculas)"
+msgstr ""
 
 #: widgets/properties/widgets/liststylewidget.cpp:59
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Stroke Style"
 msgid "List Style"
-msgstr "Estilo de lista"
+msgstr "Estilo del trazo"
 
 #: widgets/properties/widgets/opacitywidget.cpp:99
 #, kde-format
@@ -1223,19 +1219,24 @@ msgid "Thickness"
 msgstr "Grosor"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:36
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Align Left"
 msgctxt "@info:tooltip"
 msgid "Align Left"
 msgstr "Alinear a la izquierda"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:45
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Alignment"
 msgctxt "@info:tooltip"
 msgid "Align Center"
-msgstr "Alinear al centro"
+msgstr "Alineación"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:54
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Align Right"
 msgctxt "@info:tooltip"
 msgid "Align Right"
 msgstr "Alinear a la derecha"
@@ -1244,12 +1245,13 @@ msgstr "Alinear a la derecha"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Justify"
-msgstr "Justificar"
+msgstr ""
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:101
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Alignment"
 msgid "Text Alignment"
-msgstr "Alineación del texto"
+msgstr "Alineación"
 
 #: widgets/properties/widgets/zorderwidget.cpp:46
 #, kde-format
@@ -1270,7 +1272,7 @@ msgstr "Insertar imagen"
 #: widgets/tools/texttool.cpp:152
 #, kde-format
 msgid "ctrl + click to open: %1"
-msgstr "Ctrl + clic para abrir: %1"
+msgstr ""
 
 #: widgets/window/window.cpp:207
 #, kde-format
