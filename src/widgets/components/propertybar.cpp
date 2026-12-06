@@ -56,6 +56,17 @@ void PropertyBar::setPropertyManager(PropertyManager *manager)
     m_propertyManager = manager;
 }
 
+void PropertyBar::setZenMode(bool zen)
+{
+    m_zenMode = zen;
+
+    if (m_zenMode) {
+        hide();
+    } else {
+        updateToolProperties();
+    }
+}
+
 void PropertyBar::updateToolProperties()
 {
     updateProperties(m_context->uiContext()->toolBar()->curTool());
@@ -109,7 +120,7 @@ void PropertyBar::updateProperties(Tool &tool)
         }
     }
 
-    if (properties.empty()) {
+    if (properties.empty() || m_zenMode) {
         hide();
     } else {
         show();

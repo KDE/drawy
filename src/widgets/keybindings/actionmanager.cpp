@@ -38,8 +38,11 @@
 #include "page/page.hpp"
 
 #include "canvas/canvas.hpp"
+#include "components/bottomleftwidgets.hpp"
 #include "components/propertybar.hpp"
 #include "components/toolbar.hpp"
+#include "components/topleftwidgets.hpp"
+#include "components/topwidgets.hpp"
 #include "context/applicationcontext.hpp"
 #include "context/coordinatetransformer.hpp"
 #include "context/renderingcontext.hpp"
@@ -185,6 +188,8 @@ ActionManager::ActionManager(KActionCollection *actionCollection, ApplicationCon
                  &ActionManager::slotPreviousPage)
         ->setIcon(QIcon::fromTheme(u"go-previous"_s));
 
+    createAction(Action::ZenMode, i18nc("@action", "Cycle Zen Mode"), {QKeySequence(QKeyCombination(Qt::ALT, Qt::Key_Z))}, this, &ActionManager::slotZenMode);
+
     createAction(Action::Debug, i18nc("@action", "Debug"), {}, this, &ActionManager::slotDebug);
 #if HAVE_WHATSNEWSNGSUPPORT
     createAction(Action::WhatsNew, i18nc("@action", "What's new"), {}, this, &ActionManager::slotShowWhatsNew);
@@ -304,6 +309,8 @@ QString ActionManager::actionName(Action type) const
         return u"next_page"_s;
     case Action::PreviousPage:
         return u"previous_page"_s;
+    case Action::ZenMode:
+        return u"zen_mode"_s;
     }
     Q_UNREACHABLE();
     return u""_s;
@@ -820,6 +827,28 @@ void ActionManager::slotNextPage()
 void ActionManager::slotPreviousPage()
 {
     activatePage(m_context->pageManager()->currentPage() - 1);
+}
+
+void ActionManager::slotZenMode()
+{
+    switch (m_viewMode) {
+    case ViewMode::Normal:
+        m_viewMode = ViewMode::Compact;
+        break;
+    case ViewMode::Compact:
+        m_viewMode = ViewMode::Zen;
+        break;
+    case ViewMode::Zen:
+        m_viewMode = ViewMode::Normal;
+        break;
+    }
+    auto uiContext{m_context->uiContext()};
+    const bool isNormal{m_viewMode == ViewMode::Normal};
+    const bool isZen{m_viewMode == ViewMode::Zen};
+    uiContext->propertyBar()->setZenMode(!isNormal);
+    uiContext->topWidgets()->setVisible(!isZen);
+    uiContext->topLeftWidgets()->setVisible(!isZen);
+    uiContext->bottomLeftWidgets()->setVisible(isNormal);
 }
 
 void ActionManager::activatePage(int index)

@@ -22,6 +22,7 @@ public:
     void setPropertyManager(PropertyManager *manager);
     void updateToolProperties();
     void updateProperties(Tool &);
+    void setZenMode(bool zen);
 
     [[nodiscard]] QSize sizeHint() const override;
 
@@ -34,4 +35,5 @@ private:
     ApplicationContext *const m_context;
 
     bool m_updateInProgress{false};
+    bool m_zenMode{false};
 };
