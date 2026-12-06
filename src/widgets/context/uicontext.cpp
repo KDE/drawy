@@ -309,6 +309,7 @@ void UIContext::showContextMenu() const
     menu->addSeparator();
 
     menu->addAction(actionManager()->action(KStandardActions::FullScreen));
+    menu->addAction(actionManager()->action(ActionManager::Action::ZenMode));
 
     menu->addSeparator();
 

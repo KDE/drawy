@@ -61,6 +61,7 @@ public:
         DeletePage,
         NextPage,
         PreviousPage,
+        ZenMode,
     };
 
     Q_ENUM(Action)
@@ -85,6 +86,12 @@ public:
     void deletePage(int index);
 
 private:
+    enum class ViewMode : uint8_t {
+        Normal,
+        Compact,
+        Zen,
+    };
+
     void zoomIn();
     void zoomOut();
     void zoomReset();
@@ -131,6 +138,7 @@ private:
     void slotDeletePage();
     void slotNextPage();
     void slotPreviousPage();
+    void slotZenMode();
     void slotUpdatePageButtons();
     void refreshCurrentPage();
     QAction *createAction(const Action &actionType, const QString &title, const QList<QKeySequence> &keys);
@@ -162,4 +170,6 @@ private:
     ApplicationContext *const m_context;
     KActionCollection *const m_actionCollection;
     KRecentFilesAction *const m_recentFiles;
+
+    ViewMode m_viewMode{ViewMode::Normal};
 };
