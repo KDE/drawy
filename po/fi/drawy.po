@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 00:57+0000\n"
-"PO-Revision-Date: 2026-08-26 11:56+0300\n"
+"PO-Revision-Date: 2026-11-05 17:01+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -285,15 +285,13 @@ msgstr "Palauta lähennys"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Manage Pages"
-msgstr ""
+msgstr "Hallinnoi sivuja"
 
 #: widgets/components/bottomleftwidgets.cpp:135
-#, fuzzy, kde-format
-#| msgctxt "@label, percent value"
-#| msgid "%1%"
+#, kde-format
 msgctxt "@action:button page name"
 msgid "%1"
-msgstr "%1 %"
+msgstr "%1"
 
 #: widgets/components/toolbar.cpp:63
 #, kde-format
@@ -623,7 +621,7 @@ msgstr "Luettelee käyttäjäpalautteelle käytettävissä olevat valinnat"
 #: widgets/jobs/deserializejob.cpp:87
 #, kde-format
 msgid "Page 1"
-msgstr ""
+msgstr "Sivu 1"
 
 #: widgets/keybindings/actionmanager.cpp:93
 #: widgets/keybindings/actionmanager.cpp:98
@@ -783,12 +781,10 @@ msgid "Align Right"
 msgstr "Tasaa oikealle"
 
 #: widgets/keybindings/actionmanager.cpp:159
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Locks"
+#, kde-format
 msgctxt "@action"
 msgid "Lock"
-msgstr "Lukitukset"
+msgstr "Lukitse"
 
 #: widgets/keybindings/actionmanager.cpp:161
 #, kde-format
@@ -803,32 +799,28 @@ msgid "Add to Library"
 msgstr "Lisää kirjastoon"
 
 #: widgets/keybindings/actionmanager.cpp:166
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Delete"
+#, kde-format
 msgctxt "@action"
 msgid "Create New Page"
-msgstr "Poista"
+msgstr "Luo uusi sivu"
 
 #: widgets/keybindings/actionmanager.cpp:171 widgets/page/pageslistview.cpp:154
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Delete"
+#, kde-format
 msgctxt "@action"
 msgid "Delete Page"
-msgstr "Poista"
+msgstr "Poista sivu"
 
 #: widgets/keybindings/actionmanager.cpp:173
 #, kde-format
 msgctxt "@action"
 msgid "Next Page"
-msgstr ""
+msgstr "Seuraava sivu"
 
 #: widgets/keybindings/actionmanager.cpp:179
 #, kde-format
 msgctxt "@action"
 msgid "Previous Page"
-msgstr ""
+msgstr "Edellinen sivu"
 
 #: widgets/keybindings/actionmanager.cpp:185
 #, kde-format
@@ -916,58 +908,48 @@ msgstr "Toimenpidettä vaaditaan"
 #: widgets/keybindings/actionmanager.cpp:765
 #, kde-format
 msgid "Unable to load \"%1\"."
-msgstr ""
+msgstr "Ei voitu ladata: ”%1”."
 
 #: widgets/keybindings/actionmanager.cpp:765
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Save File"
+#, kde-format
 msgctxt "@title:window"
 msgid "Load File"
-msgstr "Tallenna tiedosto"
+msgstr "Lataa tiedosto"
 
 #: widgets/keybindings/actionmanager.cpp:794
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Do you really want to clear the canvas?"
+#, kde-format
 msgid "Do you really want to delete the page \"%1\" and its content?"
-msgstr "Haluatko varmasti tyhjentää kankaan?"
+msgstr "Haluatko varmasti poistaa sivun ”%1” sisältöineen?"
 
 #: widgets/keybindings/actionmanager.cpp:795
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Delete"
+#, kde-format
 msgctxt "@title:window"
 msgid "Delete Page"
-msgstr "Poista"
+msgstr "Poista sivu"
 
 #: widgets/page/page.cpp:43
 #, kde-format
 msgctxt "@label default page name"
 msgid "Page %1"
-msgstr ""
+msgstr "Sivu %1"
 
 #: widgets/page/pageslistview.cpp:141
 #, kde-format
 msgctxt "@action"
 msgid "Rename…"
-msgstr ""
+msgstr "Muuta nimeä…"
 
 #: widgets/page/pageslistview.cpp:144
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Move"
+#, kde-format
 msgctxt "@action"
 msgid "Move Up"
-msgstr "Siirrä"
+msgstr "Siirrä ylemmäs"
 
 #: widgets/page/pageslistview.cpp:148
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tool"
+#, kde-format
 msgctxt "@action"
 msgid "Move Down"
-msgstr "Siirtotyökalu"
+msgstr "Siirrä alemmas"
 
 #: widgets/properties/widgets/actionswidget.cpp:30
 #, kde-format
