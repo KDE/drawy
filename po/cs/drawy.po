@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: drawy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 03:21+0000\n"
-"PO-Revision-Date: 2026-07-08 23:20+0200\n"
+"PO-Revision-Date: 2026-12-01 13:28+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -60,23 +60,23 @@ msgstr "Vývojář"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Abdelhadi Wael"
-msgstr ""
+msgstr "Abdelhadi Wael"
 
 #: apps/main.cpp:53
 #, kde-format
 msgid "GSoc 2026 developper (Improve text component)"
-msgstr ""
+msgstr "Vývojář na GSoC 2026 (vylepšení textové komponenty)"
 
 #: apps/main.cpp:54
 #, kde-format
 msgctxt "@info:credit"
 msgid "Nikolay Kochulin"
-msgstr ""
+msgstr "Nikolay Kochulin"
 
 #: apps/main.cpp:54
 #, kde-format
 msgid "Bug Fixing. Import/Export Files"
-msgstr ""
+msgstr "Opravy chyb. Import/export souborů"
 
 #: apps/main.cpp:64
 #, kde-format
@@ -105,10 +105,9 @@ msgid "Change Opacity"
 msgstr "Změnit průhlednost"
 
 #: gui/properties/property.cpp:119
-#, fuzzy, kde-format
-#| msgid "Change Font Size"
+#, kde-format
 msgid "Change Font Family"
-msgstr "Změnit velikost písma"
+msgstr "Změnit rodinu písma"
 
 #: gui/properties/property.cpp:121
 #, kde-format
@@ -116,10 +115,9 @@ msgid "Change Font Size"
 msgstr "Změnit velikost písma"
 
 #: gui/properties/property.cpp:123
-#, fuzzy, kde-format
-#| msgid "Change Font Size"
+#, kde-format
 msgid "Change Font Style"
-msgstr "Změnit velikost písma"
+msgstr "Změnit styl písma"
 
 #: gui/properties/property.cpp:125
 #, kde-format
@@ -158,10 +156,9 @@ msgid "Change End Arrow Head"
 msgstr "Změnit tvar šipky na konci"
 
 #: gui/properties/property.cpp:142
-#, fuzzy, kde-format
-#| msgid "Alignment"
+#, kde-format
 msgid "Change Text Alignment"
-msgstr "Zarovnání"
+msgstr "Změnit zarovnání textu"
 
 #: gui/properties/property.cpp:144 widgets/command/zordercommand.cpp:87
 #, kde-format
@@ -169,10 +166,9 @@ msgid "Change ZOrder"
 msgstr "Změnit pořadí"
 
 #: gui/properties/property.cpp:146
-#, fuzzy, kde-format
-#| msgid "Change Stroke Style"
+#, kde-format
 msgid "Change List Style"
-msgstr "Změnit styl tahu"
+msgstr "Změnit styl seznamu"
 
 #: plugins/basicshapes/basicshapesplugin.cpp:31
 #, kde-format
@@ -200,13 +196,13 @@ msgstr "Zarovnat položky"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Undo: %1"
-msgstr ""
+msgstr "Zpět: %1"
 
 #: widgets/command/commandhistory.cpp:73
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Redo: %1"
-msgstr ""
+msgstr "Znovu: %1"
 
 #: widgets/command/deselectcommand.cpp:48
 #, kde-format
@@ -289,15 +285,13 @@ msgstr "Původní přiblížení"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Manage Pages"
-msgstr ""
+msgstr "Spravovat stránky"
 
 #: widgets/components/bottomleftwidgets.cpp:135
-#, fuzzy, kde-format
-#| msgctxt "@label, percent value"
-#| msgid "%1%"
+#, kde-format
 msgctxt "@action:button page name"
 msgid "%1"
-msgstr "%1%"
+msgstr "%1"
 
 #: widgets/components/toolbar.cpp:63
 #, kde-format
@@ -328,11 +322,10 @@ msgid "Your handy, infinite  brainstorming tool!"
 msgstr "Váš praktický nástroj pro neomezené brainstormingy!"
 
 #: widgets/context/applicationcontext.cpp:52
-#, fuzzy, kde-format
-#| msgid "Untitled.%1"
+#, kde-format
 msgctxt "Default unsaved file name"
 msgid "Untitled"
-msgstr "Nepojmenovaný.%1"
+msgstr "Nepojmenovaný"
 
 #: widgets/context/uicontext.cpp:68
 #, kde-format
@@ -412,17 +405,17 @@ msgstr "Zarovnat"
 #: widgets/context/uicontext.cpp:364
 #, kde-format
 msgid "No Suggestions"
-msgstr ""
+msgstr "Žádné návrhy"
 
 #: widgets/context/uicontext.cpp:369
 #, kde-format
 msgid "Add to Dictionary"
-msgstr ""
+msgstr "Přidat do slovníku"
 
 #: widgets/context/uicontext.cpp:374
 #, kde-format
 msgid "Ignore"
-msgstr ""
+msgstr "Ignorovat"
 
 #: widgets/dbus/managepowermanagement.cpp:33
 #, kde-format
@@ -451,7 +444,7 @@ msgstr "Vstup"
 #: widgets/dialog/configuresettingsdialog.cpp:52
 #, kde-format
 msgid "Spell Checking"
-msgstr ""
+msgstr "Kontrola pravopisu"
 
 #: widgets/dialog/configuresettingsdialog.cpp:58
 #, kde-format
@@ -462,7 +455,7 @@ msgstr "Různé"
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "User Feedback"
-msgstr ""
+msgstr "Zpětná vazba uživatele"
 
 #: widgets/dialog/general/autosavewidget.cpp:22
 #, kde-format
@@ -554,48 +547,47 @@ msgid "Controls how much pressure changes line thickness."
 msgstr "Určuje, do jaké míry tlak ovlivňuje tloušťku čáry."
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:14
-#, fuzzy, kde-format
-#| msgid "Freehand Settings"
+#, kde-format
 msgid "Selection Settings"
-msgstr "Nastavení volné ruky"
+msgstr "Nastavení výběru"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:15
 #, kde-format
 msgctxt "@option:radio"
 msgid "Select items fully contained"
-msgstr ""
+msgstr "Vybrat položky, které jsou zcela obsaženy"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:16
 #, kde-format
 msgctxt "@option:radio"
 msgid "Select items mostly contained"
-msgstr ""
+msgstr "Vybrat položky, které většinou obsahují"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:17
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Selection Tool"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Select items on overlap"
-msgstr "Nástroj výběru"
+msgstr "Vybrat položky, které se překrývají"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:19
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only items completely inside the selection box will be selected"
 msgstr ""
+"Vybrány budou pouze položky, které se zcela nacházejí uvnitř výběrového "
+"rámečku"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:20
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Items mostly in the selection box will be selected"
-msgstr ""
+msgstr "Budou vybrány položky, které se většinu nacházejí v poli pro výběr"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:21
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Any item touching the selection box will be selected"
-msgstr ""
+msgstr "Jakýkoli prvek, který se dotkne výběrového pole, bude vybrán"
 
 #: widgets/dialog/misc/powermanagerwidget.cpp:13
 #, kde-format
@@ -623,12 +615,12 @@ msgstr "Zapnout ladicí režim"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
-msgstr ""
+msgstr "Seznam dostupných voleb pro uživatelskou zpětnou vazbu"
 
 #: widgets/jobs/deserializejob.cpp:87
 #, kde-format
 msgid "Page 1"
-msgstr ""
+msgstr "Stránka 1"
 
 #: widgets/keybindings/actionmanager.cpp:92
 #: widgets/keybindings/actionmanager.cpp:97
@@ -791,39 +783,37 @@ msgstr "Zarovnat doprava"
 #, kde-format
 msgctxt "@action"
 msgid "Lock"
-msgstr ""
+msgstr "Uzamknout"
 
 #: widgets/keybindings/actionmanager.cpp:160
 #, kde-format
 msgctxt "@action"
 msgid "Unlock"
-msgstr ""
+msgstr "Odemknout"
 
 #: widgets/keybindings/actionmanager.cpp:163
 #, kde-format
 msgctxt "@action"
 msgid "Create New Page"
-msgstr ""
+msgstr "Vytvořit novou stránku"
 
 #: widgets/keybindings/actionmanager.cpp:168 widgets/page/pageslistview.cpp:154
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Delete"
+#, kde-format
 msgctxt "@action"
 msgid "Delete Page"
-msgstr "Smazat"
+msgstr "Smazat stránku"
 
 #: widgets/keybindings/actionmanager.cpp:170
 #, kde-format
 msgctxt "@action"
 msgid "Next Page"
-msgstr ""
+msgstr "Následující stránka"
 
 #: widgets/keybindings/actionmanager.cpp:176
 #, kde-format
 msgctxt "@action"
 msgid "Previous Page"
-msgstr ""
+msgstr "Předchozí stránka"
 
 #: widgets/keybindings/actionmanager.cpp:182
 #, kde-format
@@ -835,7 +825,7 @@ msgstr "Ladění"
 #, kde-format
 msgctxt "@action"
 msgid "What's new"
-msgstr ""
+msgstr "Co je nového"
 
 #: widgets/keybindings/actionmanager.cpp:575
 #, kde-format
@@ -911,58 +901,48 @@ msgstr "Vyžadována akce"
 #: widgets/keybindings/actionmanager.cpp:760
 #, kde-format
 msgid "Unable to load \"%1\"."
-msgstr ""
+msgstr "Nelze načíst \"%1\"."
 
 #: widgets/keybindings/actionmanager.cpp:760
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Save File"
+#, kde-format
 msgctxt "@title:window"
 msgid "Load File"
-msgstr "Uložit soubor"
+msgstr "Načíst soubor"
 
 #: widgets/keybindings/actionmanager.cpp:789
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Do you really want to clear the canvas?"
+#, kde-format
 msgid "Do you really want to delete the page \"%1\" and its content?"
-msgstr "Opravdu chcete plátno vymazat?"
+msgstr "Opravdu si přejete smazat stránku \"%1\"?"
 
 #: widgets/keybindings/actionmanager.cpp:790
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Delete"
+#, kde-format
 msgctxt "@title:window"
 msgid "Delete Page"
-msgstr "Smazat"
+msgstr "Smazat stránku"
 
 #: widgets/page/page.cpp:43
 #, kde-format
 msgctxt "@label default page name"
 msgid "Page %1"
-msgstr ""
+msgstr "Stránka %1"
 
 #: widgets/page/pageslistview.cpp:141
 #, kde-format
 msgctxt "@action"
 msgid "Rename…"
-msgstr ""
+msgstr "Přejmenovat…"
 
 #: widgets/page/pageslistview.cpp:144
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Move"
+#, kde-format
 msgctxt "@action"
 msgid "Move Up"
-msgstr "Přesunout"
+msgstr "Posunout nahoru"
 
 #: widgets/page/pageslistview.cpp:148
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tool"
+#, kde-format
 msgctxt "@action"
 msgid "Move Down"
-msgstr "Nástroj pro přesouvání"
+msgstr "Posunout dolů"
 
 #: widgets/properties/widgets/actionswidget.cpp:30
 #, kde-format
@@ -1087,10 +1067,9 @@ msgid "Eraser Size"
 msgstr "Velikost gumy"
 
 #: widgets/properties/widgets/fontfamilywidget.cpp:79
-#, fuzzy, kde-format
-#| msgid "Font Size"
+#, kde-format
 msgid "Font Family"
-msgstr "Velikost písma"
+msgstr "Rodina písma"
 
 #: widgets/properties/widgets/fontsizewidget.cpp:39
 #, kde-format
@@ -1101,84 +1080,81 @@ msgstr "Velikost písma"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Bold"
-msgstr ""
+msgstr "Tučné"
 
 #: widgets/properties/widgets/fontstylewidget.cpp:43
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Italic"
-msgstr ""
+msgstr "Kurzíva"
 
 #: widgets/properties/widgets/fontstylewidget.cpp:52
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Underlined"
-msgstr ""
+msgstr "Podtržené"
 
 #: widgets/properties/widgets/fontstylewidget.cpp:61
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Strikethrough"
-msgstr ""
+msgstr "Přeškrtnuté"
 
 #: widgets/properties/widgets/fontstylewidget.cpp:84
-#, fuzzy, kde-format
-#| msgid "Font Size"
+#, kde-format
 msgid "Font Style"
-msgstr "Velikost písma"
+msgstr "Styl písma"
 
+# žádné parametry funkce v inspektoru funkcí
 #: widgets/properties/widgets/liststylewidget.cpp:26
-#, fuzzy, kde-format
-#| msgctxt "Tooltip for arrow head"
-#| msgid "None"
+#, kde-format
 msgid "None"
-msgstr "Žádné"
+msgstr "Nic"
 
 #: widgets/properties/widgets/liststylewidget.cpp:27
 #, kde-format
 msgid "Bullet (Disc)"
-msgstr ""
+msgstr "Odrážka (disk)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:28
 #, kde-format
 msgid "Bullet (Circle)"
-msgstr ""
+msgstr "Odrážka (kruh)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:29
 #, kde-format
 msgid "Bullet (Square)"
-msgstr ""
+msgstr "Odrážka (čtverec)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:30
 #, kde-format
 msgid "Numbered (Decimal)"
-msgstr ""
+msgstr "Číselný (desítkový)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:31
 #, kde-format
 msgid "Numbered (Lower Alpha)"
-msgstr ""
+msgstr "Číselný (malá písmena)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:32
 #, kde-format
 msgid "Numbered (Upper Alpha)"
-msgstr ""
+msgstr "Číselný (velká písmena)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:33
 #, kde-format
 msgid "Numbered (Lower Roman)"
-msgstr ""
+msgstr "Číselný (malá římská čísla)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:34
 #, kde-format
 msgid "Numbered (Upper Roman)"
-msgstr ""
+msgstr "Číselný (velká římská čísla)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:59
-#, fuzzy, kde-format
-#| msgid "Stroke Style"
+#, kde-format
 msgid "List Style"
-msgstr "Styl tahu"
+msgstr "Styl seznamu"
 
 #: widgets/properties/widgets/opacitywidget.cpp:99
 #, kde-format
@@ -1219,25 +1195,19 @@ msgid "Thickness"
 msgstr "Tloušťka"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:36
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Align Left"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align Left"
 msgstr "Zarovnat doleva"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:45
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Align to Center"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align Center"
-msgstr "Zarovnat na střed"
+msgstr "Zarovnat doprostřed"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:54
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Align Right"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align Right"
 msgstr "Zarovnat doprava"
@@ -1246,13 +1216,12 @@ msgstr "Zarovnat doprava"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Justify"
-msgstr ""
+msgstr "Do bloku"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:101
-#, fuzzy, kde-format
-#| msgid "Alignment"
+#, kde-format
 msgid "Text Alignment"
-msgstr "Zarovnání"
+msgstr "Zarovnání textu"
 
 #: widgets/properties/widgets/zorderwidget.cpp:46
 #, kde-format
@@ -1273,7 +1242,7 @@ msgstr "Vložit obrázek"
 #: widgets/tools/texttool.cpp:152
 #, kde-format
 msgid "ctrl + click to open: %1"
-msgstr ""
+msgstr "stiskněte klávesu Ctrl a klikněte pro otevření: %1"
 
 #: widgets/window/window.cpp:207
 #, kde-format

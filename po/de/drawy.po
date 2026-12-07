@@ -57,23 +57,23 @@ msgstr "Entwickler"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Abdelhadi Wael"
-msgstr ""
+msgstr "Abdelhadi Wael"
 
 #: apps/main.cpp:53
 #, kde-format
 msgid "GSoc 2026 developper (Improve text component)"
-msgstr ""
+msgstr "GSoC 2026-Entwickler (Verbesserung der Textkomponente)"
 
 #: apps/main.cpp:54
 #, kde-format
 msgctxt "@info:credit"
 msgid "Nikolay Kochulin"
-msgstr ""
+msgstr "Nikolay Kochulin"
 
 #: apps/main.cpp:54
 #, kde-format
 msgid "Bug Fixing. Import/Export Files"
-msgstr ""
+msgstr "Fehlerbeseitigung, Import/Export von Dateien"
 
 #: apps/main.cpp:64
 #, kde-format
@@ -102,10 +102,9 @@ msgid "Change Opacity"
 msgstr "Deckkraft ändern"
 
 #: gui/properties/property.cpp:119
-#, fuzzy, kde-format
-#| msgid "Change Font Size"
+#, kde-format
 msgid "Change Font Family"
-msgstr "Schriftgröße ändern"
+msgstr "Schriftfamilie ändern"
 
 #: gui/properties/property.cpp:121
 #, kde-format
@@ -113,10 +112,9 @@ msgid "Change Font Size"
 msgstr "Schriftgröße ändern"
 
 #: gui/properties/property.cpp:123
-#, fuzzy, kde-format
-#| msgid "Change Font Size"
+#, kde-format
 msgid "Change Font Style"
-msgstr "Schriftgröße ändern"
+msgstr "Schriftstil ändern"
 
 #: gui/properties/property.cpp:125
 #, kde-format
@@ -155,10 +153,9 @@ msgid "Change End Arrow Head"
 msgstr "End-Pfeilspitze ändern"
 
 #: gui/properties/property.cpp:142
-#, fuzzy, kde-format
-#| msgid "Alignment"
+#, kde-format
 msgid "Change Text Alignment"
-msgstr "Ausrichtung"
+msgstr "Textausrichtung ändern"
 
 #: gui/properties/property.cpp:144 widgets/command/zordercommand.cpp:87
 #, kde-format
@@ -166,10 +163,9 @@ msgid "Change ZOrder"
 msgstr "Z-Reihenfolge ändern"
 
 #: gui/properties/property.cpp:146
-#, fuzzy, kde-format
-#| msgid "Change Stroke Style"
+#, kde-format
 msgid "Change List Style"
-msgstr "Strichstil ändern"
+msgstr "Listenstil ändern"
 
 #: plugins/basicshapes/basicshapesplugin.cpp:31
 #, kde-format
@@ -194,20 +190,16 @@ msgid "Align Items"
 msgstr "Elemente ausrichten"
 
 #: widgets/command/commandhistory.cpp:72
-#, fuzzy, kde-format
-#| msgctxt "UIContext|"
-#| msgid "Undo"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Undo: %1"
-msgstr "Rückgängig"
+msgstr "Rückgängig: %1"
 
 #: widgets/command/commandhistory.cpp:73
-#, fuzzy, kde-format
-#| msgctxt "UIContext|"
-#| msgid "Redo"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Redo: %1"
-msgstr "Wiederherstellen"
+msgstr "Wiederherstellen: %1"
 
 #: widgets/command/deselectcommand.cpp:48
 #, kde-format
@@ -328,11 +320,10 @@ msgid "Your handy, infinite  brainstorming tool!"
 msgstr "Ihr nützliches, unendliches Werkzeug zur Ideenfindung!"
 
 #: widgets/context/applicationcontext.cpp:52
-#, fuzzy, kde-format
-#| msgid "Untitled.%1"
+#, kde-format
 msgctxt "Default unsaved file name"
 msgid "Untitled"
-msgstr "Unbenannt.%1"
+msgstr "Unbenannt"
 
 #: widgets/context/uicontext.cpp:68
 #, kde-format
@@ -412,17 +403,17 @@ msgstr "Ausrichten"
 #: widgets/context/uicontext.cpp:364
 #, kde-format
 msgid "No Suggestions"
-msgstr ""
+msgstr "Keine Vorschläge"
 
 #: widgets/context/uicontext.cpp:369
 #, kde-format
 msgid "Add to Dictionary"
-msgstr ""
+msgstr "Zum Wörterbuch hinzufügen"
 
 #: widgets/context/uicontext.cpp:374
 #, kde-format
 msgid "Ignore"
-msgstr ""
+msgstr "Ignorieren"
 
 #: widgets/dbus/managepowermanagement.cpp:33
 #, kde-format
@@ -451,7 +442,7 @@ msgstr "Eingabe"
 #: widgets/dialog/configuresettingsdialog.cpp:52
 #, kde-format
 msgid "Spell Checking"
-msgstr ""
+msgstr "Rechtschreibprüfung"
 
 #: widgets/dialog/configuresettingsdialog.cpp:58
 #, kde-format
@@ -462,7 +453,7 @@ msgstr "Verschiedenes"
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "User Feedback"
-msgstr ""
+msgstr "Benutzerrückmeldung"
 
 #: widgets/dialog/general/autosavewidget.cpp:22
 #, kde-format
@@ -554,16 +545,15 @@ msgid "Controls how much pressure changes line thickness."
 msgstr "Steuert, wie stark sich die Linienstärke durch Druck verändert."
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:14
-#, fuzzy, kde-format
-#| msgid "Freehand Settings"
+#, kde-format
 msgid "Selection Settings"
-msgstr "Freihandeinstellungen"
+msgstr "Auswahleinstellungen"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:15
 #, kde-format
 msgctxt "@option:radio"
 msgid "Select items fully contained"
-msgstr ""
+msgstr "Vollständig umschlossene Elemente markieren"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:16
 #, kde-format
@@ -572,18 +562,18 @@ msgid "Select items mostly contained"
 msgstr ""
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:17
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Selection Tool"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Select items on overlap"
-msgstr "Auswahlwerkzeug"
+msgstr "Objekte bei Überlappung auswählen"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:19
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only items completely inside the selection box will be selected"
 msgstr ""
+"Objekte werden nur ausgewählt, wenn sie sich vollständig innerhalb des "
+"Auswahlrahmens befinden"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:20
 #, kde-format
@@ -595,7 +585,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Any item touching the selection box will be selected"
-msgstr ""
+msgstr "Jedes Objekt, das den Auswahlrahmen berührt, wird ausgewählt"
 
 #: widgets/dialog/misc/powermanagerwidget.cpp:13
 #, kde-format
@@ -623,7 +613,7 @@ msgstr "Fehlersuchmodus aktivieren"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
-msgstr ""
+msgstr "Zeigt die verfügbaren Einstellungen zu Benutzerrückmeldungen an"
 
 #: widgets/jobs/deserializejob.cpp:87
 #, kde-format
@@ -797,7 +787,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action"
 msgid "Unlock"
-msgstr ""
+msgstr "Entsperren"
 
 #: widgets/keybindings/actionmanager.cpp:163
 #, kde-format
@@ -835,7 +825,7 @@ msgstr "Fehlersuche"
 #, kde-format
 msgctxt "@action"
 msgid "What's new"
-msgstr ""
+msgstr "Neuigkeiten"
 
 #: widgets/keybindings/actionmanager.cpp:575
 #, kde-format
@@ -1087,10 +1077,9 @@ msgid "Eraser Size"
 msgstr "Radierergröße"
 
 #: widgets/properties/widgets/fontfamilywidget.cpp:79
-#, fuzzy, kde-format
-#| msgid "Font Size"
+#, kde-format
 msgid "Font Family"
-msgstr "Schriftgröße"
+msgstr "Schriftfamilie"
 
 #: widgets/properties/widgets/fontsizewidget.cpp:39
 #, kde-format
@@ -1101,84 +1090,80 @@ msgstr "Schriftgröße"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Bold"
-msgstr ""
+msgstr "Fett"
 
 #: widgets/properties/widgets/fontstylewidget.cpp:43
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Italic"
-msgstr ""
+msgstr "Kursiv"
 
 #: widgets/properties/widgets/fontstylewidget.cpp:52
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Underlined"
-msgstr ""
+msgstr "Unterstrichen"
 
 #: widgets/properties/widgets/fontstylewidget.cpp:61
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Strikethrough"
-msgstr ""
+msgstr "Durchgestrichen"
 
 #: widgets/properties/widgets/fontstylewidget.cpp:84
-#, fuzzy, kde-format
-#| msgid "Font Size"
+#, kde-format
 msgid "Font Style"
-msgstr "Schriftgröße"
+msgstr "Schriftstil"
 
 #: widgets/properties/widgets/liststylewidget.cpp:26
-#, fuzzy, kde-format
-#| msgctxt "Tooltip for arrow head"
-#| msgid "None"
+#, kde-format
 msgid "None"
-msgstr "Keine"
+msgstr "Kein"
 
 #: widgets/properties/widgets/liststylewidget.cpp:27
 #, kde-format
 msgid "Bullet (Disc)"
-msgstr ""
+msgstr "Aufzählungszeichen (Punkt)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:28
 #, kde-format
 msgid "Bullet (Circle)"
-msgstr ""
+msgstr "Aufzählungszeichen (Ring)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:29
 #, kde-format
 msgid "Bullet (Square)"
-msgstr ""
+msgstr "Aufzählungszeichen (Quadrat)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:30
 #, kde-format
 msgid "Numbered (Decimal)"
-msgstr ""
+msgstr "Nummeriert (Ziffern)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:31
 #, kde-format
 msgid "Numbered (Lower Alpha)"
-msgstr ""
+msgstr "Nummeriert (Kleinbuchstaben)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:32
 #, kde-format
 msgid "Numbered (Upper Alpha)"
-msgstr ""
+msgstr "Nummeriert (Großbuchstaben)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:33
 #, kde-format
 msgid "Numbered (Lower Roman)"
-msgstr ""
+msgstr "Nummeriert (Römisch klein)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:34
 #, kde-format
 msgid "Numbered (Upper Roman)"
-msgstr ""
+msgstr "Nummeriert (Römisch groß)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:59
-#, fuzzy, kde-format
-#| msgid "Stroke Style"
+#, kde-format
 msgid "List Style"
-msgstr "Strichstil"
+msgstr "Listenstil"
 
 #: widgets/properties/widgets/opacitywidget.cpp:99
 #, kde-format
@@ -1219,25 +1204,19 @@ msgid "Thickness"
 msgstr "Dicke"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:36
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Align Left"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align Left"
 msgstr "Linksbündig ausrichten"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:45
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Align to Center"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align Center"
 msgstr "Zentriert ausrichten"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:54
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Align Right"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align Right"
 msgstr "Rechtsbündig ausrichten"
@@ -1246,11 +1225,10 @@ msgstr "Rechtsbündig ausrichten"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Justify"
-msgstr ""
+msgstr "Blocksatz"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:101
-#, fuzzy, kde-format
-#| msgid "Alignment"
+#, kde-format
 msgid "Text Alignment"
 msgstr "Ausrichtung"
 
@@ -1273,7 +1251,7 @@ msgstr "Bild einfügen"
 #: widgets/tools/texttool.cpp:152
 #, kde-format
 msgid "ctrl + click to open: %1"
-msgstr ""
+msgstr "Strg+Klicken, um zu öffnen: %1"
 
 #: widgets/window/window.cpp:207
 #, kde-format

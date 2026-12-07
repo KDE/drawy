@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 03:21+0000\n"
-"PO-Revision-Date: 2026-08-26 11:56+0300\n"
+"PO-Revision-Date: 2026-11-05 17:01+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -56,23 +56,23 @@ msgstr "Kehittäjä"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Abdelhadi Wael"
-msgstr ""
+msgstr "Abdelhadi Wael"
 
 #: apps/main.cpp:53
 #, kde-format
 msgid "GSoc 2026 developper (Improve text component)"
-msgstr ""
+msgstr "GSoc 2026 -kehittäjä (tekstiosan parannus)"
 
 #: apps/main.cpp:54
 #, kde-format
 msgctxt "@info:credit"
 msgid "Nikolay Kochulin"
-msgstr ""
+msgstr "Nikolay Kochulin"
 
 #: apps/main.cpp:54
 #, kde-format
 msgid "Bug Fixing. Import/Export Files"
-msgstr ""
+msgstr "Virheenkorjaus. Tiedostojen tuonti ja vienti."
 
 #: apps/main.cpp:64
 #, kde-format
@@ -101,10 +101,9 @@ msgid "Change Opacity"
 msgstr "Muuta peittävyyttä"
 
 #: gui/properties/property.cpp:119
-#, fuzzy, kde-format
-#| msgid "Change Font Size"
+#, kde-format
 msgid "Change Font Family"
-msgstr "Muuta fonttikokoa"
+msgstr "Vaihda fonttiperhe"
 
 #: gui/properties/property.cpp:121
 #, kde-format
@@ -112,10 +111,9 @@ msgid "Change Font Size"
 msgstr "Muuta fonttikokoa"
 
 #: gui/properties/property.cpp:123
-#, fuzzy, kde-format
-#| msgid "Change Font Size"
+#, kde-format
 msgid "Change Font Style"
-msgstr "Muuta fonttikokoa"
+msgstr "Muuta fonttityyliä"
 
 #: gui/properties/property.cpp:125
 #, kde-format
@@ -154,10 +152,9 @@ msgid "Change End Arrow Head"
 msgstr "Vaihda nuolen loppupää"
 
 #: gui/properties/property.cpp:142
-#, fuzzy, kde-format
-#| msgid "Alignment"
+#, kde-format
 msgid "Change Text Alignment"
-msgstr "Tasaus"
+msgstr "Muuta tekstin tasausta"
 
 #: gui/properties/property.cpp:144 widgets/command/zordercommand.cpp:87
 #, kde-format
@@ -165,10 +162,9 @@ msgid "Change ZOrder"
 msgstr "Muuta Z-järjestystä"
 
 #: gui/properties/property.cpp:146
-#, fuzzy, kde-format
-#| msgid "Change Stroke Style"
+#, kde-format
 msgid "Change List Style"
-msgstr "Muuta viivan tyyliä"
+msgstr "Muuta luetelmatyyliä"
 
 #: plugins/basicshapes/basicshapesplugin.cpp:31
 #, kde-format
@@ -196,13 +192,13 @@ msgstr "Tasaa kohteet"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Undo: %1"
-msgstr ""
+msgstr "Kumoa: %1"
 
 #: widgets/command/commandhistory.cpp:73
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Redo: %1"
-msgstr ""
+msgstr "Tee uudelleen: %1"
 
 #: widgets/command/deselectcommand.cpp:48
 #, kde-format
@@ -284,15 +280,13 @@ msgstr "Palauta lähennys"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Manage Pages"
-msgstr ""
+msgstr "Hallinnoi sivuja"
 
 #: widgets/components/bottomleftwidgets.cpp:135
-#, fuzzy, kde-format
-#| msgctxt "@label, percent value"
-#| msgid "%1%"
+#, kde-format
 msgctxt "@action:button page name"
 msgid "%1"
-msgstr "%1 %"
+msgstr "%1"
 
 #: widgets/components/toolbar.cpp:63
 #, kde-format
@@ -323,11 +317,10 @@ msgid "Your handy, infinite  brainstorming tool!"
 msgstr "Kätevä ja rajaton pohdintatyökalu!"
 
 #: widgets/context/applicationcontext.cpp:52
-#, fuzzy, kde-format
-#| msgid "Untitled.%1"
+#, kde-format
 msgctxt "Default unsaved file name"
 msgid "Untitled"
-msgstr "Nimetön.%1"
+msgstr "Nimetön"
 
 #: widgets/context/uicontext.cpp:68
 #, kde-format
@@ -407,17 +400,17 @@ msgstr "Tasaus"
 #: widgets/context/uicontext.cpp:364
 #, kde-format
 msgid "No Suggestions"
-msgstr ""
+msgstr "Ei ehdotuksia"
 
 #: widgets/context/uicontext.cpp:369
 #, kde-format
 msgid "Add to Dictionary"
-msgstr ""
+msgstr "Lisää sanastoon"
 
 #: widgets/context/uicontext.cpp:374
 #, kde-format
 msgid "Ignore"
-msgstr ""
+msgstr "Sivuuta"
 
 #: widgets/dbus/managepowermanagement.cpp:33
 #, kde-format
@@ -446,7 +439,7 @@ msgstr "Syöte"
 #: widgets/dialog/configuresettingsdialog.cpp:52
 #, kde-format
 msgid "Spell Checking"
-msgstr ""
+msgstr "Oikeinkirjoituksen tarkistus"
 
 #: widgets/dialog/configuresettingsdialog.cpp:58
 #, kde-format
@@ -457,7 +450,7 @@ msgstr "Sekalaista"
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "User Feedback"
-msgstr ""
+msgstr "Käyttäjäpalaute"
 
 #: widgets/dialog/general/autosavewidget.cpp:22
 #, kde-format
@@ -548,16 +541,15 @@ msgid "Controls how much pressure changes line thickness."
 msgstr "Määrittää, paljonko paine muuttaa viivan paksuutta."
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:14
-#, fuzzy, kde-format
-#| msgid "Freehand Settings"
+#, kde-format
 msgid "Selection Settings"
-msgstr "Vapaan piirron asetukset"
+msgstr "Valinta-asetukset"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:15
 #, kde-format
 msgctxt "@option:radio"
 msgid "Select items fully contained"
-msgstr ""
+msgstr "Valitse vain kokonaan valitut kohteet"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:16
 #, kde-format
@@ -566,18 +558,16 @@ msgid "Select items mostly contained"
 msgstr ""
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:17
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Selection Tool"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Select items on overlap"
-msgstr "Valintatyökalu"
+msgstr "Valitse lomittuvat kohteet"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:19
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only items completely inside the selection box will be selected"
-msgstr ""
+msgstr "Vain kokonaan valintalaatikossa olevat kohteet valitaan"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:20
 #, kde-format
@@ -589,7 +579,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Any item touching the selection box will be selected"
-msgstr ""
+msgstr "Valitaan kaikki valintalaatikkoa koskettavat kohteet"
 
 #: widgets/dialog/misc/powermanagerwidget.cpp:13
 #, kde-format
@@ -617,12 +607,12 @@ msgstr "Aktivoi virheenpaikannustila"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
-msgstr ""
+msgstr "Luettelee käyttäjäpalautteelle käytettävissä olevat valinnat"
 
 #: widgets/jobs/deserializejob.cpp:87
 #, kde-format
 msgid "Page 1"
-msgstr ""
+msgstr "Sivu 1"
 
 #: widgets/keybindings/actionmanager.cpp:92
 #: widgets/keybindings/actionmanager.cpp:97
@@ -785,39 +775,37 @@ msgstr "Tasaa oikealle"
 #, kde-format
 msgctxt "@action"
 msgid "Lock"
-msgstr ""
+msgstr "Lukitse"
 
 #: widgets/keybindings/actionmanager.cpp:160
 #, kde-format
 msgctxt "@action"
 msgid "Unlock"
-msgstr ""
+msgstr "Avaa lukitus"
 
 #: widgets/keybindings/actionmanager.cpp:163
 #, kde-format
 msgctxt "@action"
 msgid "Create New Page"
-msgstr ""
+msgstr "Luo uusi sivu"
 
 #: widgets/keybindings/actionmanager.cpp:168 widgets/page/pageslistview.cpp:154
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Delete"
+#, kde-format
 msgctxt "@action"
 msgid "Delete Page"
-msgstr "Poista"
+msgstr "Poista sivu"
 
 #: widgets/keybindings/actionmanager.cpp:170
 #, kde-format
 msgctxt "@action"
 msgid "Next Page"
-msgstr ""
+msgstr "Seuraava sivu"
 
 #: widgets/keybindings/actionmanager.cpp:176
 #, kde-format
 msgctxt "@action"
 msgid "Previous Page"
-msgstr ""
+msgstr "Edellinen sivu"
 
 #: widgets/keybindings/actionmanager.cpp:182
 #, kde-format
@@ -829,7 +817,7 @@ msgstr "Virheenpaikannus"
 #, kde-format
 msgctxt "@action"
 msgid "What's new"
-msgstr ""
+msgstr "Mitä uutta"
 
 #: widgets/keybindings/actionmanager.cpp:575
 #, kde-format
@@ -905,58 +893,48 @@ msgstr "Toimenpidettä vaaditaan"
 #: widgets/keybindings/actionmanager.cpp:760
 #, kde-format
 msgid "Unable to load \"%1\"."
-msgstr ""
+msgstr "Ei voitu ladata: ”%1”."
 
 #: widgets/keybindings/actionmanager.cpp:760
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Save File"
+#, kde-format
 msgctxt "@title:window"
 msgid "Load File"
-msgstr "Tallenna tiedosto"
+msgstr "Lataa tiedosto"
 
 #: widgets/keybindings/actionmanager.cpp:789
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Do you really want to clear the canvas?"
+#, kde-format
 msgid "Do you really want to delete the page \"%1\" and its content?"
-msgstr "Haluatko varmasti tyhjentää kankaan?"
+msgstr "Haluatko varmasti poistaa sivun ”%1” sisältöineen?"
 
 #: widgets/keybindings/actionmanager.cpp:790
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Delete"
+#, kde-format
 msgctxt "@title:window"
 msgid "Delete Page"
-msgstr "Poista"
+msgstr "Poista sivu"
 
 #: widgets/page/page.cpp:43
 #, kde-format
 msgctxt "@label default page name"
 msgid "Page %1"
-msgstr ""
+msgstr "Sivu %1"
 
 #: widgets/page/pageslistview.cpp:141
 #, kde-format
 msgctxt "@action"
 msgid "Rename…"
-msgstr ""
+msgstr "Muuta nimeä…"
 
 #: widgets/page/pageslistview.cpp:144
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Move"
+#, kde-format
 msgctxt "@action"
 msgid "Move Up"
-msgstr "Siirrä"
+msgstr "Siirrä ylemmäs"
 
 #: widgets/page/pageslistview.cpp:148
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Move Tool"
+#, kde-format
 msgctxt "@action"
 msgid "Move Down"
-msgstr "Siirtotyökalu"
+msgstr "Siirrä alemmas"
 
 #: widgets/properties/widgets/actionswidget.cpp:30
 #, kde-format
@@ -1081,10 +1059,9 @@ msgid "Eraser Size"
 msgstr "Pyyhekumin koko"
 
 #: widgets/properties/widgets/fontfamilywidget.cpp:79
-#, fuzzy, kde-format
-#| msgid "Font Size"
+#, kde-format
 msgid "Font Family"
-msgstr "Fonttikoko"
+msgstr "Fonttiperhe"
 
 #: widgets/properties/widgets/fontsizewidget.cpp:39
 #, kde-format
@@ -1095,84 +1072,80 @@ msgstr "Fonttikoko"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Bold"
-msgstr ""
+msgstr "Lihavointi"
 
 #: widgets/properties/widgets/fontstylewidget.cpp:43
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Italic"
-msgstr ""
+msgstr "Kursiivi"
 
 #: widgets/properties/widgets/fontstylewidget.cpp:52
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Underlined"
-msgstr ""
+msgstr "Alleviivaus"
 
 #: widgets/properties/widgets/fontstylewidget.cpp:61
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Strikethrough"
-msgstr ""
+msgstr "Yliviivaus"
 
 #: widgets/properties/widgets/fontstylewidget.cpp:84
-#, fuzzy, kde-format
-#| msgid "Font Size"
+#, kde-format
 msgid "Font Style"
-msgstr "Fonttikoko"
+msgstr "Fonttityyli"
 
 #: widgets/properties/widgets/liststylewidget.cpp:26
-#, fuzzy, kde-format
-#| msgctxt "Tooltip for arrow head"
-#| msgid "None"
+#, kde-format
 msgid "None"
 msgstr "Ei mitään"
 
 #: widgets/properties/widgets/liststylewidget.cpp:27
 #, kde-format
 msgid "Bullet (Disc)"
-msgstr ""
+msgstr "Pallukka (kiekko)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:28
 #, kde-format
 msgid "Bullet (Circle)"
-msgstr ""
+msgstr "Pallukka (ympyrä)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:29
 #, kde-format
 msgid "Bullet (Square)"
-msgstr ""
+msgstr "Pallukka (neliö)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:30
 #, kde-format
 msgid "Numbered (Decimal)"
-msgstr ""
+msgstr "Numeroitu (desimaalinen)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:31
 #, kde-format
 msgid "Numbered (Lower Alpha)"
-msgstr ""
+msgstr "Numeroitu (pienaakkoset)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:32
 #, kde-format
 msgid "Numbered (Upper Alpha)"
-msgstr ""
+msgstr "Numeroitu (suuraakkoset)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:33
 #, kde-format
 msgid "Numbered (Lower Roman)"
-msgstr ""
+msgstr "Numeroitu (pienet roomalaiset numerot)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:34
 #, kde-format
 msgid "Numbered (Upper Roman)"
-msgstr ""
+msgstr "Numeroitu (roomalaiset numerot)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:59
-#, fuzzy, kde-format
-#| msgid "Stroke Style"
+#, kde-format
 msgid "List Style"
-msgstr "Viivan tyyli"
+msgstr "Luetelmatyyli"
 
 #: widgets/properties/widgets/opacitywidget.cpp:99
 #, kde-format
@@ -1213,24 +1186,19 @@ msgid "Thickness"
 msgstr "Paksuus"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:36
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Align Left"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align Left"
 msgstr "Tasaa vasemmalle"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:45
-#, fuzzy, kde-format
-#| msgid "Alignment"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align Center"
-msgstr "Tasaus"
+msgstr "Keskitä"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:54
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Align Right"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align Right"
 msgstr "Tasaa oikealle"
@@ -1239,13 +1207,12 @@ msgstr "Tasaa oikealle"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Justify"
-msgstr ""
+msgstr "Tasaa"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:101
-#, fuzzy, kde-format
-#| msgid "Alignment"
+#, kde-format
 msgid "Text Alignment"
-msgstr "Tasaus"
+msgstr "Tekstin tasaus"
 
 #: widgets/properties/widgets/zorderwidget.cpp:46
 #, kde-format
@@ -1266,7 +1233,7 @@ msgstr "Lisää kuva"
 #: widgets/tools/texttool.cpp:152
 #, kde-format
 msgid "ctrl + click to open: %1"
-msgstr ""
+msgstr "Avaa Ctrl+napsauttamalla: %1"
 
 #: widgets/window/window.cpp:207
 #, kde-format
