@@ -15,6 +15,7 @@ class KeybindManager;
 class ActionManager;
 class TopWidgets;
 class TopLeftWidgets;
+class TopRightWidgets;
 class BottomLeftWidgets;
 class PluginFormManager;
 class TextItem;
@@ -33,6 +34,7 @@ public:
     [[nodiscard]] PropertyBar *propertyBar() const;
     [[nodiscard]] TopWidgets *topWidgets() const;
     [[nodiscard]] TopLeftWidgets *topLeftWidgets() const;
+    [[nodiscard]] TopRightWidgets *topRightWidgets() const;
     [[nodiscard]] BottomLeftWidgets *bottomLeftWidgets() const;
     [[nodiscard]] Event *appEvent() const;
     [[nodiscard]] KeybindManager *keybindManager() const;
@@ -60,6 +62,7 @@ private:
     ActionManager *m_actionManager = nullptr;
     TopWidgets *m_topWidgets = nullptr;
     TopLeftWidgets *m_topLeftWidgets = nullptr;
+    TopRightWidgets *m_topRightWidgets = nullptr;
     BottomLeftWidgets *m_bottomLeftWidgets = nullptr;
     Event *const m_event;
     Tool *m_lastTool = nullptr; // Used to call the cleanup function of the last tool

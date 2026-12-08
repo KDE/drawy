@@ -40,6 +40,20 @@
      <default>false</default>
    </entry>
   </group>
+  <group name="ZenMode">
+   <entry name="HideToolbar" type="Bool">
+     <default>true</default>
+   </entry>
+   <entry name="HideMenuAndFile" type="Bool">
+     <default>true</default>
+   </entry>
+   <entry name="HideZoomAndPage" type="Bool">
+     <default>true</default>
+   </entry>
+   <entry name="HidePropertyBar" type="Bool">
+     <default>true</default>
+   </entry>
+  </group>
   <group name="Freehand">
    <entry name="Streamline" type="Double">
      <default>0.7</default>
