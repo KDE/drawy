@@ -59,6 +59,8 @@ target_sources(
         components/topwidgets.hpp
         components/topleftwidgets.cpp
         components/topleftwidgets.hpp
+        components/toprightwidgets.hpp
+        components/toprightwidgets.cpp
         components/toolbuttonselectplugin.hpp
         components/toolbuttonselectplugin.cpp
         components/flowlayout.hpp
@@ -225,6 +227,8 @@ target_sources(
         dialog/general/canvascolorwidget.cpp
         dialog/general/defaultcolorswidget.hpp
         dialog/general/defaultcolorswidget.cpp
+        dialog/general/zenmodewidget.hpp
+        dialog/general/zenmodewidget.cpp
         dialog/misc/configuremiscwidget.hpp
         dialog/misc/configuremiscwidget.cpp
         dialog/misc/powermanagerwidget.hpp

@@ -13,6 +13,7 @@
 #include "components/propertybar.hpp"
 #include "components/toolbar.hpp"
 #include "components/topleftwidgets.hpp"
+#include "components/toprightwidgets.hpp"
 #include "components/topwidgets.hpp"
 #include "coordinatetransformer.hpp"
 #include "data-structures/cachegrid.hpp"
@@ -90,6 +91,7 @@ void UIContext::initializeUIContext()
     });
     connect(m_applicationContext->renderingContext(), &RenderingContext::zoomFactorChanged, m_bottomLeftWidgets, &BottomLeftWidgets::zoomFactorChanged);
     m_topLeftWidgets = new TopLeftWidgets(m_actionManager, m_applicationContext->parentWidget());
+    m_topRightWidgets = new TopRightWidgets(m_actionManager, m_applicationContext->parentWidget());
 
     m_propertyManager = new PropertyManager(m_actionManager, m_propertyBar);
     m_propertyBar->setPropertyManager(m_propertyManager);
@@ -150,6 +152,10 @@ BottomLeftWidgets *UIContext::bottomLeftWidgets() const
 TopLeftWidgets *UIContext::topLeftWidgets() const
 {
     return m_topLeftWidgets;
+}
+TopRightWidgets *UIContext::topRightWidgets() const
+{
+    return m_topRightWidgets;
 }
 
 KeybindManager *UIContext::keybindManager() const

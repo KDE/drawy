@@ -25,6 +25,7 @@ BoardLayout::~BoardLayout()
     delete m_bottomWidget;
     delete m_bottomLeftWidget;
     delete m_topLeftWidget;
+    delete m_topRightWidget;
 }
 
 void BoardLayout::addItem(QLayoutItem *item)
@@ -196,6 +197,9 @@ void BoardLayout::setGeometry(const QRect &rect)
         const QSize size{effectiveSize(m_topWidget)};
 
         int leftPosition{(rect.width() - size.width()) / 2};
+        if (m_topRightWidget != nullptr) {
+            leftPosition = qMin(leftPosition, m_topRightWidget->geometry().left() - m_margins - size.width());
+        }
         if (m_topLeftWidget != nullptr) {
             leftPosition = qMax(leftPosition, m_topLeftWidget->geometry().right() + m_margins);
         }
@@ -228,7 +232,16 @@ QSize BoardLayout::sizeHint() const
 
 QSize BoardLayout::minimumSize() const
 {
-    return (m_centralWidget == nullptr ? QSize(10, 10) : m_centralWidget->minimumSize());
+    QSize size{m_centralWidget == nullptr ? QSize(10, 10) : m_centralWidget->minimumSize()};
+
+    int topRowWidth{m_margins};
+    for (const auto item : {m_topLeftWidget, m_topWidget, m_topRightWidget}) {
+        if (item != nullptr && !item->isEmpty()) {
+            topRowWidth += effectiveSize(item).width() + m_margins;
+        }
+    }
+    size.setWidth(qMax(size.width(), topRowWidth));
+    return size;
 }
 
 void BoardLayout::setMargins(int margins)

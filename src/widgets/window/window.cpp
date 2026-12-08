@@ -24,6 +24,7 @@
 #include "components/bottomleftwidgets.hpp"
 #include "components/propertybar.hpp"
 #include "components/topleftwidgets.hpp"
+#include "components/toprightwidgets.hpp"
 #include "components/topwidgets.hpp"
 #include "context/applicationcontext.hpp"
 #include "context/renderingcontext.hpp"
@@ -83,6 +84,7 @@ MainWindow::MainWindow(
     layout->setLeftWidget(uiContext->propertyBar());
     layout->setTopWidget(uiContext->topWidgets());
     layout->setTopLeftWidget(uiContext->topLeftWidgets());
+    layout->setTopRightWidget(uiContext->topRightWidgets());
     layout->setBottomLeftWidget(uiContext->bottomLeftWidgets());
     layout->setCentralWidget(renderingContext->canvas());
 
@@ -113,6 +115,7 @@ MainWindow::MainWindow(
     QAction *fullScreenAction = KStandardAction::fullScreen(nullptr, nullptr, this, actionCollection);
     fullScreenAction->setChecked(isFullScreen());
     connect(fullScreenAction, &QAction::toggled, this, &MainWindow::viewFullScreen);
+    uiContext->topRightWidgets()->setFullScreenAction(fullScreenAction);
 
     KStandardActions::quit(this, &MainWindow::close, actionCollection);
 

@@ -54,7 +54,7 @@ private:
     bool m_isBottomLeftPinned{false};
     bool m_isBottomRightPinned{false};
 
-    [[nodiscard]] QSize effectiveSize(QLayoutItem *item);
+    [[nodiscard]] static QSize effectiveSize(QLayoutItem *item);
 
     int m_margins{0};
 };

@@ -85,12 +85,6 @@ public:
     void deletePage(int index);
 
 private:
-    enum class ViewMode : uint8_t {
-        Normal,
-        Compact,
-        Zen,
-    };
-
     void zoomIn();
     void zoomOut();
     void zoomReset();
@@ -169,5 +163,5 @@ private:
     KActionCollection *const m_actionCollection;
     KRecentFilesAction *const m_recentFiles;
 
-    ViewMode m_viewMode{ViewMode::Normal};
+    bool m_zenMode{false};
 };

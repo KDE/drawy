@@ -9,6 +9,7 @@
 #include "canvascolorwidget.hpp"
 #include "defaultcolorswidget.hpp"
 #include "drawyglobalconfig.h"
+#include "zenmodewidget.hpp"
 #include <QVBoxLayout>
 
 using namespace Qt::Literals::StringLiterals;
@@ -17,6 +18,7 @@ ConfigureGeneralWidget::ConfigureGeneralWidget(QWidget *parent)
     , m_autoSaveWidget{new AutoSaveWidget{this}}
     , m_canvasColorWidget{new CanvasColorWidget{this}}
     , m_defaultColorsWidget{new DefaultColorsWidget{this}}
+    , m_zenModeWidget{new ZenModeWidget{this}}
 {
     auto mainLayout = new QVBoxLayout(this);
     mainLayout->setObjectName(u"mainLayout"_s);
@@ -24,11 +26,13 @@ ConfigureGeneralWidget::ConfigureGeneralWidget(QWidget *parent)
     mainLayout->addWidget(m_autoSaveWidget);
     mainLayout->addWidget(m_canvasColorWidget);
     mainLayout->addWidget(m_defaultColorsWidget);
+    mainLayout->addWidget(m_zenModeWidget);
     mainLayout->addStretch(0);
 
     m_autoSaveWidget->setObjectName(u"m_autoSaveWidget"_s);
     m_canvasColorWidget->setObjectName(u"m_canvasColorWidget"_s);
     m_defaultColorsWidget->setObjectName(u"m_defaultColorsWidget"_s);
+    m_zenModeWidget->setObjectName(u"m_zenModeWidget"_s);
 }
 
 ConfigureGeneralWidget::~ConfigureGeneralWidget() = default;
@@ -38,6 +42,7 @@ void ConfigureGeneralWidget::save()
     m_autoSaveWidget->save();
     m_canvasColorWidget->save();
     m_defaultColorsWidget->save();
+    m_zenModeWidget->save();
     DrawyGlobalConfig::self()->save();
 }
 
@@ -46,6 +51,7 @@ void ConfigureGeneralWidget::load()
     m_autoSaveWidget->load();
     m_canvasColorWidget->load();
     m_defaultColorsWidget->load();
+    m_zenModeWidget->load();
 }
 
 void ConfigureGeneralWidget::restoreToDefaults()
@@ -54,6 +60,7 @@ void ConfigureGeneralWidget::restoreToDefaults()
     m_autoSaveWidget->load();
     m_canvasColorWidget->load();
     m_defaultColorsWidget->load();
+    m_zenModeWidget->load();
     DrawyGlobalConfig::self()->useDefaults(bUseDefaults);
 }
 

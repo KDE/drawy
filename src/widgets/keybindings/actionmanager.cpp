@@ -32,6 +32,7 @@
 #include "command/zordercommand.hpp"
 #include "common/constants.hpp"
 #include "dialog/configuresettingsdialog.hpp"
+#include "drawyglobalconfig.h"
 #include "event/event.hpp"
 #include "jobs/serializejob.hpp"
 #include "keybindmanager.hpp"
@@ -188,7 +189,8 @@ ActionManager::ActionManager(KActionCollection *actionCollection, ApplicationCon
                  &ActionManager::slotPreviousPage)
         ->setIcon(QIcon::fromTheme(u"go-previous"_s));
 
-    createAction(Action::ZenMode, i18nc("@action", "Cycle Zen Mode"), {QKeySequence(QKeyCombination(Qt::ALT, Qt::Key_Z))}, this, &ActionManager::slotZenMode);
+    createAction(Action::ZenMode, i18nc("@action", "Toggle Zen Mode"), {QKeySequence(QKeyCombination(Qt::ALT, Qt::Key_Z))}, this, &ActionManager::slotZenMode)
+        ->setIcon(QIcon::fromTheme(u"view-hidden"_s));
 
     createAction(Action::Debug, i18nc("@action", "Debug"), {}, this, &ActionManager::slotDebug);
 #if HAVE_WHATSNEWSNGSUPPORT
@@ -831,24 +833,15 @@ void ActionManager::slotPreviousPage()
 
 void ActionManager::slotZenMode()
 {
-    switch (m_viewMode) {
-    case ViewMode::Normal:
-        m_viewMode = ViewMode::Compact;
-        break;
-    case ViewMode::Compact:
-        m_viewMode = ViewMode::Zen;
-        break;
-    case ViewMode::Zen:
-        m_viewMode = ViewMode::Normal;
-        break;
-    }
+    m_zenMode = !m_zenMode;
+    action(Action::ZenMode)->setIcon(QIcon::fromTheme(m_zenMode ? u"view-visible"_s : u"view-hidden"_s));
+
     auto uiContext{m_context->uiContext()};
-    const bool isNormal{m_viewMode == ViewMode::Normal};
-    const bool isZen{m_viewMode == ViewMode::Zen};
-    uiContext->propertyBar()->setZenMode(!isNormal);
-    uiContext->topWidgets()->setVisible(!isZen);
-    uiContext->topLeftWidgets()->setVisible(!isZen);
-    uiContext->bottomLeftWidgets()->setVisible(isNormal);
+    const auto config{DrawyGlobalConfig::self()};
+    uiContext->propertyBar()->setZenMode(m_zenMode && config->hidePropertyBar());
+    uiContext->topWidgets()->setVisible(!(m_zenMode && config->hideToolbar()));
+    uiContext->topLeftWidgets()->setVisible(!(m_zenMode && config->hideMenuAndFile()));
+    uiContext->bottomLeftWidgets()->setVisible(!(m_zenMode && config->hideZoomAndPage()));
 }
 
 void ActionManager::activatePage(int index)
