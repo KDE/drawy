@@ -328,11 +328,10 @@ msgid "Your handy, infinite  brainstorming tool!"
 msgstr "Votre outil de brainstorming pratique et sans limites !"
 
 #: widgets/context/applicationcontext.cpp:52
-#, fuzzy, kde-format
-#| msgid "Untitled.%1"
+#, kde-format
 msgctxt "Default unsaved file name"
 msgid "Untitled"
-msgstr "Sans titre.%1"
+msgstr "Sans titre"
 
 #: widgets/context/uicontext.cpp:68
 #, kde-format
