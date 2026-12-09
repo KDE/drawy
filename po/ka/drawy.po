@@ -12,7 +12,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Qt-Contexts: true\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -56,23 +56,23 @@ msgstr "პროგრამისტი"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Abdelhadi Wael"
-msgstr ""
+msgstr "Abdelhadi Wael"
 
 #: apps/main.cpp:53
 #, kde-format
 msgid "GSoc 2026 developper (Improve text component)"
-msgstr ""
+msgstr "GSoc 2026 developper (ტექსტური კომპონენტის გაუმჯობესება)"
 
 #: apps/main.cpp:54
 #, kde-format
 msgctxt "@info:credit"
 msgid "Nikolay Kochulin"
-msgstr ""
+msgstr "ნიკოლაი კოჩულინი"
 
 #: apps/main.cpp:54
 #, kde-format
 msgid "Bug Fixing. Import/Export Files"
-msgstr ""
+msgstr "შეცდომების გასწორება. შემოტანა/გატანის გასწორება"
 
 #: apps/main.cpp:64
 #, kde-format
@@ -101,10 +101,9 @@ msgid "Change Opacity"
 msgstr "გაუმჭვირვალობის შეცვლა"
 
 #: gui/properties/property.cpp:119
-#, fuzzy, kde-format
-#| msgid "Change Font Size"
+#, kde-format
 msgid "Change Font Family"
-msgstr "ფონტის ზომის შეცვლა"
+msgstr "ფონტის ოჯახის შეცვლა"
 
 #: gui/properties/property.cpp:121
 #, kde-format
@@ -112,10 +111,9 @@ msgid "Change Font Size"
 msgstr "ფონტის ზომის შეცვლა"
 
 #: gui/properties/property.cpp:123
-#, fuzzy, kde-format
-#| msgid "Change Font Size"
+#, kde-format
 msgid "Change Font Style"
-msgstr "ფონტის ზომის შეცვლა"
+msgstr "ფონტის სტილის შეცვლა"
 
 #: gui/properties/property.cpp:125
 #, kde-format
@@ -154,10 +152,9 @@ msgid "Change End Arrow Head"
 msgstr "დასრულების ისრის თავის შეცვლა"
 
 #: gui/properties/property.cpp:142
-#, fuzzy, kde-format
-#| msgid "Alignment"
+#, kde-format
 msgid "Change Text Alignment"
-msgstr "სწორება"
+msgstr "ტექსტის სწორების შეცვლა"
 
 #: gui/properties/property.cpp:144 widgets/command/zordercommand.cpp:87
 #, kde-format
@@ -165,10 +162,9 @@ msgid "Change ZOrder"
 msgstr "ZOrder-ის შეცვლა"
 
 #: gui/properties/property.cpp:146
-#, fuzzy, kde-format
-#| msgid "Change Stroke Style"
+#, kde-format
 msgid "Change List Style"
-msgstr "გამოძრავების სტილის შეცვლა"
+msgstr "სიის სტილის შეცვლა"
 
 #: plugins/basicshapes/basicshapesplugin.cpp:31
 #, kde-format
@@ -193,20 +189,16 @@ msgid "Align Items"
 msgstr "ელემენტების გასწორება"
 
 #: widgets/command/commandhistory.cpp:72
-#, fuzzy, kde-format
-#| msgctxt "UIContext|"
-#| msgid "Undo"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Undo: %1"
-msgstr "გაუქმება"
+msgstr "დაბრუნება: %1"
 
 #: widgets/command/commandhistory.cpp:73
-#, fuzzy, kde-format
-#| msgctxt "UIContext|"
-#| msgid "Redo"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Redo: %1"
-msgstr "გამეორება"
+msgstr "გამეორება: %1"
 
 #: widgets/command/deselectcommand.cpp:48
 #, kde-format
@@ -288,15 +280,13 @@ msgstr "გადიდების ჩამოყრა"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Manage Pages"
-msgstr ""
+msgstr "გვერდების მართვა"
 
 #: widgets/components/bottomleftwidgets.cpp:135
-#, fuzzy, kde-format
-#| msgctxt "@label, percent value"
-#| msgid "%1%"
+#, kde-format
 msgctxt "@action:button page name"
 msgid "%1"
-msgstr "%1%"
+msgstr "%1"
 
 #: widgets/components/toolbar.cpp:63
 #, kde-format
@@ -327,11 +317,10 @@ msgid "Your handy, infinite  brainstorming tool!"
 msgstr "თქვენი მოსახერხებელი, უსასრულო განსჯის ხელსაწყო!"
 
 #: widgets/context/applicationcontext.cpp:52
-#, fuzzy, kde-format
-#| msgid "Untitled.%1"
+#, kde-format
 msgctxt "Default unsaved file name"
 msgid "Untitled"
-msgstr "უსახელო.%1"
+msgstr "უსათაურო"
 
 #: widgets/context/uicontext.cpp:68
 #, kde-format
@@ -411,17 +400,15 @@ msgstr "სწორება"
 #: widgets/context/uicontext.cpp:364
 #, kde-format
 msgid "No Suggestions"
-msgstr ""
+msgstr "რჩევების გარეშე"
 
 #: widgets/context/uicontext.cpp:369
 #, kde-format
 msgid "Add to Dictionary"
-msgstr ""
+msgstr "სიტყვის ლექსიკონში ჩამატება"
 
 #: widgets/context/uicontext.cpp:374
-#, fuzzy, kde-format
-#| msgctxt "MainWindow|"
-#| msgid "Ignore"
+#, kde-format
 msgid "Ignore"
 msgstr "იგნორი"
 
@@ -452,7 +439,7 @@ msgstr "შეყვანა"
 #: widgets/dialog/configuresettingsdialog.cpp:52
 #, kde-format
 msgid "Spell Checking"
-msgstr ""
+msgstr "მართლწერის შემოწმება"
 
 #: widgets/dialog/configuresettingsdialog.cpp:58
 #, kde-format
@@ -463,7 +450,7 @@ msgstr "სხვადასხვა"
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "User Feedback"
-msgstr ""
+msgstr "მომხარებლის უკუკავშირი"
 
 #: widgets/dialog/general/autosavewidget.cpp:22
 #, kde-format
@@ -554,48 +541,48 @@ msgid "Controls how much pressure changes line thickness."
 msgstr "მართავს, რამდენად ცვლის დაწოლა ხაზის სისქეს."
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:14
-#, fuzzy, kde-format
-#| msgid "Freehand Settings"
+#, kde-format
 msgid "Selection Settings"
-msgstr "თავისუფალი მონიშვნის მორგება"
+msgstr "მონიშვნის მორგება"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:15
 #, kde-format
 msgctxt "@option:radio"
 msgid "Select items fully contained"
-msgstr ""
+msgstr "მონიშვნა ელემენტების, რომლებსაც სრულად შეიცავს"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:16
 #, kde-format
 msgctxt "@option:radio"
 msgid "Select items mostly contained"
-msgstr ""
+msgstr "მონიშვნა ელემენტების, რომლებსაც თითქმის შეიცავს"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:17
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Selection Tool"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Select items on overlap"
-msgstr "მონიშვნის ხელსაწყო"
+msgstr "ელემენტების მონიშვნა გადაკვეთის დროს"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:19
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only items completely inside the selection box will be selected"
 msgstr ""
+"მოინიშნება, მხოლოდ, ელემენტები, რომლებიც მონიშვნის მართკუთხედში მთლიანად "
+"მოხვდა"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:20
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Items mostly in the selection box will be selected"
 msgstr ""
+"მოინიშნება, მხოლოდ, ელემენტები, რომლებიც ძირითადად მონიშვნის მართკუთხედშია"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:21
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Any item touching the selection box will be selected"
-msgstr ""
+msgstr "მოინიშნება ყველა ელემენტი, რომელსაც მონიშვნის მართკუთხედი შეეხება"
 
 #: widgets/dialog/misc/powermanagerwidget.cpp:13
 #, kde-format
@@ -623,12 +610,12 @@ msgstr "გამართვის რეჟიმის გააქტიუ�
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
-msgstr ""
+msgstr "მომხმარებლის უკუკავშირის ხელმისაწვდომი ვარიანტები"
 
 #: widgets/jobs/deserializejob.cpp:87
 #, kde-format
 msgid "Page 1"
-msgstr ""
+msgstr "გვერდი 1"
 
 #: widgets/keybindings/actionmanager.cpp:92
 #: widgets/keybindings/actionmanager.cpp:97
@@ -791,39 +778,37 @@ msgstr "სწორება მარჯვნივ"
 #, kde-format
 msgctxt "@action"
 msgid "Lock"
-msgstr ""
+msgstr "ჩაკეტვა"
 
 #: widgets/keybindings/actionmanager.cpp:160
 #, kde-format
 msgctxt "@action"
 msgid "Unlock"
-msgstr ""
+msgstr "განბლოკვა"
 
 #: widgets/keybindings/actionmanager.cpp:163
 #, kde-format
 msgctxt "@action"
 msgid "Create New Page"
-msgstr ""
+msgstr "ახალი გვერდის შექმნა"
 
 #: widgets/keybindings/actionmanager.cpp:168 widgets/page/pageslistview.cpp:154
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Delete"
+#, kde-format
 msgctxt "@action"
 msgid "Delete Page"
-msgstr "წაშლა"
+msgstr "გვერდის წაშლა"
 
 #: widgets/keybindings/actionmanager.cpp:170
 #, kde-format
 msgctxt "@action"
 msgid "Next Page"
-msgstr ""
+msgstr "შემდეგი გვერდი"
 
 #: widgets/keybindings/actionmanager.cpp:176
 #, kde-format
 msgctxt "@action"
 msgid "Previous Page"
-msgstr ""
+msgstr "წინა გვერდი"
 
 #: widgets/keybindings/actionmanager.cpp:182
 #, kde-format
@@ -835,7 +820,7 @@ msgstr "გამართვა"
 #, kde-format
 msgctxt "@action"
 msgid "What's new"
-msgstr ""
+msgstr "რა არის ახალი"
 
 #: widgets/keybindings/actionmanager.cpp:575
 #, kde-format
@@ -911,55 +896,45 @@ msgstr "საჭიროა ქმედება"
 #: widgets/keybindings/actionmanager.cpp:760
 #, kde-format
 msgid "Unable to load \"%1\"."
-msgstr ""
+msgstr "\"%1\"-ის ჩატვირთვის შეცდომა."
 
 #: widgets/keybindings/actionmanager.cpp:760
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Save File"
+#, kde-format
 msgctxt "@title:window"
 msgid "Load File"
-msgstr "ფაილის შენახვა"
+msgstr "ფაილის ჩატვირთვა"
 
 #: widgets/keybindings/actionmanager.cpp:789
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Do you really want to clear the canvas?"
+#, kde-format
 msgid "Do you really want to delete the page \"%1\" and its content?"
-msgstr "მართლა გნებავთ ტილოს გასუფთავება?"
+msgstr "მართლა გნებავთ, წაშალოთ გვერდი \"%1\" და მისი შემცველობა?"
 
 #: widgets/keybindings/actionmanager.cpp:790
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Delete"
+#, kde-format
 msgctxt "@title:window"
 msgid "Delete Page"
-msgstr "წაშლა"
+msgstr "გვერდის წაშლა"
 
 #: widgets/page/page.cpp:43
 #, kde-format
 msgctxt "@label default page name"
 msgid "Page %1"
-msgstr ""
+msgstr "გვერდი %1"
 
 #: widgets/page/pageslistview.cpp:141
 #, kde-format
 msgctxt "@action"
 msgid "Rename…"
-msgstr ""
+msgstr "სახელის გადარქმევა…"
 
 #: widgets/page/pageslistview.cpp:144
-#, fuzzy, kde-format
-#| msgctxt "ZOrderWidget|"
-#| msgid "Move Up"
+#, kde-format
 msgctxt "@action"
 msgid "Move Up"
 msgstr "აწევა"
 
 #: widgets/page/pageslistview.cpp:148
-#, fuzzy, kde-format
-#| msgctxt "ZOrderWidget|"
-#| msgid "Move Down"
+#, kde-format
 msgctxt "@action"
 msgid "Move Down"
 msgstr "ჩამოწევა"
@@ -1087,10 +1062,9 @@ msgid "Eraser Size"
 msgstr "საშლელის ზომა"
 
 #: widgets/properties/widgets/fontfamilywidget.cpp:79
-#, fuzzy, kde-format
-#| msgid "Font Size"
+#, kde-format
 msgid "Font Family"
-msgstr "ფონტის ზომა"
+msgstr "ფონტის ოჯახი"
 
 #: widgets/properties/widgets/fontsizewidget.cpp:39
 #, kde-format
@@ -1101,85 +1075,80 @@ msgstr "ფონტის ზომა"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Bold"
-msgstr ""
+msgstr "სქელი"
 
 #: widgets/properties/widgets/fontstylewidget.cpp:43
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Italic"
-msgstr ""
+msgstr "კურსივი"
 
 #: widgets/properties/widgets/fontstylewidget.cpp:52
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Underlined"
-msgstr ""
+msgstr "ხაზგასმული"
 
 #: widgets/properties/widgets/fontstylewidget.cpp:61
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Strikethrough"
-msgstr ""
+msgstr "გადახაზული"
 
 #: widgets/properties/widgets/fontstylewidget.cpp:84
-#, fuzzy, kde-format
-#| msgid "Font Size"
+#, kde-format
 msgid "Font Style"
-msgstr "ფონტის ზომა"
+msgstr "ფონტის სტილი"
 
 #: widgets/properties/widgets/liststylewidget.cpp:26
-#, fuzzy, kde-format
-#| msgctxt "Tooltip for arrow head"
-#| msgid "None"
+#, kde-format
 msgid "None"
 msgstr "არცერთი"
 
 #: widgets/properties/widgets/liststylewidget.cpp:27
 #, kde-format
 msgid "Bullet (Disc)"
-msgstr ""
+msgstr "დაუნომრავი (დისკი)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:28
-#, fuzzy, kde-format
-#| msgid "Full Circle"
+#, kde-format
 msgid "Bullet (Circle)"
-msgstr "სრული წრეწირი"
+msgstr "დაუნომრავი (წრე)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:29
 #, kde-format
 msgid "Bullet (Square)"
-msgstr ""
+msgstr "დაუნომრავი (კვადრატი)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:30
 #, kde-format
 msgid "Numbered (Decimal)"
-msgstr ""
+msgstr "დანომრილი (ათობითი)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:31
 #, kde-format
 msgid "Numbered (Lower Alpha)"
-msgstr ""
+msgstr "დანომრილი (მხედრული ანბანით)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:32
 #, kde-format
 msgid "Numbered (Upper Alpha)"
-msgstr ""
+msgstr "დანომრილი (მთავრული ანბანით)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:33
 #, kde-format
 msgid "Numbered (Lower Roman)"
-msgstr ""
+msgstr "დანომრილი (მხედრული რომაული)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:34
 #, kde-format
 msgid "Numbered (Upper Roman)"
-msgstr ""
+msgstr "დანომრილი (მთავრული რომაული)"
 
 #: widgets/properties/widgets/liststylewidget.cpp:59
-#, fuzzy, kde-format
-#| msgid "Stroke Style"
+#, kde-format
 msgid "List Style"
-msgstr "შემოსაზღვრის სტილი"
+msgstr "სიის სტილი"
 
 #: widgets/properties/widgets/opacitywidget.cpp:99
 #, kde-format
@@ -1220,25 +1189,19 @@ msgid "Thickness"
 msgstr "სისქე"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:36
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Align Left"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align Left"
 msgstr "სწორება მარცხნივ"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:45
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Align to Center"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align Center"
-msgstr "ცენტრზე სწორება"
+msgstr "სწორება ცენტრზე"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:54
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Align Right"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align Right"
 msgstr "სწორება მარჯვნივ"
@@ -1247,13 +1210,12 @@ msgstr "სწორება მარჯვნივ"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Justify"
-msgstr ""
+msgstr "სწორება"
 
 #: widgets/properties/widgets/textalignmentwidget.cpp:101
-#, fuzzy, kde-format
-#| msgid "Alignment"
+#, kde-format
 msgid "Text Alignment"
-msgstr "სწორება"
+msgstr "ტექსტის სწორება"
 
 #: widgets/properties/widgets/zorderwidget.cpp:46
 #, kde-format
@@ -1274,7 +1236,7 @@ msgstr "გამოსახულების ჩასმა"
 #: widgets/tools/texttool.cpp:152
 #, kde-format
 msgid "ctrl + click to open: %1"
-msgstr ""
+msgstr "ctrl + წკაპი გასახსნელად: %1"
 
 #: widgets/window/window.cpp:207
 #, kde-format
