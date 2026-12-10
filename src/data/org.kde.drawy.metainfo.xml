@@ -239,6 +239,7 @@
         <p xml:lang="ca">Gràcies a Abdelhadi Wael, l'edició de text s'ha revisat amb format de text enriquit (negreta, cursiva, subratllat, barrat, família de lletra, alineació i llistes), ajust de paraules, desfer/refer, correcció ortogràfica, enganxat HTML amb enllaços clicables i funcionament millorat del mètode d'entrada (IME).</p>
         <p xml:lang="cs">Díky Abdelhadi Waelovi prošla úprava textu zásadní proměnou a nyní zahrnuje formátování textu (tučné, kurzíva, podtržení, přeškrtnutí, typ písma, zarovnání a seznamy), zalomení řádků, funkce zpět/znovu, kontrolu pravopisu, vkládání HTML s klikatelnými hypertextovými odkazy a vylepšenou podporu metod zadávání (IME).</p>
         <p xml:lang="es">Gracias a Abdelhadi Wael, se ha renovado la edición de texto, que ahora incluye formato de texto enriquecido (negrita, cursiva, subrayado, tachado, tipo de letra, alineación y listas), ajuste de línea, funciones de deshacer y rehacer, corrección ortográfica, pegado de HTML con enlaces que se pueden pulsar y una mejor compatibilidad con el método de entrada (IME).</p>
+        <p xml:lang="it">Grazie ad Abdelhadi Wael, la modifica del testo è stata completamente rinnovata: ora include la formattazione del testo (grassetto, corsivo, sottolineato, barrato, tipo di carattere, allineamento ed elenchi), il ritorno a capo automatico, le funzioni annulla/rifai, il controllo ortografico, l'incollamento di codice HTML con collegamenti ipertestuali dove è possibile fare clic e un migliore supporto per i metodi di input (IME).</p>
         <p xml:lang="ka">Abdelhadi Wael-ის წყალობით, ტექსტის რედაქტირება განახლდა მდიდარი ტექსტის ფორმატირებით (ბოლდი, კურსივით, ხაზგასმით, ხაზგასმით, შრიფტების ოჯახით, გასწორებით და სიებით), სიტყვების გადახვევით, undo/redo-თი, მართლწერის შემოწმებით, HTML ჩასმით კლიკებადი ჰიპერბმულებით და გაუმჯობესებული შეყვანის მეთოდის (IME) მხარდაჭერით.</p>
         <p xml:lang="lt">Abdelhadi Wael dėka teksto taisymas buvo rekonstruotas naudojant raiškiojo teksto formatavimą (pusjuodis, kursyvas, pabrauktas, perbrauktas, šriftas, lygiavimas ir sąrašai), teksto skaidymą, atšaukimą/grąžinimą, rašybos tikrinimą, HTML įdėjimą su spustelėjamais hipersaitais ir patobulinto įvesties metodo (IME) palaikymą.</p>
         <p xml:lang="nl">Dankzij Abdelhadi Wael is de tekstbewerking volledig vernieuwd: met ondersteuning voor opmaak (vet, cursief, onderstrepen, doorhalen, lettertype, uitlijning en lijsten), tekstterugloop, ongedaan maken/opnieuw uitvoeren, spellingcontrole, het plakken van HTML inclusief aanklikbare hyperlinks, en verbeterde ondersteuning voor invoermethoden (IME).</p>
@@ -251,6 +252,7 @@
         <p xml:lang="ca">S'ha afegit la implementació de pàgines múltiples, que permet crear, canviar entre, canviar de nom i desar diverses pàgines en un sol document.</p>
         <p xml:lang="cs">Přidána podpora více stránek, která umožňuje vytvářet, přepínat mezi nimi, přejmenovávat a ukládat více stránek v jednom dokumentu.</p>
         <p xml:lang="es">Se ha añadido compatibilidad multipágina, lo que permite crear, cambiar, renombrar y guardar múltiples páginas en un mismo documento.</p>
+        <p xml:lang="it">È stato aggiunto il supporto per le pagine multiple, che consente di creare, alternare, rinominare e salvare più pagine all'interno di un unico documento.</p>
         <p xml:lang="ka">დამატებულია მრავალგვერდიანი მხარდაჭერა, რაც საშუალებას გაძლევთ შექმნათ, გადართოთ, გადაარქვათ სახელი და შეინახოთ რამდენიმე გვერდი ერთ დოკუმენტში.</p>
         <p xml:lang="lt">Pridėtas kelių puslapių palaikymas, leidžiantis kurti, perjungti, pervadinti ir įrašyti viename dokumente daug puslapių.</p>
         <p xml:lang="nl">Ondersteuning voor meerdere pagina's toegevoegd; hiermee kunt u in één document meerdere pagina's aanmaken, hiertussen schakelen, ze hernoemen en opslaan.</p>
@@ -263,6 +265,7 @@
         <p xml:lang="ca">S'ha millorat l'experiència de dibuix a mà alçada fent que els traços es vegin i es comportin molt millor que abans</p>
         <p xml:lang="cs">Zlepšili jsme zážitek z kreslení volnou rukou tak, že tahy nyní vypadají a působí mnohem lépe než dříve</p>
         <p xml:lang="es">Se ha mejorado la experiencia de dibujo a mano alzada haciendo que los trazos se muestren y se sientan mejor que antes.</p>
+        <p xml:lang="it">Migliorata l'esperienza di disegno a mano libera, rendendo l'aspetto dei tratti molto migliore rispetto a prima.</p>
         <p xml:lang="ka">თავისუფალი ხელით ხატვის გამოცდილება გაუმჯობესდა, რადგან ხაზები ბევრად უკეთ გამოიყურებოდა და იგრძნობოდა, ვიდრე ადრე</p>
         <p xml:lang="lt">Patobulintas piešimo ranka patyrimas, paverčiant brūkštelėjimų išvaizdą ir pojūtį dar geresniu nei anksčiau</p>
         <p xml:lang="nl">De ervaring van het uit de vrije hand tekenen is verbeterd: lijnen zien er nu veel beter uit en voelen ook prettiger aan dan voorheen.</p>
@@ -275,6 +278,7 @@
         <p xml:lang="ca">S'ha afegit le pessic per ampliar del ratolí tàctil i el desplaçament horitzontal del llenç utilitzant Maj+desplaçament.</p>
         <p xml:lang="cs">Přidáno přibližování a oddalování pomocí gest na trackpadu a vodorovné posouvání plátna pomocí klávesy Shift + kolečko myši.</p>
         <p xml:lang="es">Se ha añadido la función de pellizcar para hacer zoom en el trackpad y desplazamiento horizontal del lienzo mediante Mayúsculas + desplazamiento.</p>
+        <p xml:lang="it">Aggiunta la funzione di zoom con movimento a pizzico sul trackpad e lo scorrimento orizzontale dell'area di lavoro tramite Maiusc + scorrimento.</p>
         <p xml:lang="ka">დამატებულია ტრეკპადი, პინჩ-ტუ-ზუმი და ჰორიზონტალური ტილოს სქროლვა Shift + სკროლის გამოყენებით.</p>
         <p xml:lang="lt">Pridėta galimybė keisti mastelį suėmus jutikliniame kilimėlyje dviem pirštais ir horizontaliai slinkti naudojant Lyg2 + slinkimą.</p>
         <p xml:lang="nl">Ondersteuning toegevoegd voor in- en uitzoomen op het trackpad (knijpbeweging) en horizontaal schuiven door het werkveld met behulp van Shift + schuiven.</p>
@@ -287,6 +291,7 @@
         <p xml:lang="ca">S'ha afegit la capacitat de bloquejar i desbloquejar elements per evitar la selecció, el moviment o l'edició accidentals.</p>
         <p xml:lang="cs">Přidána možnost uzamknout a odemknout položky, aby se zabránilo jejich náhodnému výběru, přesunu nebo úpravám.</p>
         <p xml:lang="es">Se ha añadido la capacidad de bloquear y desbloquear elementos para impedir su selección, movimiento o edición accidental.</p>
+        <p xml:lang="it">È stata aggiunta la possibilità di bloccare e sbloccare gli elementi per evitare che vengano selezionati, spostati o modificati accidentalmente.</p>
         <p xml:lang="ka">დაემატა ნივთების დაბლოკვისა და განბლოკვის შესაძლებლობა, რათა თავიდან აიცილოთ შემთხვევითი არჩევა, გადაადგილება ან რედაქტირება.</p>
         <p xml:lang="lt">Pridėta galimybė užrakinti ir atrakinti elementus, siekiant neleisti atsitiktinio žymėjimo, perkėlimo ar taisymo.</p>
         <p xml:lang="nl">De mogelijkheid toegevoegd om items te vergrendelen en ontgrendelen, om te voorkomen dat ze per ongeluk worden geselecteerd, verplaatst of bewerkt.</p>
@@ -299,6 +304,7 @@
         <p xml:lang="ca">S'ha afegit la implementació per a exportar només els elements seleccionats com una imatge.</p>
         <p xml:lang="cs">Přidána podpora exportu pouze vybraných prvků jako obrázku.</p>
         <p xml:lang="es">Se ha añadido compatibilidad para exportar solo los elementos seleccionados como imagen.</p>
+        <p xml:lang="it">Aggiunto il supporto per esportare come immagine solo gli elementi selezionati.</p>
         <p xml:lang="ka">დამატებულია მხარდაჭერა მხოლოდ არჩეული ელემენტების გამოსახულებად ექსპორტისთვის.</p>
         <p xml:lang="lt">Pridėtas palaikymas eksportuoti tik pažymėtus elementus kaip paveikslus.</p>
         <p xml:lang="nl">Ondersteuning toegevoegd voor het exporteren van enkel de geselecteerde elementen als afbeelding.</p>
@@ -311,6 +317,7 @@
         <p xml:lang="ca">S'ha afegit un mode de selecció parcialment contingut i s'ha fet de la selecció superposada el comportament predeterminat.</p>
         <p xml:lang="cs">Přidán režim částečného výběru a výběr s překrytím byl nastaven jako výchozí chování.</p>
         <p xml:lang="es">Se ha añadido un modo de selección parcialmente contenido y se ha hecho que la selección por solapamiento sea el comportamiento predeterminado.</p>
+        <p xml:lang="it">È stata aggiunta una modalità di selezione parzialmente contenuta e la selezione per sovrapposizione è stata impostata come comportamento predefinito.</p>
         <p xml:lang="ka">დაემატა ნაწილობრივ შეკავებული არჩევის რეჟიმი და გადაკვეთის არჩევა გახდა ნაგულისხმევი ქცევა.</p>
         <p xml:lang="lt">Pridėta dalinai viduje esančių elementų žymėjimo veiksena, o pagal numatytąją elgseną bus žymimi elementai, kuriuos žymėjimas priliečia.</p>
         <p xml:lang="nl">Een selectiemodus voor gedeeltelijk omsloten objecten toegevoegd en selectie op basis van overlap tot standaardgedrag gemaakt.</p>
@@ -323,6 +330,7 @@
         <p xml:lang="ca">S'ha afegit un diàleg «Què hi ha de nou» per a ressaltar els canvis recents.</p>
         <p xml:lang="cs">Přidáno dialogové okno "Co je nového", které upozorňuje na nedávné změny.</p>
         <p xml:lang="es">Se ha añadido un diálogo «Novedades» para destacar los cambios recientes.</p>
+        <p xml:lang="it">È stata aggiunta una finestra «Cosa c'è di nuovo» per mettere in evidenza le modifiche recenti.</p>
         <p xml:lang="ka">დამატებულია დიალოგი "რა არის ახალი" ბოლო ცვლილებების ხაზგასასმელად.</p>
         <p xml:lang="lt">Pridėtas „Kas naujo“ dialogas, siekiant paryškinti paskiausius pakeitimus.</p>
         <p xml:lang="nl">Een dialoogvenster "Wat is er nieuw" toegevoegd om recente wijzigingen uit te lichten.</p>
@@ -335,6 +343,7 @@
         <p xml:lang="ca">S'ha afegit la integració dels Comentaris d'usuari de KDE i els consells d'eina de Desfer/Refer (error 519894), juntament amb diverses millores de coherència de la interfície d'usuari.</p>
         <p xml:lang="cs">Přidána integrace zpětné vazby uživatelů KDE a popisky funkcí Zpět/Znovu (chyba 519894), spolu s různými vylepšeními jednotnosti uživatelského rozhraní.</p>
         <p xml:lang="es">Se ha añadido la integración con los comentarios del usuario de KDE y ayudas emergentes para las funciones de deshacer y rehacer (fallo 519894), junto con diversas mejoras de coherencia de la interfaz de usuario.</p>
+        <p xml:lang="it">È stata aggiunta l'integrazione con Segnalazioni degli utenti di KDE e i suggerimenti per le funzioni Annulla/Rifai (bug 519894), oltre a vari miglioramenti alla coerenza dell'interfaccia utente.</p>
         <p xml:lang="ka">დამატებულია KDE მომხმარებლის გამოხმაურების ინტეგრაცია და Undo/Redo tooltips (ბაგი 519894), ასევე სხვადასხვა UI-ის თანმიმდევრულობის გაუმჯობესება.</p>
         <p xml:lang="lt">Pridėta KDE naudotojo grįžtamojo ryšio integracija ir Atšaukimo/Grąžinimo paaiškinimai (klaida 519894), kartu su įvairiais naudotojo sąsajos nuoseklumo patobulinimais.</p>
         <p xml:lang="nl">Integratie van KDE gebruiker terugkoppeling en tekstballonnen voor 'Ongedaan maken/Opnieuw uitvoeren' toegevoegd (bug 519894), evenals diverse verbeteringen voor een consistentere gebruikersinterface.</p>
@@ -347,6 +356,7 @@
         <p xml:lang="ca">Permet arrossegar els elements directament sense seleccionar-los primer i s'ha millorat el canvi de mida per a múltiples objectes.</p>
         <p xml:lang="cs">Umožněno přetahovat položky přímo, aniž by bylo nutné je nejprve vybrat, a bylo vylepšeno měnění velikosti u více objektů.</p>
         <p xml:lang="es">Se permite arrastrar elementos directamente sin necesidad de seleccionarlos primero; también se ha mejorado el cambio de tamaño para múltiples objetos.</p>
+        <p xml:lang="it">È ora possibile trascinare gli elementi direttamente, senza doverli prima selezionare; inoltre, è stato migliorato il ridimensionamento di più oggetti contemporaneamente.</p>
         <p xml:lang="ka">შესაძლებელი გახდა ელემენტების პირდაპირ გადატანა მათი არჩევის გარეშე და გაუმჯობესდა ზომის შეცვლა მრავალ ობიექტზე.</p>
         <p xml:lang="lt">Leidžiama tempti elementus tiesiogiai, be būtinybės iš pradžių juos pažymėti, ir pagerintas procesas, kai keičiamas kelių objektų dydis.</p>
         <p xml:lang="nl">Het is nu mogelijk om items direct te verslepen zonder ze eerst te selecteren; daarnaast is de afmeting wijzigen van meerdere objecten verbeterd.</p>
@@ -359,6 +369,7 @@
         <p xml:lang="ca">S'ha corregit un problema en què les formes bàsiques no es poden canviar un cop seleccionades (error 519895).</p>
         <p xml:lang="cs">Opravena chyba, kvůli které nebylo možné změnit základní tvary po jejich výběru (chyba 519895).</p>
         <p xml:lang="es">Se ha corregido un problema que impedía cambiar las formas básicas cuando estaban seleccionadas (fallo 519895).</p>
+        <p xml:lang="it">Risolto un problema per cui le forme di base non potevano essere modificate una volta selezionate (bug 519895).</p>
         <p xml:lang="ka">გასწორებულია პრობლემა, როდესაც ძირითადი ფორმების შეცვლა შეუძლებელი იყო არჩევის შემდეგ (შეცდომა 519895).</p>
         <p xml:lang="lt">Pataisyta klaida, kai pažymėjus pagrindines figūras, daugiau buvo nebeįmanoma jas keisti (klaida 519895).</p>
         <p xml:lang="nl">Een probleem opgelost waarbij basisvormen na selectie niet meer konden worden gewijzigd (bug 519895).</p>
@@ -371,6 +382,7 @@
         <p xml:lang="ca">S'ha corregit la nansa de transformació toqui els quadres per a escalar de manera coherent amb el zoom, i evita que les línies saltin en fer clic a una nansa.</p>
         <p xml:lang="cs">Opraveno, aby se hitboxy úchytů transformace měnily proporcionálně s přiblížením, a zabráněno poskakování čar při kliknutí na úchyt.</p>
         <p xml:lang="es">Se ha corregido que los tiradores de transformación toquen los cuadros para escalar consistentemente con la ampliación y que las líneas no salten cuando se pulsan los tiradores.</p>
+        <p xml:lang="it">Corrette le aree sensibili delle maniglie di trasformazione affinché si ridimensionino in modo coerente con lo zoom, e impedito alle linee di saltare quando si fa clic su una maniglia.</p>
         <p xml:lang="ka">გამოსწორდა ტრანსფორმაციის სახელურის ჰიტბოქსები, რომლებიც მასშტაბირდებოდნენ ზუმით თანმიმდევრულად და ხელს უშლიდა ხაზების გადახტომას სახელურზე დაჭერისას.</p>
         <p xml:lang="lt">Pataisyta, kai transformavimo rankenėlė susidurdavo su langeliais, kad dydis būtų keičiamas nuosekliai su masteliu, ir pataisyta klaida, kai spustelėjus rankenėlę, linijos šokinėdavo.</p>
         <p xml:lang="nl">De hitboxes van transformatiegrepen zijn aangepast zodat ze consistent meeschalen met het zoomniveau; daarnaast is voorkomen dat lijnen verspringen wanneer op een greep wordt geklikt.</p>
@@ -383,6 +395,7 @@
         <p xml:lang="ca">S'ha corregit el manteniment de la relació d'aspecte de la imatge, el posicionament d'arrossegar i deixar anar multielement i l'escalat inicial del llenç incorrecte en el llançament.</p>
         <p xml:lang="cs">Opraveno zachování poměru stran obrázků, umístění více položek pomocí funkce přetahování a nesprávné počáteční škálování plátna při spuštění.</p>
         <p xml:lang="es">Se ha corregido la conservación de las proporciones de las imágenes, el posicionamiento al arrastrar y soltar múltiples elementos y el escalado inicial incorrecto del lienzo al lanzar la aplicación.</p>
+        <p xml:lang="it">Risolti problemi relativi al mantenimento delle proporzioni delle immagini, al posizionamento di più elementi tramite trascinamento e rilascio e alla scala iniziale errata dell'area di lavoro all'avvio.</p>
         <p xml:lang="ka">გამოსწორებულია გამოსახულების ასპექტის თანაფარდობის შენარჩუნება, მრავალელემენტიანი გადატანა-ჩამოსმის პოზიცია და არასწორი საწყისი კანვასის მასშტაბირება გაშვებისას.</p>
         <p xml:lang="lt">Pataisytas paveikslų proporcijų išsaugojimas, kelių elementų pozicijos nustatymas juos tempiant ir neteisingas piešimo drobės mastelis paleidžiant programą.</p>
         <p xml:lang="nl">Problemen opgelost met het behoud van de beeldverhouding, het verslepen en positioneren van meerdere items, en de onjuiste initiële schaling van het werkveld bij het opstarten.</p>
