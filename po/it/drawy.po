@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 00:57+0000\n"
+"POT-Creation-Date: 2026-12-11 01:02+0000\n"
 "PO-Revision-Date: 2026-11-30 14:29+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -667,231 +667,231 @@ msgctxt "@action"
 msgid "Eraser Tool"
 msgstr "Gomma"
 
-#: widgets/keybindings/actionmanager.cpp:117
+#: widgets/keybindings/actionmanager.cpp:118
 #, kde-format
 msgctxt "@action"
 msgid "Selection Tool"
 msgstr "Selezione"
 
-#: widgets/keybindings/actionmanager.cpp:118
+#: widgets/keybindings/actionmanager.cpp:121
 #, kde-format
 msgctxt "@action"
 msgid "Rectangle Tool"
 msgstr "Rettangolo"
 
-#: widgets/keybindings/actionmanager.cpp:119
+#: widgets/keybindings/actionmanager.cpp:122
 #, kde-format
 msgctxt "@action"
 msgid "Ellipse Tool"
 msgstr "Ellisse"
 
-#: widgets/keybindings/actionmanager.cpp:120
+#: widgets/keybindings/actionmanager.cpp:123
 #, kde-format
 msgctxt "@action"
 msgid "Line Tool"
 msgstr "Linea"
 
-#: widgets/keybindings/actionmanager.cpp:121
+#: widgets/keybindings/actionmanager.cpp:124
 #, kde-format
 msgctxt "@action"
 msgid "Text Tool"
 msgstr "Testo"
 
-#: widgets/keybindings/actionmanager.cpp:122
+#: widgets/keybindings/actionmanager.cpp:125
 #, kde-format
 msgctxt "@action"
 msgid "Arrow Tool"
 msgstr "Freccia"
 
-#: widgets/keybindings/actionmanager.cpp:123
+#: widgets/keybindings/actionmanager.cpp:127
 #, kde-format
 msgctxt "@action"
 msgid "Move Tool"
 msgstr "Sposta"
 
-#: widgets/keybindings/actionmanager.cpp:124
+#: widgets/keybindings/actionmanager.cpp:130
 #, kde-format
 msgctxt "@action"
 msgid "Image Tool"
 msgstr "Immagine"
 
-#: widgets/keybindings/actionmanager.cpp:125
+#: widgets/keybindings/actionmanager.cpp:131
 #, kde-format
 msgctxt "@action"
 msgid "Diamond Tool"
 msgstr "Rombo"
 
-#: widgets/keybindings/actionmanager.cpp:127
+#: widgets/keybindings/actionmanager.cpp:133
 #, kde-format
 msgctxt "@action"
 msgid "Send To Back"
 msgstr "Invia indietro"
 
-#: widgets/keybindings/actionmanager.cpp:130
+#: widgets/keybindings/actionmanager.cpp:136
 #, kde-format
 msgctxt "@action"
 msgid "Send Backward"
 msgstr "Invia in secondo piano"
 
-#: widgets/keybindings/actionmanager.cpp:133
+#: widgets/keybindings/actionmanager.cpp:139
 #, kde-format
 msgctxt "@action"
 msgid "Bring Forward"
 msgstr "Porta avanti"
 
-#: widgets/keybindings/actionmanager.cpp:136
+#: widgets/keybindings/actionmanager.cpp:142
 #, kde-format
 msgctxt "@action"
 msgid "Bring To Front"
 msgstr "Porta in primo piano"
 
-#: widgets/keybindings/actionmanager.cpp:140
+#: widgets/keybindings/actionmanager.cpp:146
 #, kde-format
 msgctxt "@action"
 msgid "Align Top"
 msgstr "Allinea in alto"
 
-#: widgets/keybindings/actionmanager.cpp:143
+#: widgets/keybindings/actionmanager.cpp:149
 #, kde-format
 msgctxt "@action"
 msgid "Center Vertically"
 msgstr "Centra verticalmente"
 
-#: widgets/keybindings/actionmanager.cpp:146
+#: widgets/keybindings/actionmanager.cpp:152
 #, kde-format
 msgctxt "@action"
 msgid "Align Bottom"
 msgstr "Allinea in basso"
 
-#: widgets/keybindings/actionmanager.cpp:149
+#: widgets/keybindings/actionmanager.cpp:155
 #, kde-format
 msgctxt "@action"
 msgid "Align Left"
 msgstr "Allinea a sinistra"
 
-#: widgets/keybindings/actionmanager.cpp:152
+#: widgets/keybindings/actionmanager.cpp:158
 #, kde-format
 msgctxt "@action"
 msgid "Center Horizontally"
 msgstr "Centra orizzontalmente"
 
-#: widgets/keybindings/actionmanager.cpp:155
+#: widgets/keybindings/actionmanager.cpp:161
 #, kde-format
 msgctxt "@action"
 msgid "Align Right"
 msgstr "Allinea a destra"
 
-#: widgets/keybindings/actionmanager.cpp:159
+#: widgets/keybindings/actionmanager.cpp:165
 #, kde-format
 msgctxt "@action"
 msgid "Lock"
 msgstr "Blocca"
 
-#: widgets/keybindings/actionmanager.cpp:161
+#: widgets/keybindings/actionmanager.cpp:167
 #, kde-format
 msgctxt "@action"
 msgid "Unlock"
 msgstr "Sblocca"
 
-#: widgets/keybindings/actionmanager.cpp:163
+#: widgets/keybindings/actionmanager.cpp:169
 #, kde-format
 msgctxt "@action"
 msgid "Add to Library"
 msgstr "Aggiungi alla raccolta"
 
-#: widgets/keybindings/actionmanager.cpp:166
+#: widgets/keybindings/actionmanager.cpp:172
 #, kde-format
 msgctxt "@action"
 msgid "Create New Page"
 msgstr "Crea nuova pagina"
 
-#: widgets/keybindings/actionmanager.cpp:171 widgets/page/pageslistview.cpp:154
+#: widgets/keybindings/actionmanager.cpp:177 widgets/page/pageslistview.cpp:154
 #, kde-format
 msgctxt "@action"
 msgid "Delete Page"
 msgstr "Elimina pagina"
 
-#: widgets/keybindings/actionmanager.cpp:173
+#: widgets/keybindings/actionmanager.cpp:179
 #, kde-format
 msgctxt "@action"
 msgid "Next Page"
 msgstr "Pagina successiva"
 
-#: widgets/keybindings/actionmanager.cpp:179
+#: widgets/keybindings/actionmanager.cpp:185
 #, kde-format
 msgctxt "@action"
 msgid "Previous Page"
 msgstr "Pagina precedente"
 
-#: widgets/keybindings/actionmanager.cpp:185
+#: widgets/keybindings/actionmanager.cpp:191
 #, kde-format
 msgctxt "@action"
 msgid "Debug"
 msgstr "Debug"
 
-#: widgets/keybindings/actionmanager.cpp:187
+#: widgets/keybindings/actionmanager.cpp:193
 #, kde-format
 msgctxt "@action"
 msgid "What's new"
 msgstr "Cosa c'è di nuovo"
 
-#: widgets/keybindings/actionmanager.cpp:580
+#: widgets/keybindings/actionmanager.cpp:586
 #, kde-format
 msgid "Untitled.%1"
 msgstr "Senza titolo.%1"
 
-#: widgets/keybindings/actionmanager.cpp:582
-#: widgets/keybindings/actionmanager.cpp:658
+#: widgets/keybindings/actionmanager.cpp:588
+#: widgets/keybindings/actionmanager.cpp:664
 #, kde-format
 msgid "Drawy (*.%1)"
 msgstr "Drawy (*.%1)"
 
-#: widgets/keybindings/actionmanager.cpp:583
+#: widgets/keybindings/actionmanager.cpp:589
 #, kde-format
 msgctxt "@title:window"
 msgid "Save File"
 msgstr "Salva file"
 
-#: widgets/keybindings/actionmanager.cpp:604
+#: widgets/keybindings/actionmanager.cpp:610
 #, kde-format
 msgctxt "@action"
 msgid "Do you really want to clear the canvas?"
 msgstr "Vuoi davvero cancellare la tela?"
 
-#: widgets/keybindings/actionmanager.cpp:605
+#: widgets/keybindings/actionmanager.cpp:611
 #, kde-format
 msgctxt "@action"
 msgid "Clear"
 msgstr "Pulisci"
 
-#: widgets/keybindings/actionmanager.cpp:661
+#: widgets/keybindings/actionmanager.cpp:667
 #, kde-format
 msgctxt "@title:window"
 msgid "Open File"
 msgstr "Apri file"
 
-#: widgets/keybindings/actionmanager.cpp:674
+#: widgets/keybindings/actionmanager.cpp:680
 #, kde-format
 msgid "Untitled.svg"
 msgstr "Senzatitolo.svg"
 
-#: widgets/keybindings/actionmanager.cpp:677
+#: widgets/keybindings/actionmanager.cpp:683
 #, kde-format
 msgid "SVG (*.svg)"
 msgstr "SVG (*.svg)"
 
-#: widgets/keybindings/actionmanager.cpp:678
+#: widgets/keybindings/actionmanager.cpp:684
 #, kde-format
 msgid "PNG (*.png)"
 msgstr "PNG (*.png)"
 
-#: widgets/keybindings/actionmanager.cpp:682
+#: widgets/keybindings/actionmanager.cpp:688
 #, kde-format
 msgctxt "@title:window"
 msgid "Export to Image"
 msgstr "Esporta come immagine"
 
-#: widgets/keybindings/actionmanager.cpp:741
+#: widgets/keybindings/actionmanager.cpp:747
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
@@ -900,29 +900,29 @@ msgstr ""
 "Il documento «%1» è stato modificato.\n"
 "Vuoi salvare o scartare le modifiche?"
 
-#: widgets/keybindings/actionmanager.cpp:747
+#: widgets/keybindings/actionmanager.cpp:753
 #, kde-format
 msgctxt "@title:window"
 msgid "Action Required"
 msgstr "Azione richiesta"
 
-#: widgets/keybindings/actionmanager.cpp:765
+#: widgets/keybindings/actionmanager.cpp:771
 #, kde-format
 msgid "Unable to load \"%1\"."
 msgstr "Impossibile caricare: «%1»."
 
-#: widgets/keybindings/actionmanager.cpp:765
+#: widgets/keybindings/actionmanager.cpp:771
 #, kde-format
 msgctxt "@title:window"
 msgid "Load File"
 msgstr "Carica file"
 
-#: widgets/keybindings/actionmanager.cpp:794
+#: widgets/keybindings/actionmanager.cpp:800
 #, kde-format
 msgid "Do you really want to delete the page \"%1\" and its content?"
 msgstr "Vuoi davvero eliminare la pagina «%1» e il suo contenuto?"
 
-#: widgets/keybindings/actionmanager.cpp:795
+#: widgets/keybindings/actionmanager.cpp:801
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Page"
