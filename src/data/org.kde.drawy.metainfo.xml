@@ -235,6 +235,7 @@
     <release version="1.1.0" date="2026-12-04">
       <description>
         <p>Thanks to Abdelhadi Wael, text editing has been overhauled with rich text formatting (bold, italic, underline, strikethrough, font family, alignment, and lists), word wrapping, undo/redo, spell checking, HTML paste with clickable hyperlinks, and improved Input Method (IME) support.</p>
+        <p xml:lang="ar">بفضل عبد الهادي وائل، أُعيدت هندسة تحرير النص مع تنسيق نص منسق (غامق، مائل، تسطير، شطب، عائلة الخط، المحاذاة، والقوائم)، والتفاف الكلمات، والتراجع/الإعادة، والتدقيق الإملائي، ولصق HTML مع روابط تشعبية قابلة للنقر، ودعم محسّن لطريقة الإدخال (IME).</p>
         <p xml:lang="ca">Gràcies a Abdelhadi Wael, l'edició de text s'ha revisat amb format de text enriquit (negreta, cursiva, subratllat, barrat, família de lletra, alineació i llistes), ajust de paraules, desfer/refer, correcció ortogràfica, enganxat HTML amb enllaços clicables i funcionament millorat del mètode d'entrada (IME).</p>
         <p xml:lang="cs">Díky Abdelhadi Waelovi prošla úprava textu zásadní proměnou a nyní zahrnuje formátování textu (tučné, kurzíva, podtržení, přeškrtnutí, typ písma, zarovnání a seznamy), zalomení řádků, funkce zpět/znovu, kontrolu pravopisu, vkládání HTML s klikatelnými hypertextovými odkazy a vylepšenou podporu metod zadávání (IME).</p>
         <p xml:lang="es">Gracias a Abdelhadi Wael, se ha renovado la edición de texto, que ahora incluye formato de texto enriquecido (negrita, cursiva, subrayado, tachado, tipo de letra, alineación y listas), ajuste de línea, funciones de deshacer y rehacer, corrección ortográfica, pegado de HTML con enlaces que se pueden pulsar y una mejor compatibilidad con el método de entrada (IME).</p>
@@ -247,6 +248,7 @@
         <p xml:lang="tr">Abdelhadi Wael sayesinde metin düzenleme, zengin metin biçimlendirmesi (kalın, yatık, altı çizili, üstü çizili, yazı tipi ailesi, hizalama ve listeler), sözcük kaydırma, geri alma/yineleme, yazım denetimi, tıklanabilir köprülerle HTML yapıştırma ve geliştirilmiş Giriş Yöntemi (IME) desteğiyle elden geçirildi.</p>
         <p xml:lang="uk">Завдяки Абдельхаді Ваелю функціонал редагування тексту було суттєво оновлено: додано підтримку форматування (жирний, курсив, підкреслений, закреслений текст, вибір шрифту, вирівнювання та списки), перенесення слів, скасування/повторення дій, перевірки орфографії, вставлення коду HTML з активними гіперпосиланнями, а також удосконалено підтримку методів введення тексту (IME).</p>
         <p>Added multi-page support, allowing you to create, switch between, rename, and save multiple pages in a single document.</p>
+        <p xml:lang="ar">أُضيف دعم متعدد الصفحات، مما يتيح لك إنشاء صفحات متعددة والتبديل بينها وإعادة تسميتها وحفظها في مستند واحد.</p>
         <p xml:lang="ca">S'ha afegit la implementació de pàgines múltiples, que permet crear, canviar entre, canviar de nom i desar diverses pàgines en un sol document.</p>
         <p xml:lang="cs">Přidána podpora více stránek, která umožňuje vytvářet, přepínat mezi nimi, přejmenovávat a ukládat více stránek v jednom dokumentu.</p>
         <p xml:lang="es">Se ha añadido compatibilidad multipágina, lo que permite crear, cambiar, renombrar y guardar múltiples páginas en un mismo documento.</p>
@@ -259,6 +261,7 @@
         <p xml:lang="tr">Tek bir belgede birden çok sayfa oluşturmanıza, bunlar arasında geçiş yapmanıza, yeniden adlandırmanıza ve kaydetmenize olanak tanıyan çok sayfa desteği eklendi.</p>
         <p xml:lang="uk">Додано підтримку багатосторінковості, що уможливлює створення, перемикання, перейменування та зберігання кількох сторінок в одному документі.</p>
         <p>Improved the freehand drawing experience by making strokes look and feel much better than before</p>
+        <p xml:lang="ar">حُسّنت تجربة الرسم الحر بجعل الخطوط تبدو وتُحسّ أفضل بكثير من قبل</p>
         <p xml:lang="ca">S'ha millorat l'experiència de dibuix a mà alçada fent que els traços es vegin i es comportin molt millor que abans</p>
         <p xml:lang="cs">Zlepšili jsme zážitek z kreslení volnou rukou tak, že tahy nyní vypadají a působí mnohem lépe než dříve</p>
         <p xml:lang="es">Se ha mejorado la experiencia de dibujo a mano alzada haciendo que los trazos se muestren y se sientan mejor que antes.</p>
@@ -271,6 +274,7 @@
         <p xml:lang="tr">Tek bir belgede istediğiniz çok sayfa oluşturmanıza, bunlar arasında geçiş yapmanıza, yeniden adlandırmanıza ve kaydetme olanaklarından oluşan çok sayfa desteği eklendi.</p>
         <p xml:lang="uk">Удосконалено процес малювання від руки: мазки тепер виглядають і працюють значно краще, ніж раніше.</p>
         <p>Added trackpad pinch-to-zoom and horizontal canvas scrolling using Shift + scroll.</p>
+        <p xml:lang="ar">أُضيف التكبير/التصغير بالقرص على لوحة اللمس والتمرير الأفقي للوحة الرسم باستخدام Shift + التمرير.</p>
         <p xml:lang="ca">S'ha afegit le pessic per ampliar del ratolí tàctil i el desplaçament horitzontal del llenç utilitzant Maj+desplaçament.</p>
         <p xml:lang="cs">Přidáno přibližování a oddalování pomocí gest na trackpadu a vodorovné posouvání plátna pomocí klávesy Shift + kolečko myši.</p>
         <p xml:lang="es">Se ha añadido la función de pellizcar para hacer zoom en el trackpad y desplazamiento horizontal del lienzo mediante Mayúsculas + desplazamiento.</p>
@@ -283,6 +287,7 @@
         <p xml:lang="tr">Üst Karakter + sarma kullanılarak izleme dörtgeninde yakınlaştırma ve yatay tuval sarma eklendi.</p>
         <p xml:lang="uk">Додано можливість масштабування на координатному пристрої жестом зведення/розведення пальців, а також горизонтальне гортання полотна за допомогою комбінації клавіші Shift і коліщатка гортання.</p>
         <p>Added the ability to lock and unlock items to prevent accidental selection, movement, or editing.</p>
+        <p xml:lang="ar">أُضيفت إمكانية قفل العناصر وفتح قفلها لمنع التحديد أو النقل أو التحرير غير المقصود.</p>
         <p xml:lang="ca">S'ha afegit la capacitat de bloquejar i desbloquejar elements per evitar la selecció, el moviment o l'edició accidentals.</p>
         <p xml:lang="cs">Přidána možnost uzamknout a odemknout položky, aby se zabránilo jejich náhodnému výběru, přesunu nebo úpravám.</p>
         <p xml:lang="es">Se ha añadido la capacidad de bloquear y desbloquear elementos para impedir su selección, movimiento o edición accidental.</p>
@@ -295,6 +300,7 @@
         <p xml:lang="tr">Yanlışlıkla seçim, hareket veya düzenlemeyi önlemek için ögeleri kilitleme ve kilidini açma özelliği eklendi.</p>
         <p xml:lang="uk">Додано можливість блокувати та розблоковувати об’єкти, щоб запобігти їх випадковому позначенню, переміщенню або редагуванню.</p>
         <p>Added support for exporting only the selected elements as an image.</p>
+        <p xml:lang="ar">أُضيف دعم تصدير العناصر المحددة فقط كصورة.</p>
         <p xml:lang="ca">S'ha afegit la implementació per a exportar només els elements seleccionats com una imatge.</p>
         <p xml:lang="cs">Přidána podpora exportu pouze vybraných prvků jako obrázku.</p>
         <p xml:lang="es">Se ha añadido compatibilidad para exportar solo los elementos seleccionados como imagen.</p>
@@ -307,6 +313,7 @@
         <p xml:lang="tr">Yalnızca seçilen ögelerin görsel olarak dışa aktarılmasına yönelik destek eklendi.</p>
         <p xml:lang="uk">Додано підтримку експортування лише позначених елементів зображення.</p>
         <p>Added a partially contained selection mode and made overlap selection the default behavior.</p>
+        <p xml:lang="ar">أُضيف وضع التحديد المحتوى جزئيًا وجُعل التحديد المتداخل السلوك المبدئي.</p>
         <p xml:lang="ca">S'ha afegit un mode de selecció parcialment contingut i s'ha fet de la selecció superposada el comportament predeterminat.</p>
         <p xml:lang="cs">Přidán režim částečného výběru a výběr s překrytím byl nastaven jako výchozí chování.</p>
         <p xml:lang="es">Se ha añadido un modo de selección parcialmente contenido y se ha hecho que la selección por solapamiento sea el comportamiento predeterminado.</p>
@@ -319,6 +326,7 @@
         <p xml:lang="tr">Kısmen kapsanan bir seçim kipi eklendi ve örtüşme seçimi varsayılan davranış haline getirildi.</p>
         <p xml:lang="uk">Додано режим позначення «часткове охоплення», а позначення перекриттям зроблено типовим режимом.</p>
         <p>Added a "What's New" dialog to highlight recent changes.</p>
+        <p xml:lang="ar">أُضيفت نافذة "ما الجديد" لإبراز التغييرات الأخيرة.</p>
         <p xml:lang="ca">S'ha afegit un diàleg «Què hi ha de nou» per a ressaltar els canvis recents.</p>
         <p xml:lang="cs">Přidáno dialogové okno "Co je nového", které upozorňuje na nedávné změny.</p>
         <p xml:lang="es">Se ha añadido un diálogo «Novedades» para destacar los cambios recientes.</p>
@@ -331,6 +339,7 @@
         <p xml:lang="tr">Yakın zamandaki değişiklikleri öne çıkarmak için bir “Neler Yeni” iletişim kutusu eklendi.</p>
         <p xml:lang="uk">Додано діалогове вікно «Що нового» для ознайомлення з останніми змінами.</p>
         <p>Added KDE User Feedback integration and Undo/Redo tooltips (bug 519894), along with various UI consistency improvements.</p>
+        <p xml:lang="ar">أُضيف تكامل ملاحظات مستخدم كيدي وتلميحات التراجع/الإعادة (العلة 519894)، إلى جانب تحسينات متنوعة لاتساق واجهة المستخدم.</p>
         <p xml:lang="ca">S'ha afegit la integració dels Comentaris d'usuari de KDE i els consells d'eina de Desfer/Refer (error 519894), juntament amb diverses millores de coherència de la interfície d'usuari.</p>
         <p xml:lang="cs">Přidána integrace zpětné vazby uživatelů KDE a popisky funkcí Zpět/Znovu (chyba 519894), spolu s různými vylepšeními jednotnosti uživatelského rozhraní.</p>
         <p xml:lang="es">Se ha añadido la integración con los comentarios del usuario de KDE y ayudas emergentes para las funciones de deshacer y rehacer (fallo 519894), junto con diversas mejoras de coherencia de la interfaz de usuario.</p>
@@ -343,6 +352,7 @@
         <p xml:lang="tr">Çeşitli kullanıcı arayüzü tutarlılığı iyileştirmelerinin yanı sıra KDE Kullanıcı Geri Bildirimi tümleşimi ve Geri Al/Yinele araç ipuçları (hata 519894) eklendi.</p>
         <p xml:lang="uk">Додано інтеграцію з системою відгуків користувачів KDE та підказки для функцій «Скасувати»/«Повторити» (повідомлення про ваду 519894), а також внесено низку удосконалень для забезпечення узгодженості інтерфейсу.</p>
         <p>Allowed dragging items directly without selecting them first, and improved resizing for multiple objects.</p>
+        <p xml:lang="ar">سُمح بسحب العناصر مباشرة دون تحديدها أولًا، وحُسّن تغيير الحجم لكائنات متعددة.</p>
         <p xml:lang="ca">Permet arrossegar els elements directament sense seleccionar-los primer i s'ha millorat el canvi de mida per a múltiples objectes.</p>
         <p xml:lang="cs">Umožněno přetahovat položky přímo, aniž by bylo nutné je nejprve vybrat, a bylo vylepšeno měnění velikosti u více objektů.</p>
         <p xml:lang="es">Se permite arrastrar elementos directamente sin necesidad de seleccionarlos primero; también se ha mejorado el cambio de tamaño para múltiples objetos.</p>
@@ -355,6 +365,7 @@
         <p xml:lang="tr">Ögeleri seçmeden doğrudan sürüklemeye izin verildi ve birden çok nesne için yeniden boyutlandırma iyileştirildi.</p>
         <p xml:lang="uk">Додано можливість перетягувати елементи безпосередньо, попередньої їх не позначаючи, а також удосконалено зміну розміру для кількох об'єктів.</p>
         <p>Fixed an issue where basic shapes could not be changed once selected (bug 519895).</p>
+        <p xml:lang="ar">أُصلحت مشكلة تعذّر فيها تغيير الأشكال الأساسية بعد تحديدها (العلة 519895).</p>
         <p xml:lang="ca">S'ha corregit un problema en què les formes bàsiques no es poden canviar un cop seleccionades (error 519895).</p>
         <p xml:lang="cs">Opravena chyba, kvůli které nebylo možné změnit základní tvary po jejich výběru (chyba 519895).</p>
         <p xml:lang="es">Se ha corregido un problema que impedía cambiar las formas básicas cuando estaban seleccionadas (fallo 519895).</p>
@@ -367,6 +378,7 @@
         <p xml:lang="tr">Temel şekillerin seçildikten sonra değiştirilememesi sorunu düzeltildi (hata 519895).</p>
         <p xml:lang="uk">Виправлено проблему, через яку базові форми не можна було змінити після їхнього позначення (повідомлення про ваду 519895).</p>
         <p>Fixed transform handle hit boxes to scale consistently with zoom, and prevented lines from jumping when clicking a handle.</p>
+        <p xml:lang="ar">أُصلحت مناطق التقاط مقابض التحويل لتتناسب باستمرار مع التكبير/التصغير، ومُنعت الخطوط من القفز عند النقر على مقبض.</p>
         <p xml:lang="ca">S'ha corregit la nansa de transformació toqui els quadres per a escalar de manera coherent amb el zoom, i evita que les línies saltin en fer clic a una nansa.</p>
         <p xml:lang="cs">Opraveno, aby se hitboxy úchytů transformace měnily proporcionálně s přiblížením, a zabráněno poskakování čar při kliknutí na úchyt.</p>
         <p xml:lang="es">Se ha corregido que los tiradores de transformación toquen los cuadros para escalar consistentemente con la ampliación y que las líneas no salten cuando se pulsan los tiradores.</p>
@@ -379,6 +391,7 @@
         <p xml:lang="tr">Dönüştürme tutacı isabet kutularının yakınlaştırmayla tutarlı bir şekilde ölçeklenmesi düzeltildi ve bir tutaca tıklandığında çizgilerin atlamasını önledi.</p>
         <p xml:lang="uk">Виправлено області взаємодії позначок перетворення: тепер вони масштабуються пропорційно до рівня збільшення; також усунено «стрибки» ліній під час натискання на позначці.</p>
         <p>Fixed image aspect ratio preservation, multi-item drag-and-drop positioning, and incorrect initial canvas scaling on launch.</p>
+        <p xml:lang="ar">أُصلح الحفاظ على نسبة أبعاد الصورة، وموضع السحب والإفلات لعناصر متعددة، والتحجيم الأولي غير الصحيح للوحة الرسم عند التشغيل.</p>
         <p xml:lang="ca">S'ha corregit el manteniment de la relació d'aspecte de la imatge, el posicionament d'arrossegar i deixar anar multielement i l'escalat inicial del llenç incorrecte en el llançament.</p>
         <p xml:lang="cs">Opraveno zachování poměru stran obrázků, umístění více položek pomocí funkce přetahování a nesprávné počáteční škálování plátna při spuštění.</p>
         <p xml:lang="es">Se ha corregido la conservación de las proporciones de las imágenes, el posicionamiento al arrastrar y soltar múltiples elementos y el escalado inicial incorrecto del lienzo al lanzar la aplicación.</p>
