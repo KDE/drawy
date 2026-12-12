@@ -4,10 +4,13 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 #pragma once
-#include "item/factory/itemfactory.hpp"
 #include "libbasicshapesformplugin_export.h"
 #include "pluginform/pluginform.hpp"
 #include <QString>
+#include <cstdint>
+#include <memory>
+class Item;
+class ItemFactory;
 namespace BasicShapesPluginUtils
 {
 enum class BasicShapesPluginType : int8_t {

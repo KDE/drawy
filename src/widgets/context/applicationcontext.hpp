@@ -6,7 +6,8 @@
 #pragma once
 
 #include "libdrawywidgets_private_export.h"
-#include <QWidget>
+#include <QObject>
+class QWidget;
 class RenderingContext;
 class SpatialContext;
 class UIContext;

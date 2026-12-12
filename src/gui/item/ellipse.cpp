@@ -3,7 +3,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "ellipse.hpp"
-#include "item/itemutils.hpp"
 #include "serializer/ellipsedeserializer.hpp"
 #include "serializer/ellipseserializer.hpp"
 #include <QJsonObject>

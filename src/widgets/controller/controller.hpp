@@ -4,14 +4,24 @@
 
 #pragma once
 
-#include <QMouseEvent>
-#include <QNativeGestureEvent>
+#include <QList>
 #include <QObject>
+#include <QPixmap>
+#include <QPointF>
 #include <memory>
 
 #include "tools/tool.hpp"
 class ApplicationContext;
 class Item;
+class QDragEnterEvent;
+class QDragMoveEvent;
+class QInputMethodEvent;
+class QKeyEvent;
+class QMouseEvent;
+class QNativeGestureEvent;
+class QTabletEvent;
+class QTimer;
+class QWheelEvent;
 
 class Controller : public QObject
 {

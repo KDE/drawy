@@ -5,13 +5,11 @@
 */
 
 #pragma once
-#include "item/factory/itemfactory.hpp"
 #include "pluginform/pluginform.hpp"
 #include <KPluginMetaData>
 #include <QList>
 #include <QObject>
 
-class PluginForm;
 class PluginUtilData
 {
 public:

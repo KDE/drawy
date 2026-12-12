@@ -4,8 +4,6 @@
 
 #include "coordinatetransformer.hpp"
 
-#include <cmath>
-
 #include "applicationcontext.hpp"
 #include "drawy_debug.h"
 #include "renderingcontext.hpp"

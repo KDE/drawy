@@ -9,7 +9,6 @@
 #include "serializer/polygonserializer.hpp"
 #include <QJsonObject>
 
-using namespace Qt::Literals::StringLiterals;
 PolygonItem::PolygonItem()
 {
     m_properties[Property::Type::StrokeWidth] = Property{1, Property::Type::StrokeWidth};

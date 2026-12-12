@@ -5,6 +5,7 @@
 #pragma once
 #include "libdrawywidgets_private_export.h"
 #include <QCursor>
+#include <cstdint>
 
 #include "properties/property.hpp"
 class ApplicationContext;

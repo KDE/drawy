@@ -5,7 +5,6 @@
  */
 
 #include "arrowutils.hpp"
-#include <KLocalizedString>
 using namespace Qt::Literals::StringLiterals;
 
 namespace ArrowUtils

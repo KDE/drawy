@@ -5,8 +5,8 @@
  */
 #pragma once
 
+#include "itemdeserializer.hpp"
 #include "libdrawygui_export.h"
-#include "polygondeserializer.hpp"
 class LineItem;
 class LIBDRAWYGUI_EXPORT LineDeserializer : public ItemDeserializer
 {

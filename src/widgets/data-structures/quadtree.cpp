@@ -5,9 +5,10 @@
 #include "quadtree.hpp"
 
 #include "drawy_debug.h"
-#include <cstdlib>
+#include <algorithm>
 #include <utility>
 
+#include <QPainter>
 #include <QSet>
 
 QuadTree::QuadTree(QRectF region, int capacity)

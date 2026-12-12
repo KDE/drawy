@@ -6,6 +6,7 @@
 
 #include <QRect>
 #include <QTimer>
+#include <memory>
 
 class Canvas;
 class ApplicationContext;

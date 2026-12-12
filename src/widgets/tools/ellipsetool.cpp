@@ -3,7 +3,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "ellipsetool.hpp"
-#include <KLocalizedString>
 
 #include "item/factory/ellipsefactory.hpp"
 using namespace Qt::Literals::StringLiterals;

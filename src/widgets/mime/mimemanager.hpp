@@ -4,12 +4,13 @@
 
 #pragma once
 
-#include "mime/mimehandler.hpp"
+#include <QList>
 #include <QObject>
 #include <memory>
 #include <vector>
 
 class Item;
+class MimeHandler;
 class QMimeData;
 class ApplicationContext;
 

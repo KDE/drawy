@@ -9,7 +9,6 @@
 #include "libdrawywidgets_private_export.h"
 #include <QJsonObject>
 #include <QObject>
-#include <QPointF>
 class LIBDRAWYWIDGETS_TESTS_EXPORT DeserializeJob : public QObject
 {
     Q_OBJECT

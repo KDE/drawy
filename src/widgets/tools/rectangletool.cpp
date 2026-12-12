@@ -3,7 +3,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "rectangletool.hpp"
-#include <KLocalizedString>
 
 #include "item/factory/rectanglefactory.hpp"
 using namespace Qt::Literals::StringLiterals;

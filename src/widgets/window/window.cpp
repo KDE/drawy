@@ -4,7 +4,6 @@
 
 #include "window.hpp"
 
-#include <QFile>
 #include <QFileInfo>
 #include <QFontDatabase>
 #include <QWindow>
@@ -19,7 +18,6 @@
 
 #include "boardlayout.hpp"
 #include "canvas/canvas.hpp"
-#include "common/constants.hpp"
 #include "common/utils/spellcheckhighlighter.hpp"
 #include "components/bottomleftwidgets.hpp"
 #include "components/propertybar.hpp"
@@ -28,8 +26,6 @@
 #include "components/topwidgets.hpp"
 #include "context/applicationcontext.hpp"
 #include "context/renderingcontext.hpp"
-#include "context/selectioncontext.hpp"
-#include "context/spatialcontext.hpp"
 #include "context/uicontext.hpp"
 #include "controller/controller.hpp"
 #include "drawy_debug.h"

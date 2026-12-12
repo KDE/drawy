@@ -4,7 +4,6 @@
 
 #include "applicationcontext.hpp"
 
-#include "common/constants.hpp"
 #include "common/utils/freehand.hpp"
 #include "coordinatetransformer.hpp"
 #include "drawy_debug.h"
@@ -15,6 +14,8 @@
 #include "selectioncontext.hpp"
 #include "spatialcontext.hpp"
 #include "uicontext.hpp"
+#include <KLocalizedString>
+#include <QWidget>
 
 ApplicationContext::ApplicationContext(QWidget *parent)
     : QObject{parent}

@@ -7,7 +7,6 @@
 #include <QPainter>
 #include <QStyle>
 
-using namespace Qt::Literals::StringLiterals;
 Frame::Frame(QWidget *parent)
     : QFrame(parent)
 {

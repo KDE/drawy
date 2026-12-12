@@ -10,8 +10,11 @@
 
 #include <QSyntaxHighlighter>
 #include <Sonnet/GuessLanguage>
-#include <Sonnet/Settings>
 #include <Sonnet/Speller>
+namespace Sonnet
+{
+class Settings;
+}
 
 class LIBDRAWYGUI_EXPORT SpellCheckHighlighter : public QSyntaxHighlighter
 {

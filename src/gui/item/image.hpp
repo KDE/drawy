@@ -9,7 +9,7 @@
 
 #include <QSizeF>
 
-class QPixmap;
+#include <QPixmap>
 
 class LIBDRAWYGUI_EXPORT ImageItem : public Item
 {

@@ -7,6 +7,7 @@
 #include <QString>
 #include <QXmlStreamWriter>
 
+#include "item/item.hpp"
 #include "serializer/svgpaintdevice.hpp"
 #include "serializer/svgserializer.hpp"
 

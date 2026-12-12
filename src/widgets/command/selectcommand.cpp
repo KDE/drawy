@@ -7,10 +7,8 @@
 #include <utility>
 
 #include "context/applicationcontext.hpp"
-#include "context/coordinatetransformer.hpp"
 #include "context/renderingcontext.hpp"
 #include "context/selectioncontext.hpp"
-#include "context/spatialcontext.hpp"
 #include "data-structures/cachegrid.hpp"
 #include "drawy_command_debug.h"
 #include "item/item.hpp"

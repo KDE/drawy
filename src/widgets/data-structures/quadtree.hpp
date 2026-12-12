@@ -5,10 +5,11 @@
 #pragma once
 
 #include <QList>
-#include <QPainter>
 #include <QRectF>
+#include <QSet>
 #include <memory>
 #include <unordered_map>
+class QPainter;
 
 #include "item/item.hpp"
 #include "item/itemutils.hpp"

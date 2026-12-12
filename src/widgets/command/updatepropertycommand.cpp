@@ -15,6 +15,7 @@
 #include "data-structures/cachegrid.hpp"
 #include "drawy_command_debug.h"
 #include "item/item.hpp"
+#include "item/text.hpp"
 
 UpdatePropertyCommand::UpdatePropertyCommand(QList<std::shared_ptr<Item>> items, Property newProperty)
     : ItemCommand{std::move(items)}

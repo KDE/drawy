@@ -7,7 +7,6 @@
 #include "item/rectangle.hpp"
 #include <QJsonObject>
 
-using namespace Qt::Literals::StringLiterals;
 RectangleDeserializer::RectangleDeserializer(RectangleItem *item)
     : PolygonDeserializer(item)
 {

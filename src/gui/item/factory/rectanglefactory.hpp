@@ -6,8 +6,6 @@
 #include "itemfactory.hpp"
 #include "libdrawygui_export.h"
 
-class Item;
-
 class LIBDRAWYGUI_EXPORT RectangleFactory : public ItemFactory
 {
 public:

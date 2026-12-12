@@ -7,6 +7,7 @@
 #include <QLineF>
 #include <QRectF>
 #include <QTransform>
+#include <utility>
 
 namespace Common::Utils::Math
 {

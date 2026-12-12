@@ -6,7 +6,6 @@
 
 #include "applicationcontext.hpp"
 #include "canvas/canvas.hpp"
-#include "common/constants.hpp"
 #include "common/renderitems.hpp"
 #include "common/utils/spellcheckhighlighter.hpp"
 #include "components/bottomleftwidgets.hpp"
@@ -43,6 +42,7 @@
 #include "tools/selectiontool/selectiontool.hpp"
 #include "tools/texttool.hpp"
 #include <KLocalizedString>
+#include <QGuiApplication>
 #include <QMenu>
 
 UIContext::UIContext(ApplicationContext *context)

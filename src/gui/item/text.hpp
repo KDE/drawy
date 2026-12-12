@@ -6,7 +6,6 @@
 #include "libdrawygui_export.h"
 
 #include <QInputMethodEvent>
-#include <QRect>
 #include <QTextCursor>
 #include <QTextDocument>
 

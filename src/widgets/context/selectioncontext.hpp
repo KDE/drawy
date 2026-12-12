@@ -5,9 +5,12 @@
 #pragma once
 
 #include "libdrawywidgets_private_export.h"
-#include "transformhandler/transformhandler.hpp"
 #include "transformhandlerutils.hpp"
 #include <QObject>
+#include <QPolygonF>
+#include <QRectF>
+#include <QTransform>
+#include <memory>
 #include <optional>
 #include <unordered_set>
 

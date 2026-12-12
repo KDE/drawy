@@ -20,7 +20,6 @@
 #include "event/event.hpp"
 #include "item/item.hpp"
 #include <QPainter>
-#include <QRectF>
 #include <utility>
 
 void MoveTransformHandler::renderHandles(ApplicationContext *context)

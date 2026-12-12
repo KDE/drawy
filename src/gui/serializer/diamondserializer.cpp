@@ -5,7 +5,6 @@
  */
 #include "diamondserializer.hpp"
 #include "item/diamond.hpp"
-using namespace Qt::Literals::StringLiterals;
 DiamondSerializer::DiamondSerializer(const DiamondItem *item)
     : PolygonSerializer(item)
 {

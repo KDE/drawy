@@ -5,8 +5,8 @@
 #pragma once
 
 #include "drawingtool.hpp"
-#include "event/event.hpp"
 #include "item/text.hpp"
+class Event;
 
 class TextTool : public DrawingTool
 {

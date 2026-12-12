@@ -4,6 +4,7 @@
 
 #include "keybindmanager.hpp"
 #include <KActionCollection>
+#include <QAction>
 
 KeybindManager::KeybindManager(QObject *parent)
     : QObject{parent}

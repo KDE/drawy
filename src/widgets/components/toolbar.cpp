@@ -7,13 +7,13 @@
 #include "components/toolbuttonselectplugin.hpp"
 #include "components/toolbuttonspluginwidget.hpp"
 #include "iconmanager/iconmanager.hpp"
+#include "tools/customtool.hpp"
 #include <KLocalizedString>
 #include <QButtonGroup>
 #include <QHBoxLayout>
 #include <QStyle>
 #include <QToolButton>
 
-using namespace Qt::Literals::StringLiterals;
 ToolBar::ToolBar(QWidget *parent)
     : Frame{parent}
     , m_group(new QButtonGroup(this))

@@ -35,8 +35,8 @@
 #include "dialog/configuresettingsdialog.hpp"
 #include "drawyglobalconfig.h"
 #include "event/event.hpp"
+#include "jobs/loadjob.hpp"
 #include "jobs/serializejob.hpp"
-#include "keybindmanager.hpp"
 #include "page/page.hpp"
 
 #include "canvas/canvas.hpp"
@@ -59,7 +59,6 @@
 #include "jobs/loadjobutil.hpp"
 #include "jobs/saveasjob.hpp"
 #include "mime/mimemanager.hpp"
-#include "page/page.hpp"
 #include "page/pagemanager.hpp"
 #include "serializer/pngserializer.hpp"
 #include "serializer/serializerutils.hpp"

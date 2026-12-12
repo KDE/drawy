@@ -5,6 +5,7 @@
  */
 
 #include "imageserializer.hpp"
+#include "item/image.hpp"
 #include <QBuffer>
 #include <QByteArray>
 #include <QJsonObject>

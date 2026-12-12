@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "zenmodewidget.hpp"
+#include <QVBoxLayout>
 
 #include "drawyglobalconfig.h"
 #include <KLocalizedString>

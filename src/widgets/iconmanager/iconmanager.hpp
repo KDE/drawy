@@ -6,9 +6,9 @@
 
 #include <QHash>
 #include <QObject>
+#include <QString>
 class QAction;
 class QAbstractButton;
-class QString;
 
 class IconManager : public QObject
 {

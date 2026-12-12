@@ -7,7 +7,7 @@
 
 #include <QPaintDevice>
 #include <QPaintEngine>
-#include <QXmlStreamWriter>
+class QXmlStreamWriter;
 
 // There is a class in Qt for doing exactly this (QSvgGenerator).
 // The reason we hand-roll our own is because QSvgGenerator:

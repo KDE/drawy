@@ -6,7 +6,7 @@
 
 #include "frame.hpp"
 #include "properties/property.hpp"
-#include <QVBoxLayout>
+class QVBoxLayout;
 
 class Tool;
 class PropertyManager;

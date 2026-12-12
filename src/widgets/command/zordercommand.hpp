@@ -6,12 +6,12 @@
 #pragma once
 
 #include "data-structures/orderedlist.hpp"
-#include "item/item.hpp"
 #include "item/itemutils.hpp"
 #include "itemcommand.hpp"
 #include <QList>
 #include <unordered_map>
 class ApplicationContext;
+class Item;
 class ZorderCommand : public ItemCommand
 {
 public:

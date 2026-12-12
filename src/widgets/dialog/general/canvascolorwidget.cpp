@@ -4,6 +4,7 @@
 
 #include "canvascolorwidget.hpp"
 #include "drawyglobalconfig.h"
+#include <QVBoxLayout>
 
 #include <KColorButton>
 #include <KLocalizedString>

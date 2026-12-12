@@ -4,7 +4,6 @@
 
 #include "xbox.hpp"
 #include "basicshapespluginutils.hpp"
-#include "item/itemutils.hpp"
 #include "xboxdeserializer.hpp"
 #include "xboxserializer.hpp"
 #include <KLocalizedString>

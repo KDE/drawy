@@ -5,6 +5,8 @@
  */
 #include "commandhistorytest.hpp"
 #include "command/commandhistory.hpp"
+#include "command/itemcommand.hpp"
+#include "item/item.hpp"
 #include <QSignalSpy>
 #include <QTest>
 QTEST_GUILESS_MAIN(CommandHistoryTest)

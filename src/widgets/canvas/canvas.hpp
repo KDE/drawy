@@ -4,9 +4,13 @@
 
 #pragma once
 
+#include <QColor>
 #include <QNativeGestureEvent>
-#include <QPainter>
+#include <QPixmap>
 #include <QWidget>
+#include <functional>
+#include <memory>
+class QPainter;
 
 class Canvas : public QWidget
 {

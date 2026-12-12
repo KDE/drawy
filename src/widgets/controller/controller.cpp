@@ -5,7 +5,10 @@
 #include "controller.hpp"
 
 #include <QDateTime>
+#include <QMouseEvent>
+#include <QNativeGestureEvent>
 #include <QPointingDevice>
+#include <QTimer>
 #include <QWheelEvent>
 
 #include "canvas/canvas.hpp"

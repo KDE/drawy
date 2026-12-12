@@ -5,8 +5,6 @@
  */
 #include "arrowdeserializer.hpp"
 #include "item/arrow/arrow.hpp"
-#include <QJsonObject>
-using namespace Qt::Literals::StringLiterals;
 ArrowDeserializer::ArrowDeserializer(ArrowItem *item)
     : LineDeserializer(item)
 {

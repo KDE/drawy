@@ -4,8 +4,6 @@
 
 #include "linemovetransformhandler.hpp"
 #include "canvas/canvas.hpp"
-#include "command/commandhistory.hpp"
-#include "command/moveitemcommand.hpp"
 #include "common/constants.hpp"
 #include "context/applicationcontext.hpp"
 #include "context/coordinatetransformer.hpp"
@@ -16,7 +14,6 @@
 #include "event/event.hpp"
 #include "item/line.hpp"
 #include <QPainter>
-#include <QRectF>
 
 namespace
 {

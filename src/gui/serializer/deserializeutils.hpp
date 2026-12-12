@@ -4,11 +4,12 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 #pragma once
-#include "item/item.hpp"
 #include "libdrawygui_export.h"
 #include <QList>
 #include <memory>
+class Item;
 class QJsonArray;
+class QJsonObject;
 
 namespace DeserializeUtils
 {

@@ -7,7 +7,6 @@
 #include "debugdialog.hpp"
 #include "drawy_debug.h"
 #include <KConfigGroup>
-#include <KLocalizedString>
 #include <KSharedConfig>
 #include <KSyntaxHighlighting/Definition>
 #include <KSyntaxHighlighting/SyntaxHighlighter>

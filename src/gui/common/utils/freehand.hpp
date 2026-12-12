@@ -4,7 +4,6 @@
 
 #pragma once
 
-#include "drawyglobalconfig.h"
 #include "libdrawygui_export.h"
 #include <QList>
 #include <QPainterPath>

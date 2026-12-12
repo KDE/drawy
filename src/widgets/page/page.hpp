@@ -4,9 +4,10 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 #pragma once
-#include "data-structures/quadtree.hpp"
 #include "libdrawywidgets_private_export.h"
 #include <QObject>
+#include <QPointF>
+#include <QString>
 #include <memory>
 class QuadTree;
 class ApplicationContext;

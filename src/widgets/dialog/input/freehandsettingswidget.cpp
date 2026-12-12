@@ -12,6 +12,7 @@
 #include <QHBoxLayout>
 #include <QLabel>
 #include <QSlider>
+#include <QVBoxLayout>
 
 FreehandSettingsWidget::FreehandSettingsWidget(QWidget *parent)
     : ConfigGroupInterface{parent, i18n("Freehand Settings")}

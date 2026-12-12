@@ -7,6 +7,7 @@
 #include <QLabel>
 #include <QScrollArea>
 #include <QStyle>
+#include <QVBoxLayout>
 
 #include "context/applicationcontext.hpp"
 #include "context/selectioncontext.hpp"
@@ -16,7 +17,6 @@
 #include "properties/widgets/propertywidget.hpp"
 #include "toolbar.hpp"
 #include "tools/tool.hpp"
-using namespace Qt::Literals::StringLiterals;
 
 PropertyBar::PropertyBar(ApplicationContext *context, QWidget *parent)
     : Frame{parent}

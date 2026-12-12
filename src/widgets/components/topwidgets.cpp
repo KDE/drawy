@@ -3,19 +3,15 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "topwidgets.hpp"
-#include "command/commandhistory.hpp"
 #include "components/frame.hpp"
 #include "components/toolbar.hpp"
 #include "context/applicationcontext.hpp"
-#include "context/renderingcontext.hpp"
-#include "context/spatialcontext.hpp"
 #include "context/uicontext.hpp"
 #include "keybindings/actionmanager.hpp"
 #include <QHBoxLayout>
 #include <QStyle>
 #include <QToolButton>
 
-using namespace Qt::StringLiterals;
 TopWidgets::TopWidgets(ApplicationContext *context, QWidget *parent)
     : QWidget{parent}
     , m_layout{new QHBoxLayout(this)}

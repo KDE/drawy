@@ -5,6 +5,7 @@
  */
 
 #include "spellcheckhighlighter.hpp"
+#include <Sonnet/Settings>
 
 #include <QTextBoundaryFinder>
 #include <QTextCharFormat>

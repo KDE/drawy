@@ -4,7 +4,7 @@
 
 #pragma once
 #include <QGroupBox>
-#include <QVBoxLayout>
+class QVBoxLayout;
 
 class ConfigGroupInterface : public QGroupBox
 {

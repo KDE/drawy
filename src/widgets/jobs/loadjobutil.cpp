@@ -6,7 +6,6 @@
 #include "loadjobutil.hpp"
 #include "context/applicationcontext.hpp"
 #include "context/renderingcontext.hpp"
-#include "context/spatialcontext.hpp"
 #include "data-structures/cachegrid.hpp"
 #include "data-structures/quadtree.hpp"
 #include "item/group.hpp"

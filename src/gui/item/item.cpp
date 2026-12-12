@@ -8,6 +8,7 @@
 #include "common/constants.hpp"
 #include "drawy_gui_debug.h"
 #include "item/itemutils.hpp"
+#include <stdexcept>
 #include <utility>
 
 // PUBLIC

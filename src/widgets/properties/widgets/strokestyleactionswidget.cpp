@@ -6,6 +6,9 @@
 
 #include "strokestyleactionswidget.hpp"
 #include "item/itemutils.hpp"
+#include <QPainter>
+#include <QPalette>
+#include <QPen>
 
 StrokeStyleActionsWidget::StrokeStyleActionsWidget(QWidget *parent)
     : QToolButton(parent)

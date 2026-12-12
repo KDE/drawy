@@ -18,10 +18,9 @@
 #include "event/event.hpp"
 #include "item/text.hpp"
 #include <QPainter>
-#include <QRectF>
-#include <utility>
-
-using namespace Qt::StringLiterals;
+#include <algorithm>
+#include <array>
+#include <tuple>
 
 void ResizeTransformHandler::renderHandles(ApplicationContext *context)
 {

@@ -5,7 +5,7 @@
 #pragma once
 #include "libdrawygui_export.h"
 
-#include "polygon.hpp"
+#include "item.hpp"
 
 class LIBDRAWYGUI_EXPORT LineItem : public Item
 {

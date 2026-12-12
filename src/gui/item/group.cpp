@@ -9,6 +9,9 @@
 
 #include <QJsonObject>
 #include <QVariantHash>
+#include <algorithm>
+#include <stdexcept>
+#include <unordered_set>
 #include <utility>
 
 void GroupItem::draw(QPainter &painter, const QPointF &offset)

@@ -6,8 +6,8 @@
 
 #include "libdrawygui_export.h"
 #include <QObject>
-#include <QPainter>
 #include <QPainterPath>
+#include <memory>
 
 class LIBDRAWYGUI_EXPORT ArrowHead
 {

@@ -7,7 +7,6 @@
 
 #include "dialog/configgroupinterface.hpp"
 #include "libdrawywidgets_private_export.h"
-#include <QWidget>
 class QCheckBox;
 class LIBDRAWYWIDGETS_TESTS_EXPORT PowerManagerWidget : public ConfigGroupInterface
 {

@@ -4,9 +4,9 @@
 
 #pragma once
 
-#include "item/text.hpp"
 #include "itemcommand.hpp"
 #include "properties/property.hpp"
+#include <unordered_map>
 class ApplicationContext;
 
 class UpdatePropertyCommand : public ItemCommand

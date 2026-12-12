@@ -8,6 +8,7 @@
 #include "command/commandhistory.hpp"
 #include "context/applicationcontext.hpp"
 #include "context/renderingcontext.hpp"
+#include "data-structures/quadtree.hpp"
 #include <KLocalizedString>
 
 Page::Page(ApplicationContext *context)

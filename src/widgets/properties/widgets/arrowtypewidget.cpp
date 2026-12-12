@@ -10,6 +10,7 @@
 #include <KLocalizedString>
 #include <QButtonGroup>
 #include <QGridLayout>
+#include <QHBoxLayout>
 #include <QMenu>
 #include <QToolButton>
 using namespace Qt::StringLiterals;

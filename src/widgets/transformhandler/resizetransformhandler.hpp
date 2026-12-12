@@ -6,6 +6,9 @@
 
 #include "transformhandler.hpp"
 #include <QTransform>
+#include <memory>
+#include <tuple>
+#include <unordered_map>
 
 class Item;
 

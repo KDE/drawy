@@ -5,7 +5,6 @@
 #include "diamond.hpp"
 
 #include "drawy_gui_intercept_item_debug.h"
-#include "item/itemutils.hpp"
 #include "serializer/diamonddeserializer.hpp"
 #include "serializer/diamondserializer.hpp"
 #include <QJsonObject>

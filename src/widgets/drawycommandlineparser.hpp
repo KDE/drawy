@@ -7,6 +7,7 @@
 
 #include "libdrawywidgets_export.h"
 #include <QString>
+#include <cstdint>
 class QCommandLineParser;
 class LIBDRAWYWIDGETS_EXPORT DrawyCommandLineParser
 {

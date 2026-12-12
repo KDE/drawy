@@ -5,7 +5,6 @@
 #pragma once
 
 #include "arrowhead.hpp"
-#include <QPainter>
 
 class NoneArrowHead : public ArrowHead
 {

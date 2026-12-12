@@ -9,6 +9,7 @@
 #include <KLocalizedString>
 #include <QButtonGroup>
 #include <QRadioButton>
+#include <QVBoxLayout>
 
 SelectionSettingsWidget::SelectionSettingsWidget(QWidget *parent)
     : ConfigGroupInterface{parent, i18n("Selection Settings")}

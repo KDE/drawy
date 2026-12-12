@@ -5,6 +5,7 @@
 
 #include "commandhistory.hpp"
 #include "drawy_command_debug.h"
+#include "itemcommand.hpp"
 #include <KLocalizedString>
 
 CommandHistory::CommandHistory(ApplicationContext *context, QObject *parent)

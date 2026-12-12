@@ -22,7 +22,6 @@
 #ifdef Q_OS_UNIX
 #include <KSignalHandler>
 #include <signal.h>
-#include <unistd.h>
 #endif
 
 #if HAVE_KUSERFEEDBACK

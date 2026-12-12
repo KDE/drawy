@@ -4,7 +4,6 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 #include "customelementslistviewdelegate.hpp"
-#include "customelements/customelementsmodel.hpp"
 
 CustomElementsListViewDelegate::CustomElementsListViewDelegate(QObject *parent)
     : QStyledItemDelegate{parent}

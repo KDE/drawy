@@ -6,7 +6,10 @@
 #include <QHash>
 #include <QPixmap>
 #include <QPoint>
+#include <functional>
 #include <limits>
+#include <memory>
+class QPainter;
 
 class CacheGrid;
 

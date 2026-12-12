@@ -4,6 +4,7 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 #include "customelement.hpp"
+#include "item/item.hpp"
 #include "serializer/deserializeutils.hpp"
 #include <QDateTime>
 #include <QJsonObject>

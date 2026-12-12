@@ -7,6 +7,7 @@
 #include "libdrawygui_export.h"
 #include <QByteArray>
 #include <QString>
+#include <cstdint>
 class QJsonObject;
 class QPointF;
 namespace SerializerUtils

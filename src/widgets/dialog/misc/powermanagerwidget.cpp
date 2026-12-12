@@ -8,6 +8,7 @@
 #include "drawyglobalconfig.h"
 #include <KLocalizedString>
 #include <QCheckBox>
+#include <QVBoxLayout>
 
 PowerManagerWidget::PowerManagerWidget(QWidget *parent)
     : ConfigGroupInterface{parent, i18n("Power Manager")}

@@ -6,7 +6,6 @@
 #include "diamonddeserializer.hpp"
 #include "item/diamond.hpp"
 
-using namespace Qt::Literals::StringLiterals;
 DiamondDeserializer::DiamondDeserializer(DiamondItem *item)
     : PolygonDeserializer(item)
 {

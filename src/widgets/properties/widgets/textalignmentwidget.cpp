@@ -6,7 +6,6 @@
 
 #include "textalignmentwidget.hpp"
 
-#include "common/constants.hpp"
 #include "properties/property.hpp"
 #include <KLocalizedString>
 #include <QButtonGroup>

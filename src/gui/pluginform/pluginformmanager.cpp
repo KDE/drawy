@@ -7,7 +7,6 @@
 #include "pluginformmanager.hpp"
 
 #include "pluginform.hpp"
-#include <KLocalizedString>
 #include <KPluginFactory>
 #include <KPluginMetaData>
 #include <QFileInfo>

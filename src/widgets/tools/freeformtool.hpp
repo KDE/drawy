@@ -5,6 +5,8 @@
 #pragma once
 #include "drawingtool.hpp"
 #include "libdrawywidgets_private_export.h"
+#include <QPixmap>
+#include <QPointF>
 class FreeformItem;
 
 class LIBDRAWYWIDGETS_TESTS_EXPORT FreeformTool : public DrawingTool

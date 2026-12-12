@@ -4,14 +4,15 @@
 
 #pragma once
 
-#include "context/applicationcontext.hpp"
 #include "frame.hpp"
-#include <QShowEvent>
+#include <memory>
+#include <unordered_map>
 
-#include "tools/customtool.hpp"
 #include "tools/tool.hpp"
 class QButtonGroup;
 class QHBoxLayout;
+class QShowEvent;
+class CustomTool;
 
 class ToolBar : public Frame
 {

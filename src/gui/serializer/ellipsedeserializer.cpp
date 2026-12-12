@@ -5,7 +5,6 @@
  */
 #include "ellipsedeserializer.hpp"
 #include "item/ellipse.hpp"
-using namespace Qt::Literals::StringLiterals;
 EllipseDeserializer::EllipseDeserializer(EllipseItem *item)
     : PolygonDeserializer(item)
 {

@@ -6,13 +6,14 @@
 
 #include "config-drawy.hpp"
 #include "item/itemutils.hpp"
-#include "jobs/loadjob.hpp"
+#include "jobs/loadjobutil.hpp"
 #include "tools/tool.hpp"
 #include <KStandardAction>
 #include <KStandardActions>
 #include <QAction>
 #include <QObject>
 #include <functional>
+#include <type_traits>
 #if HAVE_WHATSNEWSNGSUPPORT
 #include <KAboutData>
 #endif

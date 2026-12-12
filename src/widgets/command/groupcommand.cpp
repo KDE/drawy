@@ -6,18 +6,14 @@
 
 #include <utility>
 
-#include "commandhistory.hpp"
 #include "context/applicationcontext.hpp"
-#include "context/coordinatetransformer.hpp"
 #include "context/renderingcontext.hpp"
 #include "context/selectioncontext.hpp"
 #include "context/spatialcontext.hpp"
 #include "data-structures/cachegrid.hpp"
 #include "data-structures/quadtree.hpp"
-#include "deselectcommand.hpp"
 #include "drawy_command_debug.h"
 #include "item/group.hpp"
-#include "selectcommand.hpp"
 #include <KLocalizedString>
 
 GroupCommand::GroupCommand(ApplicationContext *context, QList<std::shared_ptr<Item>> items)

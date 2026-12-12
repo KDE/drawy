@@ -4,9 +4,12 @@
 
 #pragma once
 
-#include <QPainter>
+#include <memory>
 #include <unordered_map>
 class Item;
+class QPainter;
+class QPointF;
+class QRectF;
 class CacheGrid;
 class ApplicationContext;
 class ItemCache

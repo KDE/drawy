@@ -9,8 +9,8 @@
 #include "drawyglobalconfig.h"
 #include <QDir>
 #include <QFile>
+#include <QFileInfo>
 
-using namespace Qt::Literals::StringLiterals;
 void AutoSaveJobUtil::createAutoSaveStandardPath()
 {
     QDir().mkpath(QFileInfo(DrawyGlobalConfig::self()->path()).absolutePath());

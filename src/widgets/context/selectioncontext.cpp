@@ -4,6 +4,7 @@
 
 #include "selectioncontext.hpp"
 
+#include <algorithm>
 #include <cmath>
 #include <utility>
 
@@ -14,9 +15,11 @@
 #include "common/utils/math.hpp"
 #include "drawy_debug.h"
 #include "item/item.hpp"
+#include "item/text.hpp"
 #include "properties/property.hpp"
 #include "renderingcontext.hpp"
 #include "spatialcontext.hpp"
+#include "transformhandler/transformhandler.hpp"
 
 SelectionContext::SelectionContext(ApplicationContext *context)
     : QObject{context}

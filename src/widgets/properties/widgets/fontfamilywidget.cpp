@@ -10,11 +10,11 @@
 #include "properties/property.hpp"
 
 #include <KLocalizedString>
+#include <QAbstractItemView>
 #include <QFont>
 #include <QFontComboBox>
 #include <QFontDatabase>
 #include <QLineEdit>
-#include <QListView>
 using namespace Qt::Literals::StringLiterals;
 
 namespace

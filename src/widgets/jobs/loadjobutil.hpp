@@ -5,9 +5,11 @@
  */
 #pragma once
 
-#include "item/item.hpp"
+#include <QList>
 #include <QPointF>
 #include <QString>
+#include <memory>
+class Item;
 class ApplicationContext;
 namespace LoadJobUtil
 {

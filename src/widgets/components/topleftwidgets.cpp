@@ -12,6 +12,7 @@
 #include <KColorSchemeManager>
 #include <KColorSchemeMenu>
 #include <KLocalizedString>
+#include <QHBoxLayout>
 #include <QMenu>
 #include <QStyle>
 #include <QToolButton>

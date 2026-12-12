@@ -7,6 +7,12 @@
 #pragma once
 #include "libdrawygui_export.h"
 #include "properties/property.hpp"
+#include <QString>
+class QJsonArray;
+class QJsonValue;
+class QPointF;
+class QRectF;
+class QTransform;
 class Item;
 class QJsonObject;
 class LIBDRAWYGUI_EXPORT ItemDeserializer

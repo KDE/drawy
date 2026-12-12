@@ -5,9 +5,9 @@
  */
 #pragma once
 
-#include "item/image.hpp"
 #include "itemserializer.hpp"
 #include "libdrawygui_export.h"
+class ImageItem;
 
 class LIBDRAWYGUI_EXPORT ImageSerializer : public ItemSerializer
 {

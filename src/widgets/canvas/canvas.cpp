@@ -4,6 +4,7 @@
 
 #include "canvas.hpp"
 
+#include <QPainter>
 #include <QResizeEvent>
 #include <QScreen>
 #include <QShowEvent>

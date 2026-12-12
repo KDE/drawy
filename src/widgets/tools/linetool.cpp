@@ -5,7 +5,6 @@
 #include "linetool.hpp"
 
 #include "item/factory/linefactory.hpp"
-#include <KLocalizedString>
 using namespace Qt::Literals::StringLiterals;
 
 LineTool::LineTool(ApplicationContext *context)

@@ -5,6 +5,7 @@
 #pragma once
 
 #include <QLayout>
+#include <array>
 
 class BoardLayout : public QLayout
 {

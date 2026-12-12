@@ -6,6 +6,8 @@
 
 #include <QBuffer>
 #include <QPainterPath>
+#include <QXmlStreamWriter>
+#include <climits>
 
 #include "serializer/svgpaintdevice.hpp"
 

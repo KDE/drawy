@@ -4,8 +4,8 @@
 
 #pragma once
 
-#include <QHBoxLayout>
 #include <QWidget>
+class QHBoxLayout;
 class HelpMenu;
 class KActionMenu;
 class ActionManager;

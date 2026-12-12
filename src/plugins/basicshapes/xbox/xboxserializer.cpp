@@ -8,7 +8,6 @@
 #include "pluginform/pluginformutils.hpp"
 #include "xbox.hpp"
 #include <QJsonObject>
-using namespace Qt::Literals::StringLiterals;
 XBoxSerializer::XBoxSerializer(const XBoxItem *item)
     : PolygonSerializer(item)
 {

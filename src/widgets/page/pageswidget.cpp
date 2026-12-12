@@ -7,7 +7,6 @@
 #include "common/constants.hpp"
 #include "keybindings/actionmanager.hpp"
 #include "pageslistview.hpp"
-#include <KLocalizedString>
 #include <QStyle>
 #include <QToolButton>
 #include <QVBoxLayout>

@@ -8,7 +8,6 @@
 #include "event/event.hpp"
 #include "item/line.hpp"
 #include "properties/widgets/propertymanager.hpp"
-#include <KLocalizedString>
 
 #include "item/factory/arrowfactory.hpp"
 using namespace Qt::Literals::StringLiterals;

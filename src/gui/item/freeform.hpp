@@ -6,7 +6,6 @@
 
 #include "libdrawygui_export.h"
 #include <QPainterPath>
-#include <deque>
 #include <memory>
 
 #include "item.hpp"

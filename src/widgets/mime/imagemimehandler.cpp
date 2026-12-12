@@ -3,12 +3,13 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "mime/imagemimehandler.hpp"
-#include "common/constants.hpp"
 #include "context/applicationcontext.hpp"
 #include "context/renderingcontext.hpp"
 #include "item/image.hpp"
 #include "item/item.hpp"
+#include <QImage>
 #include <QMimeData>
+#include <QPixmap>
 #include <QUrl>
 #include <memory>
 #include <utility>

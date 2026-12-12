@@ -6,6 +6,7 @@
 #include <QList>
 #include <QObject>
 #include <QPointF>
+#include <memory>
 class QuadTree;
 class CoordinateTransformer;
 class ApplicationContext;

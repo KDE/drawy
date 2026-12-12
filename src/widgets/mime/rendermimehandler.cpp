@@ -12,8 +12,6 @@
 #include <QPalette>
 #include <memory>
 
-using namespace Qt::StringLiterals;
-
 void RenderMimeHandler::contributeData(QMimeData &mimeData, const QList<std::shared_ptr<Item>> &selectedItems)
 {
     QRectF boundingBox;

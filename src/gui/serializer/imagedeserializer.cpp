@@ -5,6 +5,7 @@
  */
 
 #include "imagedeserializer.hpp"
+#include "item/image.hpp"
 #include <QJsonObject>
 #include <utility>
 

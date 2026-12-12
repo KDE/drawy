@@ -8,8 +8,6 @@
 #include "itemfactory.hpp"
 #include "libdrawygui_export.h"
 
-class Item;
-
 class LIBDRAWYGUI_EXPORT ImageFactory : public ItemFactory
 {
 public:

@@ -3,12 +3,13 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "autosavewidget.hpp"
-#include "dialog/general/configuregeneralwidget.hpp"
+#include <QVBoxLayout>
 
 #include "drawyglobalconfig.h"
 #include <KLocalization>
 #include <KLocalizedString>
 #include <QCheckBox>
+#include <QDir>
 #include <QFileDialog>
 #include <QHBoxLayout>
 #include <QLabel>

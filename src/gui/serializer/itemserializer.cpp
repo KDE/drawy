@@ -8,6 +8,7 @@
 #include "item/itemutils.hpp"
 
 #include <QJsonObject>
+#include <algorithm>
 using namespace Qt::Literals::StringLiterals;
 
 ItemSerializer::ItemSerializer(const Item *item)

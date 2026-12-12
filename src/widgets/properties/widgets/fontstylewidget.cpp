@@ -5,12 +5,11 @@
  */
 
 #include "fontstylewidget.hpp"
+#include <KLocalizedString>
 #include <QHBoxLayout>
 #include <QStyle>
 #include <QToolButton>
-#include <common/constants.hpp>
 #include <item/itemutils.hpp>
-#include <klocalizedstring.h>
 using namespace Qt::Literals::StringLiterals;
 
 FontStyleWidget::FontStyleWidget(QWidget *parent)

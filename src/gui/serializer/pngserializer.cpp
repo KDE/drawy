@@ -5,8 +5,10 @@
  */
 
 #include "serializer/pngserializer.hpp"
+#include "item/item.hpp"
+#include <QFile>
 
-using namespace Qt::Literals::StringLiterals;
+#include <QImage>
 
 void PngSerializer::writePng(QFile &file, QList<std::shared_ptr<Item>> items, const QColor &backgroundColor)
 {

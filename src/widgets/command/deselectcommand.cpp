@@ -8,7 +8,6 @@
 #include <utility>
 
 #include "context/applicationcontext.hpp"
-#include "context/coordinatetransformer.hpp"
 #include "context/renderingcontext.hpp"
 #include "context/selectioncontext.hpp"
 #include "data-structures/cachegrid.hpp"

@@ -10,8 +10,6 @@
 #include <KPluginFactory>
 K_PLUGIN_CLASS_WITH_JSON(BasicShapesPlugin, "basicshapes_plugin.json")
 
-using namespace Qt::Literals::StringLiterals;
-
 BasicShapesPlugin::BasicShapesPlugin(QObject *parent, const QVariantList &)
     : PluginForm{parent}
 {

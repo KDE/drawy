@@ -6,7 +6,6 @@
 #include "arrowserializer.hpp"
 #include "item/arrow/arrow.hpp"
 #include <QJsonObject>
-using namespace Qt::Literals::StringLiterals;
 ArrowSerializer::ArrowSerializer(const ArrowItem *item)
     : LineSerializer(item)
 {

@@ -8,7 +8,6 @@
 #include "pluginform/pluginformutils.hpp"
 #include "triangle.hpp"
 #include <QJsonObject>
-using namespace Qt::Literals::StringLiterals;
 TriangleSerializer::TriangleSerializer(const TriangleItem *item)
     : PolygonSerializer(item)
 {

@@ -8,7 +8,7 @@
 #include <deque>
 #include <memory>
 
-#include "itemcommand.hpp"
+class ItemCommand;
 
 #include "libdrawywidgets_private_export.h"
 

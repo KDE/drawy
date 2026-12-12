@@ -4,13 +4,10 @@
 
 #pragma once
 
-#include <KLocalizedString>
-
 #include <QColor>
 #include <QMargins>
 #include <QPen>
 #include <QSize>
-#include <array>
 using namespace Qt::Literals::StringLiterals;
 
 namespace Common

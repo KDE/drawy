@@ -4,7 +4,6 @@
 
 #include "mime/svgmimehandler.hpp"
 #include "drawyglobalconfig.h"
-#include "item/item.hpp"
 #include "serializer/svgserializer.hpp"
 #include <QByteArray>
 #include <QGuiApplication>

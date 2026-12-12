@@ -8,7 +8,6 @@
 
 #include "dialog/configgroupinterface.hpp"
 #include "libdrawywidgets_private_export.h"
-#include <QWidget>
 
 class QSlider;
 class LIBDRAWYWIDGETS_TESTS_EXPORT FreehandSettingsWidget : public ConfigGroupInterface

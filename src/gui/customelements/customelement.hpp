@@ -4,10 +4,10 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 #pragma once
-#include "item/item.hpp"
 #include "libdrawygui_export.h"
 #include <QString>
 #include <memory>
+class Item;
 class QDebug;
 class QJsonObject;
 class LIBDRAWYGUI_EXPORT CustomElement

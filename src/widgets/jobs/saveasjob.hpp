@@ -8,6 +8,7 @@
 #include <QList>
 #include <QObject>
 class Page;
+class QJsonObject;
 class QDebug;
 class ApplicationContext;
 class LIBDRAWYWIDGETS_TESTS_EXPORT SaveAsJob : public QObject

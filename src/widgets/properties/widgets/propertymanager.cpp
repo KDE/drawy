@@ -17,12 +17,14 @@
 #include "properties/widgets/backgroundstylewidget.hpp"
 #include "properties/widgets/cornerrectangletypewidget.hpp"
 #include "properties/widgets/liststylewidget.hpp"
+#include "properties/widgets/propertywidget.hpp"
 #include "properties/widgets/stokestylewidget.hpp"
 #include "properties/widgets/textalignmentwidget.hpp"
 #include "properties/widgets/zorderwidget.hpp"
 #include "startarrowtypewidget.hpp"
 #include "strokecolorwidget.hpp"
 #include "strokewidthwidget.hpp"
+#include <stdexcept>
 
 PropertyManager::PropertyManager(ActionManager *actionManager, QWidget *parent)
     : QObject{parent}

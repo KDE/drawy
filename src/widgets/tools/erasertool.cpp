@@ -3,7 +3,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "erasertool.hpp"
-#include <KLocalizedString>
 
 #include "common/constants.hpp"
 #include <QPainter>
@@ -11,7 +10,6 @@
 #include "canvas/canvas.hpp"
 #include "command/commandhistory.hpp"
 #include "command/removeitemcommand.hpp"
-#include "common/renderitems.hpp"
 #include "context/applicationcontext.hpp"
 #include "context/coordinatetransformer.hpp"
 #include "context/renderingcontext.hpp"

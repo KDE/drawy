@@ -19,7 +19,6 @@
 #include "event/event.hpp"
 #include "item/line.hpp"
 #include <QPainter>
-#include <QRectF>
 #include <algorithm>
 #include <stdexcept>
 

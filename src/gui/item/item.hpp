@@ -6,6 +6,7 @@
 #include "libdrawygui_export.h"
 #include <QPainter>
 #include <QRect>
+#include <unordered_map>
 
 #include "properties/property.hpp"
 #include "transformhandlerutils.hpp"

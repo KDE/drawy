@@ -6,7 +6,6 @@
 #include "ellipseserializer.hpp"
 #include "item/ellipse.hpp"
 
-using namespace Qt::Literals::StringLiterals;
 EllipseSerializer::EllipseSerializer(const EllipseItem *item)
     : PolygonSerializer(item)
 {

@@ -5,6 +5,7 @@
 #include "filledarrowhead.hpp"
 #include "common/utils/math.hpp"
 #include <QPainterPath>
+#include <QtMath>
 
 FilledArrowHead::FilledArrowHead(const QPointF &start, const QPointF &end)
     : ArrowHead{start, end}

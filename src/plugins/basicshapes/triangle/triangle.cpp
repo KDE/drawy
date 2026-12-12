@@ -4,7 +4,6 @@
 
 #include "triangle.hpp"
 #include "basicshapespluginutils.hpp"
-#include "item/itemutils.hpp"
 #include "triangledeserializer.hpp"
 #include "triangleserializer.hpp"
 #include <KLocalizedString>

@@ -11,6 +11,7 @@
 #include "page/pagemodel.hpp"
 #include "page/pageswidget.hpp"
 #include <KLocalizedString>
+#include <QHBoxLayout>
 #include <QStyle>
 #include <QToolButton>
 #include <QVBoxLayout>

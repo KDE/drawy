@@ -6,6 +6,7 @@
 #include "frame.hpp"
 #include "keybindings/actionmanager.hpp"
 #include <QAction>
+#include <QHBoxLayout>
 #include <QIcon>
 #include <QStyle>
 #include <QToolButton>

@@ -5,8 +5,11 @@
  */
 
 #pragma once
-#include "item/item.hpp"
 #include "libdrawygui_export.h"
+#include <QList>
+#include <memory>
+class Item;
+class QColor;
 class QXmlStreamWriter;
 namespace SvgSerializer
 {

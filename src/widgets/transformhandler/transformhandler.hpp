@@ -6,6 +6,7 @@
 
 #include "transformhandlerutils.hpp"
 #include <QRectF>
+#include <cstdint>
 class ApplicationContext;
 
 class TransformHandler

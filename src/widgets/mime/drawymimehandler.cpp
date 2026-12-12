@@ -6,7 +6,6 @@
 #include "common/constants.hpp"
 #include "item/item.hpp"
 #include "serializer/deserializeutils.hpp"
-#include "serializer/itemdeserializer.hpp"
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>

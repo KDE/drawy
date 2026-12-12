@@ -6,7 +6,7 @@
 #pragma once
 
 #include "itemcommand.hpp"
-#include <QList>
+#include <unordered_map>
 class ApplicationContext;
 class LockCommand : public ItemCommand
 {

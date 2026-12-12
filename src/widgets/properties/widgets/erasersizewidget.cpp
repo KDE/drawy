@@ -8,8 +8,6 @@
 #include <KLocalizedString>
 #include <QSpinBox>
 
-#include "properties/property.hpp"
-
 EraserSizeWidget::EraserSizeWidget(QWidget *parent)
     : PropertyWidget{parent}
     , mSpinBox(new QSpinBox(parent))

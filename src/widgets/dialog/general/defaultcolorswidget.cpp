@@ -7,6 +7,8 @@
 #include <KColorButton>
 #include <KLocalizedString>
 #include <QFormLayout>
+#include <QHBoxLayout>
+#include <QVBoxLayout>
 
 DefaultColorsWidget::DefaultColorsWidget(QWidget *parent)
     : ConfigGroupInterface{parent, i18n("Color Palette")}

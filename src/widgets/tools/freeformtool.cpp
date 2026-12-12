@@ -3,12 +3,10 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "freeformtool.hpp"
-#include <KLocalizedString>
 
 #include "canvas/canvas.hpp"
 #include "command/commandhistory.hpp"
 #include "command/insertitemcommand.hpp"
-#include "common/renderitems.hpp"
 #include "context/applicationcontext.hpp"
 #include "context/coordinatetransformer.hpp"
 #include "context/renderingcontext.hpp"
@@ -18,6 +16,7 @@
 #include "item/factory/freeformfactory.hpp"
 #include "item/freeform.hpp"
 #include "properties/widgets/propertymanager.hpp"
+#include <QPainter>
 #include <utility>
 using namespace Qt::Literals::StringLiterals;
 

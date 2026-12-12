@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "configgroupinterface.hpp"
+#include <QVBoxLayout>
 
 ConfigGroupInterface::ConfigGroupInterface(QWidget *parent, const QString &groupTitle)
     : QGroupBox{groupTitle, parent}
