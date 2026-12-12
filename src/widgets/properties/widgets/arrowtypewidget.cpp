@@ -22,7 +22,6 @@ ArrowTypeWidget::ArrowTypeWidget(QWidget *parent)
     m_widget = new QWidget{parent};
 
     auto layout = new QHBoxLayout{m_widget};
-    m_widget->setLayout(layout);
 
     // Menu
     auto menu = new QMenu{m_widget};
