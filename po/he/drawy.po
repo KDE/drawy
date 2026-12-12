@@ -4,9 +4,9 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 03:21+0000\n"
-"PO-Revision-Date: 2026-07-02 08:18+0300\n"
+"PO-Revision-Date: 2026-12-11 14:57+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
-"Language-Team: צוות התרגום של KDE ישראל\n"
+"Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -14,7 +14,7 @@ msgstr ""
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -575,7 +575,7 @@ msgstr ""
 #, kde-format
 msgctxt "@option:radio"
 msgid "Select items mostly contained"
-msgstr ""
+msgstr "לבחור פריטים שכלולים ברובם"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:17
 #, fuzzy, kde-format
@@ -595,7 +595,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Items mostly in the selection box will be selected"
-msgstr ""
+msgstr "רק פריטים שרובם בתוך תיבת הבחירה ייבחרו"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:21
 #, kde-format
