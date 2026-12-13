@@ -25,6 +25,7 @@
         "Description[sl]": "Ta vtičnik doda vtičnik osnovnih oblik.",
         "Description[tr]": "Bu eklenti, temel şekiller desteği ekler",
         "Description[uk]": "Цей додаток є додатком базових форм.",
+        "Description[zh_CN]": "此插件添加基本形状。",
         "Description[zh_TW]": "這個外掛程式提供基礎形狀。",
         "Name": "Basic Shapes",
         "Name[ar]": "أشكال أساسية",
@@ -52,6 +53,7 @@
         "Name[tr]": "Temel Şekiller",
         "Name[ug]": "ئاساسىي شەكىل",
         "Name[uk]": "Базові форми",
+        "Name[zh_CN]": "基本形状",
         "Name[zh_TW]": "基礎形狀",
         "Version": "1.0"
     }
