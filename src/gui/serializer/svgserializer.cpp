@@ -33,7 +33,7 @@ void SvgSerializer::writeSvg(QXmlStreamWriter &stream, QList<std::shared_ptr<Ite
 
     stream.writeAttribute("width", QString::number(boundingBox.width()) + u"px"_s);
     stream.writeAttribute("height", QString::number(boundingBox.height()) + u"px"_s);
-    stream.writeAttribute("viewBox", u"0 0 %3 %4"_s.arg(boundingBox.width()).arg(boundingBox.height()));
+    stream.writeAttribute("viewBox", u"0 0 %1 %2"_s.arg(boundingBox.width()).arg(boundingBox.height()));
 
     SvgPaintDevice device(stream, (int)boundingBox.width(), (int)boundingBox.height());
     QPainter painter(&device);
