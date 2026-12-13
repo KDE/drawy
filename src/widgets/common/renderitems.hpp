@@ -9,4 +9,4 @@ class ApplicationContext;
 namespace Common
 {
 void renderCanvas(ApplicationContext *context);
-};
+}
