@@ -37,5 +37,10 @@ For example: `LSAN_OPTIONS=suppressions=$PWD/sanitizers.supp drawy`
 ### Contributing
 Contributions are welcome. Please read the [contributing guide](CONTRIBUTING.md) before opening merge requests.
 
+#### AI Contributions
+* You must say in your merge request if you used AI. If you do not, it will be closed without comment.
+* Use your own words when talking to us or writing merge request descriptions. Any message written by AI will be ignored.
+* Only submit AI-written code if you know exactly how it works. Even then, AI contributions are strongly discouraged because this project is 100% human-written. We know AI can help you write code faster and be more productive, but we care deeply about keeping this project written by real people, with the heart and thought only humans put into their code.
+
 ### License
 This project uses the GNU General Public License V3.

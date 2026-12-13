@@ -38,6 +38,55 @@ build_clazy:
     - ninja -k 0
   artifacts: null
 
+check_ai_disclosure:
+  extends:
+    - .ci_linux_base
+    - .suse_tumbleweed_qt6stable
+  rules:
+    # only run on merge requests
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+  variables:
+    GIT_STRATEGY: none
+  artifacts: null
+  before_script: []
+  after_script: []
+  script:
+    - |
+      python3 - <<'EOF'
+      import os, re, sys
+
+      desc = os.environ.get("CI_MERGE_REQUEST_DESCRIPTION", "")
+
+      def check_box(text):
+          pattern = rf"^\s*[-*]\s*\[([ xX])\]\s*{re.escape(text)}\s*$"
+          m = re.search(pattern, desc, re.MULTILINE)
+          return None if m is None else (m.group(1).lower() == "x")
+
+      no_ai = check_box("**No AI** was used to write the code in this merge request.")
+      used_ai = check_box("**AI was used** to write some or all of the code in this merge request.")
+      understands = check_box("I understand every code change in this merge request and can answer questions about it without using AI.")
+      own_words = check_box("I wrote this merge request description and any comments in my own words, and I will not use AI to communicate. (Google Translate or similar translators are fine.)")
+
+      errors = []
+      if no_ai is None or used_ai is None:
+          errors.append("Missing the AI usage disclosure checkboxes from the MR template.")
+      elif no_ai == used_ai:
+          errors.append("Check exactly ONE of the 'No AI' or 'AI was used' checkboxes.")
+
+      if not understands:
+          errors.append("You must check the box confirming you understand every code change without using AI.")
+      if not own_words:
+          errors.append("You must check the box confirming your description and comments are in your own words.")
+
+      if errors:
+          print("AI disclosure check failed:")
+          for e in errors:
+              print(f" - {e}")
+          sys.exit(1)
+
+      print("AI disclosure check passed.")
+      EOF
+
 # TODO: Resolve clang-tidy errors before enabling this again. There are just too many as of now.
 # Note: add WarningsAsErrors to .clang-tidy if you want to error on clang-tidy issues
 # build_clangtidy:
