@@ -40,7 +40,7 @@ CornerRectangleTypeWidget::CornerRectangleTypeWidget(QWidget *parent)
     layout->addWidget(roundedCornerButton);
     layout->addWidget(pointedCornerButton);
 
-    m_group->button(m_group->id(pointedCornerButton))->setChecked(true);
+    pointedCornerButton->setChecked(true);
     connect(m_group, &QButtonGroup::idClicked, this, [this]() {
         Q_EMIT changed(value());
     });
