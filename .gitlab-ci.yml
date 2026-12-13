@@ -39,6 +39,7 @@ build_clazy:
   artifacts: null
 
 check_ai_disclosure:
+  stage: validate
   extends:
     - .ci_linux_base
     - .suse_tumbleweed_qt6stable
