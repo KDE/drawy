@@ -22,7 +22,7 @@ FontSizeWidget::FontSizeWidget(QWidget *parent)
     m_widget = mSpinBox;
 
     connect(mSpinBox, &QSpinBox::valueChanged, this, [this]() {
-        DrawyGlobalConfig::self()->setFontSize(static_cast<QSpinBox *>(mSpinBox)->value());
+        DrawyGlobalConfig::self()->setFontSize(mSpinBox->value());
         DrawyGlobalConfig::self()->save();
         Q_EMIT changed(value());
     });
@@ -41,7 +41,7 @@ QString FontSizeWidget::name() const
 
 Property FontSizeWidget::value() const
 {
-    return Property{static_cast<QSpinBox *>(mSpinBox)->value(), Property::Type::FontSize};
+    return Property{mSpinBox->value(), Property::Type::FontSize};
 }
 
 #include "moc_fontsizewidget.cpp"
