@@ -72,6 +72,7 @@ void DeserializeJob::deserializePages()
     }
     info.pages = std::move(pages);
     Q_EMIT deserializeDone(info);
+    deleteLater();
 }
 
 void DeserializeJob::deserializeItems()
@@ -88,6 +89,7 @@ void DeserializeJob::deserializeItems()
     pages.append(std::move(pageInfo));
     info.pages = std::move(pages);
     Q_EMIT deserializeDone(info);
+    deleteLater();
 }
 
 #include "moc_deserializejob.cpp"
