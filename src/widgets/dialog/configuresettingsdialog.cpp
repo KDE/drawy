@@ -68,8 +68,7 @@ ConfigureSettingsDialog::ConfigureSettingsDialog(QWidget *parent)
 #endif
     buttonBox()->setStandardButtons(QDialogButtonBox::Ok | QDialogButtonBox::Cancel | QDialogButtonBox::RestoreDefaults);
 
-    connect(buttonBox()->button(QDialogButtonBox::Ok), &QPushButton::clicked, this, &ConfigureSettingsDialog::slotAccepted);
-    connect(buttonBox()->button(QDialogButtonBox::Cancel), &QPushButton::clicked, this, &ConfigureSettingsDialog::reject);
+    connect(buttonBox(), &QDialogButtonBox::accepted, this, &ConfigureSettingsDialog::slotAccepted);
     connect(buttonBox()->button(QDialogButtonBox::RestoreDefaults), &QPushButton::clicked, this, &ConfigureSettingsDialog::slotRestoreDefaults);
     readConfig();
     load();
