@@ -54,14 +54,12 @@ private:
     void renderZoom();
     void zoomAt(const QPoint &pos, int delta);
     ApplicationContext *const m_context;
-    qint64 m_lastTime{};
     qint64 m_lastClickTime{};
     int m_clickCount{}; // for double/triple clicks
 
     QTimer *const m_zoomTimer;
     QPixmap m_zoomPixmap{};
     QPointF m_zoomPixmapOffsetPos{};
-    QPointF m_zoomLastPos{};
     int m_zoomDelta{0};
 
     QList<std::shared_ptr<Item>> m_droppedItems;
