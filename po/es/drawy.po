@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: drawy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-13 03:41+0000\n"
-"PO-Revision-Date: 2026-12-06 16:11+0100\n"
+"PO-Revision-Date: 2026-12-13 22:26+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -523,32 +523,32 @@ msgstr "Modo oscuro"
 #: widgets/dialog/general/zenmodewidget.cpp:13
 #, kde-format
 msgid "Hide in Zen mode"
-msgstr ""
+msgstr "Ocultar en el modo zen"
 
 #: widgets/dialog/general/zenmodewidget.cpp:14
 #, kde-format
 msgid "Toolbar"
-msgstr ""
+msgstr "Barra de herramientas"
 
 #: widgets/dialog/general/zenmodewidget.cpp:15
 #, kde-format
 msgid "Menu and file controls"
-msgstr ""
+msgstr "Controles del menú y de archivos"
 
 #: widgets/dialog/general/zenmodewidget.cpp:16
 #, kde-format
 msgid "Zoom and page controls"
-msgstr ""
+msgstr "Controles de ampliación y de página"
 
 #: widgets/dialog/general/zenmodewidget.cpp:17
 #, kde-format
 msgid "Property bar"
-msgstr ""
+msgstr "Barra de propiedades"
 
 #: widgets/dialog/general/zenmodewidget.cpp:18
 #, kde-format
 msgid "There must be at least one option checked for Zen mode to work."
-msgstr ""
+msgstr "Debe marcar al menos una opción para que funcione el modo zen."
 
 #: widgets/dialog/input/freehandsettingswidget.cpp:17
 #, kde-format
@@ -850,7 +850,7 @@ msgstr "Página anterior"
 #, kde-format
 msgctxt "@action"
 msgid "Toggle Zen Mode"
-msgstr ""
+msgstr "Conmutar el modo zen"
 
 #: widgets/keybindings/actionmanager.cpp:195
 #, kde-format

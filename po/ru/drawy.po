@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: drawy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-13 03:41+0000\n"
-"PO-Revision-Date: 2026-12-06 08:44+0200\n"
+"PO-Revision-Date: 2026-12-13 07:46+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -525,32 +525,32 @@ msgstr "Тёмный режим"
 #: widgets/dialog/general/zenmodewidget.cpp:13
 #, kde-format
 msgid "Hide in Zen mode"
-msgstr ""
+msgstr "Скрывать в режиме «Дзен»"
 
 #: widgets/dialog/general/zenmodewidget.cpp:14
 #, kde-format
 msgid "Toolbar"
-msgstr ""
+msgstr "Панель инструментов"
 
 #: widgets/dialog/general/zenmodewidget.cpp:15
 #, kde-format
 msgid "Menu and file controls"
-msgstr ""
+msgstr "Меню и кнопки работы с файлами"
 
 #: widgets/dialog/general/zenmodewidget.cpp:16
 #, kde-format
 msgid "Zoom and page controls"
-msgstr ""
+msgstr "Кнопки масштаба и страниц"
 
 #: widgets/dialog/general/zenmodewidget.cpp:17
 #, kde-format
 msgid "Property bar"
-msgstr ""
+msgstr "Панель свойств"
 
 #: widgets/dialog/general/zenmodewidget.cpp:18
 #, kde-format
 msgid "There must be at least one option checked for Zen mode to work."
-msgstr ""
+msgstr "Для работы режима «Дзен» должен быть установлен хотя бы один флажок."
 
 #: widgets/dialog/input/freehandsettingswidget.cpp:17
 #, kde-format
@@ -848,7 +848,7 @@ msgstr "Предыдущая страница"
 #, kde-format
 msgctxt "@action"
 msgid "Toggle Zen Mode"
-msgstr ""
+msgstr "Переключить режим «Дзен»"
 
 #: widgets/keybindings/actionmanager.cpp:195
 #, kde-format

@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-13 03:41+0000\n"
-"PO-Revision-Date: 2026-11-30 19:56+0300\n"
+"PO-Revision-Date: 2026-12-13 14:23+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -519,32 +519,33 @@ msgstr "Koyu Kip"
 #: widgets/dialog/general/zenmodewidget.cpp:13
 #, kde-format
 msgid "Hide in Zen mode"
-msgstr ""
+msgstr "Zen kipinde gizle"
 
 #: widgets/dialog/general/zenmodewidget.cpp:14
 #, kde-format
 msgid "Toolbar"
-msgstr ""
+msgstr "Araç çubuğu"
 
 #: widgets/dialog/general/zenmodewidget.cpp:15
 #, kde-format
 msgid "Menu and file controls"
-msgstr ""
+msgstr "Menü ve dosya denetimleri"
 
 #: widgets/dialog/general/zenmodewidget.cpp:16
 #, kde-format
 msgid "Zoom and page controls"
-msgstr ""
+msgstr "Yakınlaştırma ve sayfa denetimler"
 
 #: widgets/dialog/general/zenmodewidget.cpp:17
 #, kde-format
 msgid "Property bar"
-msgstr ""
+msgstr "Özellik çubuğu"
 
 #: widgets/dialog/general/zenmodewidget.cpp:18
 #, kde-format
 msgid "There must be at least one option checked for Zen mode to work."
 msgstr ""
+"Zen kipinin çalışması için en az bir seçeneğin işaretli olması gereklidir."
 
 #: widgets/dialog/input/freehandsettingswidget.cpp:17
 #, kde-format
@@ -843,7 +844,7 @@ msgstr "Önceki Sayfa"
 #, kde-format
 msgctxt "@action"
 msgid "Toggle Zen Mode"
-msgstr ""
+msgstr "Zen Kipini Aç/Kapat"
 
 #: widgets/keybindings/actionmanager.cpp:195
 #, kde-format
