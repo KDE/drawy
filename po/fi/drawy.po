@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:09+0000\n"
+"POT-Creation-Date: 2026-12-14 01:05+0000\n"
 "PO-Revision-Date: 2026-11-05 17:01+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -648,7 +648,7 @@ msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
 msgstr "Luettelee käyttäjäpalautteelle käytettävissä olevat valinnat"
 
-#: widgets/jobs/deserializejob.cpp:87
+#: widgets/jobs/deserializejob.cpp:88
 #, kde-format
 msgid "Page 1"
 msgstr "Sivu 1"

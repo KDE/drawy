@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:09+0000\n"
+"POT-Creation-Date: 2026-12-14 01:05+0000\n"
 "PO-Revision-Date: 2026-05-06 09:21+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -663,7 +663,7 @@ msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
 msgstr "Yfirlit yfir tiltækar leiðir fyrir umsagnir notenda"
 
-#: widgets/jobs/deserializejob.cpp:87
+#: widgets/jobs/deserializejob.cpp:88
 #, kde-format
 msgid "Page 1"
 msgstr ""

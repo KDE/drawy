@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:09+0000\n"
+"POT-Creation-Date: 2026-12-14 01:05+0000\n"
 "PO-Revision-Date: 2026-10-09 15:51+0200\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -657,7 +657,7 @@ msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
 msgstr "Lista le optiones disponibile per responsa de usator"
 
-#: widgets/jobs/deserializejob.cpp:87
+#: widgets/jobs/deserializejob.cpp:88
 #, kde-format
 msgid "Page 1"
 msgstr "Pagina 1"

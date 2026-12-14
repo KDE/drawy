@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:09+0000\n"
-"PO-Revision-Date: 2026-11-30 09:26+0200\n"
+"POT-Creation-Date: 2026-12-14 01:05+0000\n"
+"PO-Revision-Date: 2026-12-13 13:41+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -529,32 +529,32 @@ msgstr "Темний режим"
 #: widgets/dialog/general/zenmodewidget.cpp:14
 #, kde-format
 msgid "Hide in Zen mode"
-msgstr ""
+msgstr "Приховати у дзен-режимі"
 
 #: widgets/dialog/general/zenmodewidget.cpp:15
 #, kde-format
 msgid "Toolbar"
-msgstr ""
+msgstr "Панель інструментів"
 
 #: widgets/dialog/general/zenmodewidget.cpp:16
 #, kde-format
 msgid "Menu and file controls"
-msgstr ""
+msgstr "Меню і керування файлами"
 
 #: widgets/dialog/general/zenmodewidget.cpp:17
 #, kde-format
 msgid "Zoom and page controls"
-msgstr ""
+msgstr "Керування масштабом і сторінкою"
 
 #: widgets/dialog/general/zenmodewidget.cpp:18
 #, kde-format
 msgid "Property bar"
-msgstr ""
+msgstr "Панель властивостей"
 
 #: widgets/dialog/general/zenmodewidget.cpp:19
 #, kde-format
 msgid "There must be at least one option checked for Zen mode to work."
-msgstr ""
+msgstr "Має бути позначено принаймні один пункт, щоб дзен-режим запрацював."
 
 #: widgets/dialog/input/freehandsettingswidget.cpp:18
 #, kde-format
@@ -653,7 +653,7 @@ msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
 msgstr "Показати доступні варіанти для відгуків користувача"
 
-#: widgets/jobs/deserializejob.cpp:87
+#: widgets/jobs/deserializejob.cpp:88
 #, kde-format
 msgid "Page 1"
 msgstr "Сторінка 1"
@@ -861,7 +861,7 @@ msgstr "Попередня сторінка"
 #, kde-format
 msgctxt "@action"
 msgid "Toggle Zen Mode"
-msgstr ""
+msgstr "Увімкнути або вимкнути дзен-режим"
 
 #: widgets/keybindings/actionmanager.cpp:197
 #, kde-format

@@ -3,9 +3,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:09+0000\n"
-"PO-Revision-Date: 2026-11-30 18:09+0100\n"
-"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
+"POT-Creation-Date: 2026-12-14 01:05+0000\n"
+"PO-Revision-Date: 2026-12-13 14:32+0100\n"
+"Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.04.1\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -524,32 +524,34 @@ msgstr "Donkere modus"
 #: widgets/dialog/general/zenmodewidget.cpp:14
 #, kde-format
 msgid "Hide in Zen mode"
-msgstr ""
+msgstr "In modus Zen verbergen"
 
 #: widgets/dialog/general/zenmodewidget.cpp:15
 #, kde-format
 msgid "Toolbar"
-msgstr ""
+msgstr "Werkbalk"
 
 #: widgets/dialog/general/zenmodewidget.cpp:16
 #, kde-format
 msgid "Menu and file controls"
-msgstr ""
+msgstr "Menu en besturingen van bestand"
 
 #: widgets/dialog/general/zenmodewidget.cpp:17
 #, kde-format
 msgid "Zoom and page controls"
-msgstr ""
+msgstr "Besturing van zoom en pagina"
 
 #: widgets/dialog/general/zenmodewidget.cpp:18
 #, kde-format
 msgid "Property bar"
-msgstr ""
+msgstr "Eigenschappenbalk"
 
 #: widgets/dialog/general/zenmodewidget.cpp:19
 #, kde-format
 msgid "There must be at least one option checked for Zen mode to work."
 msgstr ""
+"Er moet ten minste één optie zijn geactiveerd om de modus Zen te laten "
+"werken."
 
 #: widgets/dialog/input/freehandsettingswidget.cpp:18
 #, kde-format
@@ -651,7 +653,7 @@ msgstr ""
 "Geeft een overzicht van de beschikbare opties voor terugkoppeling van "
 "gebruikers"
 
-#: widgets/jobs/deserializejob.cpp:87
+#: widgets/jobs/deserializejob.cpp:88
 #, kde-format
 msgid "Page 1"
 msgstr "Pagina 1"
@@ -859,7 +861,7 @@ msgstr "Vorige pagina"
 #, kde-format
 msgctxt "@action"
 msgid "Toggle Zen Mode"
-msgstr ""
+msgstr "Modus Zen omschakelen"
 
 #: widgets/keybindings/actionmanager.cpp:197
 #, kde-format

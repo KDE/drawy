@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:09+0000\n"
-"PO-Revision-Date: 2026-11-30 07:34+0100\n"
+"POT-Creation-Date: 2026-12-14 01:05+0000\n"
+"PO-Revision-Date: 2026-12-13 09:57+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -528,32 +528,32 @@ msgstr "Temni način"
 #: widgets/dialog/general/zenmodewidget.cpp:14
 #, kde-format
 msgid "Hide in Zen mode"
-msgstr ""
+msgstr "Skrij v zenovskem načinu"
 
 #: widgets/dialog/general/zenmodewidget.cpp:15
 #, kde-format
 msgid "Toolbar"
-msgstr ""
+msgstr "Orodna vrstica"
 
 #: widgets/dialog/general/zenmodewidget.cpp:16
 #, kde-format
 msgid "Menu and file controls"
-msgstr ""
+msgstr "Meni in upravljanje datoteke"
 
 #: widgets/dialog/general/zenmodewidget.cpp:17
 #, kde-format
 msgid "Zoom and page controls"
-msgstr ""
+msgstr "Povečava in kontrola strani"
 
 #: widgets/dialog/general/zenmodewidget.cpp:18
 #, kde-format
 msgid "Property bar"
-msgstr ""
+msgstr "Vrstica lastnosti"
 
 #: widgets/dialog/general/zenmodewidget.cpp:19
 #, kde-format
 msgid "There must be at least one option checked for Zen mode to work."
-msgstr ""
+msgstr "Za delovanje zenovskega načina mora biti označena vsaj ena možnost."
 
 #: widgets/dialog/input/freehandsettingswidget.cpp:18
 #, kde-format
@@ -649,7 +649,7 @@ msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
 msgstr "Navaja razpoložljive možnosti za povratne informacije uporabnika"
 
-#: widgets/jobs/deserializejob.cpp:87
+#: widgets/jobs/deserializejob.cpp:88
 #, kde-format
 msgid "Page 1"
 msgstr "Stran 1"
@@ -857,7 +857,7 @@ msgstr "Prejšnja stran"
 #, kde-format
 msgctxt "@action"
 msgid "Toggle Zen Mode"
-msgstr ""
+msgstr "Preklopi zenovski način"
 
 #: widgets/keybindings/actionmanager.cpp:197
 #, kde-format
