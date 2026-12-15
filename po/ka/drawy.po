@@ -518,32 +518,34 @@ msgstr "მუქი რეჟიმი"
 #: widgets/dialog/general/zenmodewidget.cpp:13
 #, kde-format
 msgid "Hide in Zen mode"
-msgstr ""
+msgstr "დამალვა ძენის რეჟიმში"
 
 #: widgets/dialog/general/zenmodewidget.cpp:14
 #, kde-format
 msgid "Toolbar"
-msgstr ""
+msgstr "ხელსაწყოთა ზოლი"
 
 #: widgets/dialog/general/zenmodewidget.cpp:15
 #, kde-format
 msgid "Menu and file controls"
-msgstr ""
+msgstr "მენიუსა და ფაილის კონტროლის ელემენტები"
 
 #: widgets/dialog/general/zenmodewidget.cpp:16
 #, kde-format
 msgid "Zoom and page controls"
-msgstr ""
+msgstr "გადიდებისა და გვერდის კონტროლის ელემენტები"
 
 #: widgets/dialog/general/zenmodewidget.cpp:17
 #, kde-format
 msgid "Property bar"
-msgstr ""
+msgstr "თვისების პანელი"
 
 #: widgets/dialog/general/zenmodewidget.cpp:18
 #, kde-format
 msgid "There must be at least one option checked for Zen mode to work."
 msgstr ""
+"იმისათვის, რომ ძენის რეჟიმმა იმუშაოს, სულ ცოტა, ერთი პარამეტრი მაინც უნდა "
+"იყოს ჩართული."
 
 #: widgets/dialog/input/freehandsettingswidget.cpp:17
 #, kde-format
@@ -844,7 +846,7 @@ msgstr "წინა გვერდი"
 #, kde-format
 msgctxt "@action"
 msgid "Toggle Zen Mode"
-msgstr ""
+msgstr "ძენის რეჟიმის გადართვა"
 
 #: widgets/keybindings/actionmanager.cpp:195
 #, kde-format
