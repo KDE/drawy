@@ -31,7 +31,7 @@ public:
     [[nodiscard]] const QPixmap &pixmap() const;
     void setPixmap(QPixmap pixmap);
 
-    QSizeF pastedSize() const;
+    QSizeF pastedSize(const QSizeF &viewportSize) const;
 
     void setBox(QRectF box);
 

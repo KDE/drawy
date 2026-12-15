@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "mime/imagemimehandler.hpp"
+#include "canvas/canvas.hpp"
 #include "context/applicationcontext.hpp"
 #include "context/renderingcontext.hpp"
 #include "item/image.hpp"
@@ -42,7 +43,8 @@ QList<std::shared_ptr<Item>> ImageMimeHandler::tryReadData(const QMimeData &mime
     const std::shared_ptr<ImageItem> image = std::make_shared<ImageItem>();
     image->setPixmap(std::move(pixmap));
 
-    const QSizeF boxSize{image->pastedSize() / m_context->renderingContext()->zoomFactor()};
+    const auto renderingContext{m_context->renderingContext()};
+    const QSizeF boxSize{image->pastedSize(renderingContext->canvas()->size()) / renderingContext->zoomFactor()};
 
     image->setBox({0, 0, boxSize.width(), boxSize.height()});
 

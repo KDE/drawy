@@ -68,22 +68,19 @@ void ImageItem::setPixmap(QPixmap pixmap)
     m_pixmap = std::move(pixmap);
 }
 
-QSizeF ImageItem::pastedSize() const
+QSizeF ImageItem::pastedSize(const QSizeF &viewportSize) const
 {
-    qreal width{static_cast<qreal>(m_pixmap.width())};
-    qreal height{static_cast<qreal>(m_pixmap.height())};
-
-    if (std::max(width, height) > Common::pastedImageBoxSize) {
-        if (width > height) {
-            height = height / width * Common::pastedImageBoxSize;
-            width = Common::pastedImageBoxSize;
-        } else {
-            width = width / height * Common::pastedImageBoxSize;
-            height = Common::pastedImageBoxSize;
-        }
+    const qreal width{static_cast<qreal>(m_pixmap.width())};
+    const qreal height{static_cast<qreal>(m_pixmap.height())};
+    if (width <= 0 || height <= 0) {
+        return {};
     }
 
-    return QSizeF{width, height};
+    const qreal widthScale{viewportSize.width() * Common::pastedImageViewportRatio / width};
+    const qreal heightScale{viewportSize.height() * Common::pastedImageViewportRatio / height};
+    const qreal scale{std::min(widthScale, heightScale)};
+
+    return QSizeF{width * scale, height * scale};
 }
 
 void ImageItem::setBox(QRectF box)

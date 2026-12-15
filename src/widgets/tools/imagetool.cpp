@@ -4,6 +4,7 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 #include "imagetool.hpp"
+#include "canvas/canvas.hpp"
 #include "command/commandhistory.hpp"
 #include "command/insertitemcommand.hpp"
 #include "components/toolbar.hpp"
@@ -70,7 +71,8 @@ void ImageTool::mouseReleased(ApplicationContext *context)
 
         curItem->setProperty(Property::Type::Opacity, uiContext->propertyManager()->value(Property::Type::Opacity));
         curItem->setPixmap(std::move(pixmap));
-        curItem->setBox(QRectF(transformer.viewToWorld(lastPoint), transformer.viewToWorld(curItem->pastedSize())));
+        const QSizeF pastedSize{curItem->pastedSize(renderingContext->canvas()->size())};
+        curItem->setBox(QRectF(transformer.viewToWorld(lastPoint), transformer.viewToWorld(pastedSize)));
 
         QList<std::shared_ptr<Item>> lst{curItem};
         commandHistory->push(std::make_shared<InsertItemCommand>(std::move(lst)));
