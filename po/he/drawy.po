@@ -4,9 +4,9 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:05+0000\n"
-"PO-Revision-Date: 2026-11-03 20:21+0200\n"
+"PO-Revision-Date: 2026-12-15 09:46+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
-"Language-Team: צוות התרגום של KDE ישראל\n"
+"Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -14,7 +14,7 @@ msgstr ""
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -529,32 +529,32 @@ msgstr "מצב כהה"
 #: widgets/dialog/general/zenmodewidget.cpp:14
 #, kde-format
 msgid "Hide in Zen mode"
-msgstr ""
+msgstr "הסתרה במצב ריכוז"
 
 #: widgets/dialog/general/zenmodewidget.cpp:15
 #, kde-format
 msgid "Toolbar"
-msgstr ""
+msgstr "סרגל כלים"
 
 #: widgets/dialog/general/zenmodewidget.cpp:16
 #, kde-format
 msgid "Menu and file controls"
-msgstr ""
+msgstr "פקדי תפריטים וקובץ"
 
 #: widgets/dialog/general/zenmodewidget.cpp:17
 #, kde-format
 msgid "Zoom and page controls"
-msgstr ""
+msgstr "פקדי תקריב ועמוד"
 
 #: widgets/dialog/general/zenmodewidget.cpp:18
 #, kde-format
 msgid "Property bar"
-msgstr ""
+msgstr "סרגל מאפיינים"
 
 #: widgets/dialog/general/zenmodewidget.cpp:19
 #, kde-format
 msgid "There must be at least one option checked for Zen mode to work."
-msgstr ""
+msgstr "חייבת להיות לפחות אפשרות אחת מסומנת כדי שמצב ריכוז יעבוד."
 
 #: widgets/dialog/input/freehandsettingswidget.cpp:18
 #, kde-format
@@ -593,12 +593,10 @@ msgid "Select items fully contained"
 msgstr "לבחור פריטים שכלולים במלואם"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:17
-#, fuzzy, kde-format
-#| msgctxt "@option:radio"
-#| msgid "Select items fully contained"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Select items mostly contained"
-msgstr "לבחור פריטים שכלולים במלואם"
+msgstr "לבחור פריטים שכלולים ברובם"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:18
 #, kde-format
@@ -613,12 +611,10 @@ msgid "Only items completely inside the selection box will be selected"
 msgstr "רק פריטים שלגמרי בתוך תיבת הבחירה ייבחרו"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:21
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Only items completely inside the selection box will be selected"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Items mostly in the selection box will be selected"
-msgstr "רק פריטים שלגמרי בתוך תיבת הבחירה ייבחרו"
+msgstr "רק פריטים שרובם בתוך תיבת הבחירה ייבחרו"
 
 #: widgets/dialog/input/selectionsettingswidget.cpp:22
 #, kde-format
@@ -862,7 +858,7 @@ msgstr "העמוד הקודם"
 #, kde-format
 msgctxt "@action"
 msgid "Toggle Zen Mode"
-msgstr ""
+msgstr "החלפת מצב ריכוז"
 
 #: widgets/keybindings/actionmanager.cpp:197
 #, kde-format

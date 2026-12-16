@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:05+0000\n"
-"PO-Revision-Date: 2026-12-02 17:13+0900\n"
+"PO-Revision-Date: 2026-12-15 21:03+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -524,32 +524,32 @@ msgstr "暗色模式"
 #: widgets/dialog/general/zenmodewidget.cpp:14
 #, kde-format
 msgid "Hide in Zen mode"
-msgstr ""
+msgstr "在專注模式中隱藏"
 
 #: widgets/dialog/general/zenmodewidget.cpp:15
 #, kde-format
 msgid "Toolbar"
-msgstr ""
+msgstr "隱藏工具列"
 
 #: widgets/dialog/general/zenmodewidget.cpp:16
 #, kde-format
 msgid "Menu and file controls"
-msgstr ""
+msgstr "隱藏選單與檔案控制元件"
 
 #: widgets/dialog/general/zenmodewidget.cpp:17
 #, kde-format
 msgid "Zoom and page controls"
-msgstr ""
+msgstr "隱藏縮放與頁面控制元件"
 
 #: widgets/dialog/general/zenmodewidget.cpp:18
 #, kde-format
 msgid "Property bar"
-msgstr ""
+msgstr "隱藏屬性列"
 
 #: widgets/dialog/general/zenmodewidget.cpp:19
 #, kde-format
 msgid "There must be at least one option checked for Zen mode to work."
-msgstr ""
+msgstr "必須至少勾選一個要隱藏的功能，專注模式才會有用。"
 
 #: widgets/dialog/input/freehandsettingswidget.cpp:18
 #, kde-format
@@ -855,7 +855,7 @@ msgstr "上一頁"
 #, kde-format
 msgctxt "@action"
 msgid "Toggle Zen Mode"
-msgstr ""
+msgstr "切換專注模式"
 
 #: widgets/keybindings/actionmanager.cpp:197
 #, kde-format
