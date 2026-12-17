@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: drawy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:05+0000\n"
-"PO-Revision-Date: 2026-12-05 13:16+0200\n"
+"PO-Revision-Date: 2026-12-16 23:55+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
 "Language: lt\n"
@@ -532,32 +532,34 @@ msgstr "Tamsi veiksena"
 #: widgets/dialog/general/zenmodewidget.cpp:14
 #, kde-format
 msgid "Hide in Zen mode"
-msgstr ""
+msgstr "Slėpti susikaupimo veiksenoje"
 
 #: widgets/dialog/general/zenmodewidget.cpp:15
 #, kde-format
 msgid "Toolbar"
-msgstr ""
+msgstr "Įrankių juosta"
 
 #: widgets/dialog/general/zenmodewidget.cpp:16
 #, kde-format
 msgid "Menu and file controls"
-msgstr ""
+msgstr "Meniu ir failo valdikliai"
 
 #: widgets/dialog/general/zenmodewidget.cpp:17
 #, kde-format
 msgid "Zoom and page controls"
-msgstr ""
+msgstr "Mastelio ir puslapio valdikliai"
 
 #: widgets/dialog/general/zenmodewidget.cpp:18
 #, kde-format
 msgid "Property bar"
-msgstr ""
+msgstr "Savybių juosta"
 
 #: widgets/dialog/general/zenmodewidget.cpp:19
 #, kde-format
 msgid "There must be at least one option checked for Zen mode to work."
 msgstr ""
+"Tam, kad susikaupimo veiksena veiktų, privalo būti pažymėta bent viena "
+"parinktis."
 
 #: widgets/dialog/input/freehandsettingswidget.cpp:18
 #, kde-format
@@ -862,7 +864,7 @@ msgstr "Ankstesnis puslapis"
 #, kde-format
 msgctxt "@action"
 msgid "Toggle Zen Mode"
-msgstr ""
+msgstr "Perjungti susikaupimo veikseną"
 
 #: widgets/keybindings/actionmanager.cpp:197
 #, kde-format
