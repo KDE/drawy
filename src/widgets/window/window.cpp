@@ -77,11 +77,19 @@ MainWindow::MainWindow(
     renderingContext->canvas()->setSizePolicy(QSizePolicy::Expanding, QSizePolicy::Expanding);
 
     layout->setMargins(10);
-    layout->setLeftWidget(uiContext->propertyBar());
+    const auto placeSideWidgets{[layout, uiContext]() {
+        const bool leftHanded{DrawyGlobalConfig::leftHandedMode()};
+        layout->setLeftWidget(leftHanded ? nullptr : uiContext->propertyBar());
+        layout->setRightWidget(leftHanded ? uiContext->propertyBar() : nullptr);
+        layout->setBottomLeftWidget(leftHanded ? nullptr : uiContext->bottomLeftWidgets());
+        layout->setBottomRightWidget(leftHanded ? uiContext->bottomLeftWidgets() : nullptr);
+        layout->invalidate();
+    }};
+    placeSideWidgets();
+    connect(DrawyGlobalConfig::self(), &DrawyGlobalConfig::configChanged, this, placeSideWidgets);
     layout->setTopWidget(uiContext->topWidgets());
     layout->setTopLeftWidget(uiContext->topLeftWidgets());
     layout->setTopRightWidget(uiContext->topRightWidgets());
-    layout->setBottomLeftWidget(uiContext->bottomLeftWidgets());
     layout->setCentralWidget(renderingContext->canvas());
 
     connect(renderingContext->canvas(), &Canvas::mousePressed, controller, &Controller::mousePressed);

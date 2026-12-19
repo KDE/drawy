@@ -7,6 +7,7 @@
 #include "components/toolbar.hpp"
 #include "context/applicationcontext.hpp"
 #include "context/uicontext.hpp"
+#include "drawyglobalconfig.h"
 #include "keybindings/actionmanager.hpp"
 #include <QHBoxLayout>
 #include <QStyle>
@@ -19,12 +20,11 @@ TopWidgets::TopWidgets(ApplicationContext *context, QWidget *parent)
 {
     setSizePolicy(QSizePolicy::Minimum, QSizePolicy::Minimum);
     m_layout->setContentsMargins(0, 0, 0, 0);
+    connect(DrawyGlobalConfig::self(), &DrawyGlobalConfig::configChanged, this, &TopWidgets::updateOrder);
 }
 
 void TopWidgets::initialize()
 {
-    // Toolbar
-    auto toolBar{m_context->uiContext()->toolBar()};
     auto actionManager{m_context->uiContext()->actionManager()};
 
     const int iconWidth{style()->pixelMetric(QStyle::PM_ToolBarIconSize)};
@@ -46,11 +46,28 @@ void TopWidgets::initialize()
 
     undoRedoFrameLayout->addWidget(undoButton);
     undoRedoFrameLayout->addWidget(redoButton);
-
-    m_layout->addWidget(toolBar);
-    m_layout->addWidget(undoRedoFrame);
-
+    m_undoRedoFrame = undoRedoFrame;
     m_isInitialized = true;
+    updateOrder();
+}
+
+void TopWidgets::updateOrder()
+{
+    if (!m_isInitialized) {
+        return;
+    }
+
+    auto toolBar{m_context->uiContext()->toolBar()};
+    m_layout->removeWidget(toolBar);
+    m_layout->removeWidget(m_undoRedoFrame);
+
+    if (DrawyGlobalConfig::leftHandedMode()) {
+        m_layout->addWidget(m_undoRedoFrame);
+        m_layout->addWidget(toolBar);
+    } else {
+        m_layout->addWidget(toolBar);
+        m_layout->addWidget(m_undoRedoFrame);
+    }
 }
 
 bool TopWidgets::isInitialized() const

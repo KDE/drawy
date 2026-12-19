@@ -17,8 +17,11 @@ public:
     [[nodiscard]] bool isInitialized() const;
 
 private:
+    void updateOrder();
+
     QHBoxLayout *const m_layout;
     ApplicationContext *const m_context;
+    QWidget *m_undoRedoFrame{nullptr};
 
     bool m_isInitialized{false};
 };

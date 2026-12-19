@@ -5,6 +5,7 @@
 #include "bottomleftwidgets.hpp"
 #include "common/constants.hpp"
 #include "context/uicontext.hpp"
+#include "drawyglobalconfig.h"
 #include "frame.hpp"
 #include "keybindings/actionmanager.hpp"
 #include "page/pagemanager.hpp"
@@ -39,6 +40,8 @@ BottomLeftWidgets::BottomLeftWidgets(ActionManager *actionManager, PageManager *
     // Zoom controls
     auto zoomControlFrame{new Frame{this}};
     auto zoomControlLayout{new QHBoxLayout{zoomControlFrame}};
+
+    m_zoomControlFrame = zoomControlFrame;
 
     auto zoomOutButton{new QToolButton{zoomControlFrame}};
     zoomOutButton->setAutoRaise(true);
@@ -120,8 +123,22 @@ BottomLeftWidgets::BottomLeftWidgets(ActionManager *actionManager, PageManager *
     updatePageButton();
 
     m_layout->setSpacing(10);
-    m_layout->addWidget(zoomControlFrame, 0, Qt::AlignLeft);
-    m_layout->addWidget(pageControlFrame, 0, Qt::AlignLeft);
+    updateOrder();
+    connect(DrawyGlobalConfig::self(), &DrawyGlobalConfig::configChanged, this, &BottomLeftWidgets::updateOrder);
+}
+
+void BottomLeftWidgets::updateOrder()
+{
+    m_layout->removeWidget(m_zoomControlFrame);
+    m_layout->removeWidget(m_pageControlFrame);
+
+    if (DrawyGlobalConfig::leftHandedMode()) {
+        m_layout->addWidget(m_pageControlFrame, 0, Qt::AlignLeft);
+        m_layout->addWidget(m_zoomControlFrame, 0, Qt::AlignLeft);
+    } else {
+        m_layout->addWidget(m_zoomControlFrame, 0, Qt::AlignLeft);
+        m_layout->addWidget(m_pageControlFrame, 0, Qt::AlignLeft);
+    }
 }
 
 void BottomLeftWidgets::updatePageButton()

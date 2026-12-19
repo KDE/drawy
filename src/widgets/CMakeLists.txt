@@ -231,6 +231,8 @@ target_sources(
         dialog/general/defaultcolorswidget.cpp
         dialog/general/zenmodewidget.hpp
         dialog/general/zenmodewidget.cpp
+        dialog/general/lefthandedmodewidget.hpp
+        dialog/general/lefthandedmodewidget.cpp
         dialog/misc/configuremiscwidget.hpp
         dialog/misc/configuremiscwidget.cpp
         dialog/misc/powermanagerwidget.hpp

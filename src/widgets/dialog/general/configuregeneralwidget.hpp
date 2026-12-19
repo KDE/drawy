@@ -9,6 +9,7 @@
 class AutoSaveWidget;
 class CanvasColorWidget;
 class DefaultColorsWidget;
+class LeftHandedModeWidget;
 class ZenModeWidget;
 
 class LIBDRAWYWIDGETS_TESTS_EXPORT ConfigureGeneralWidget : public QWidget
@@ -27,4 +28,5 @@ private:
     CanvasColorWidget *const m_canvasColorWidget;
     DefaultColorsWidget *const m_defaultColorsWidget;
     ZenModeWidget *const m_zenModeWidget;
+    LeftHandedModeWidget *const m_leftHandedModeWidget;
 };

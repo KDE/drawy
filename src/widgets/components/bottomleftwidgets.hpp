@@ -27,12 +27,14 @@ Q_SIGNALS:
 private:
     void updatePageButton();
     void showPagesPopup();
+    void updateOrder();
     QHBoxLayout *const m_layout;
     PageManager *const m_pageManager;
     PageModel *const m_pageModel;
     QToolButton *const m_pageButton;
     ActionManager *const m_actionManager;
     QWidget *m_pagesPopup = nullptr;
+    Frame *m_zoomControlFrame = nullptr;
     Frame *m_pageControlFrame = nullptr;
     PagesWidget *m_pagesWidget = nullptr;
 };

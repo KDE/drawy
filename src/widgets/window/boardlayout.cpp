@@ -26,6 +26,7 @@ BoardLayout::~BoardLayout()
     delete m_bottomLeftWidget;
     delete m_topLeftWidget;
     delete m_topRightWidget;
+    delete m_bottomRightWidget;
 }
 
 void BoardLayout::addItem(QLayoutItem *item)
@@ -60,7 +61,7 @@ QLayoutItem *BoardLayout::takeAt(int index)
 void BoardLayout::setLeftWidget(QWidget *const item, bool pinned)
 {
     delete m_leftWidget;
-    m_leftWidget = new QWidgetItem(item);
+    m_leftWidget = item ? new QWidgetItem(item) : nullptr;
     m_isLeftPinned = pinned;
     if (item) {
         item->raise();
@@ -70,7 +71,7 @@ void BoardLayout::setLeftWidget(QWidget *const item, bool pinned)
 void BoardLayout::setTopWidget(QWidget *const item, bool pinned)
 {
     delete m_topWidget;
-    m_topWidget = new QWidgetItem(item);
+    m_topWidget = item ? new QWidgetItem(item) : nullptr;
     m_isTopPinned = pinned;
     if (item) {
         item->raise();
@@ -80,7 +81,7 @@ void BoardLayout::setTopWidget(QWidget *const item, bool pinned)
 void BoardLayout::setRightWidget(QWidget *const item, bool pinned)
 {
     delete m_rightWidget;
-    m_rightWidget = new QWidgetItem(item);
+    m_rightWidget = item ? new QWidgetItem(item) : nullptr;
     m_isRightPinned = pinned;
     if (item) {
         item->raise();
@@ -90,7 +91,7 @@ void BoardLayout::setRightWidget(QWidget *const item, bool pinned)
 void BoardLayout::setBottomWidget(QWidget *const item, bool pinned)
 {
     delete m_bottomWidget;
-    m_bottomWidget = new QWidgetItem(item);
+    m_bottomWidget = item ? new QWidgetItem(item) : nullptr;
     m_isBottomPinned = pinned;
     if (item) {
         item->raise();
@@ -100,7 +101,7 @@ void BoardLayout::setBottomWidget(QWidget *const item, bool pinned)
 void BoardLayout::setTopLeftWidget(QWidget *const item, bool pinned)
 {
     delete m_topLeftWidget;
-    m_topLeftWidget = new QWidgetItem(item);
+    m_topLeftWidget = item ? new QWidgetItem(item) : nullptr;
     m_isTopLeftPinned = pinned;
     if (item) {
         item->raise();
@@ -110,7 +111,7 @@ void BoardLayout::setTopLeftWidget(QWidget *const item, bool pinned)
 void BoardLayout::setTopRightWidget(QWidget *const item, bool pinned)
 {
     delete m_topRightWidget;
-    m_topRightWidget = new QWidgetItem(item);
+    m_topRightWidget = item ? new QWidgetItem(item) : nullptr;
     m_isTopRightPinned = pinned;
     if (item) {
         item->raise();
@@ -120,7 +121,7 @@ void BoardLayout::setTopRightWidget(QWidget *const item, bool pinned)
 void BoardLayout::setBottomLeftWidget(QWidget *const item, bool pinned)
 {
     delete m_bottomLeftWidget;
-    m_bottomLeftWidget = new QWidgetItem(item);
+    m_bottomLeftWidget = item ? new QWidgetItem(item) : nullptr;
     m_isBottomLeftPinned = pinned;
     if (item) {
         item->raise();
@@ -130,7 +131,7 @@ void BoardLayout::setBottomLeftWidget(QWidget *const item, bool pinned)
 void BoardLayout::setBottomRightWidget(QWidget *const item, bool pinned)
 {
     delete m_bottomRightWidget;
-    m_bottomRightWidget = new QWidgetItem(item);
+    m_bottomRightWidget = item ? new QWidgetItem(item) : nullptr;
     m_isBottomRightPinned = pinned;
     if (item) {
         item->raise();

@@ -54,6 +54,11 @@
      <default>true</default>
    </entry>
   </group>
+  <group name="Layout">
+   <entry name="LeftHandedMode" type="Bool">
+     <default>false</default>
+   </entry>
+  </group>
   <group name="Freehand">
    <entry name="Streamline" type="Double">
      <default>0.7</default>
