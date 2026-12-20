@@ -523,17 +523,19 @@ msgstr "მუქი რეჟიმი"
 #: widgets/dialog/general/lefthandedmodewidget.cpp:13
 #, kde-format
 msgid "Layout"
-msgstr ""
+msgstr "განლაგება"
 
 #: widgets/dialog/general/lefthandedmodewidget.cpp:14
 #, kde-format
 msgid "Left-handed mode"
-msgstr ""
+msgstr "ცაციის რეჟიმი"
 
 #: widgets/dialog/general/lefthandedmodewidget.cpp:16
 #, kde-format
 msgid "Move the property bar and the zoom and page controls to the right."
 msgstr ""
+"თვისებების პანელისა და გადიდებისა და გვერდის კონტროლის ელემენტების გადატანა "
+"მარჯვნივ."
 
 #: widgets/dialog/general/zenmodewidget.cpp:14
 #, kde-format
