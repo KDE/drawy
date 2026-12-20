@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: drawy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:05+0000\n"
+"POT-Creation-Date: 2026-12-20 00:58+0000\n"
 "PO-Revision-Date: 2026-06-21 23:31+0200\n"
 "Last-Translator: Igor Dobrača <igor.dobraca@skole.hr>\n"
 "Language-Team: Croatian <kde-i18n-doc@kde.org>\n"
@@ -269,32 +269,32 @@ msgstr "Odaberi objekt"
 msgid "Ungroup Objects"
 msgstr "Razgrupiraj objekte"
 
-#: widgets/components/bottomleftwidgets.cpp:50
-#: widgets/components/bottomleftwidgets.cpp:66
+#: widgets/components/bottomleftwidgets.cpp:53
+#: widgets/components/bottomleftwidgets.cpp:69
 #, kde-format
 msgctxt "@label, percent value"
 msgid "%1%"
 msgstr "%1%"
 
-#: widgets/components/bottomleftwidgets.cpp:52
+#: widgets/components/bottomleftwidgets.cpp:55
 #, kde-format
 msgctxt "@label, percent text"
 msgid "100%"
 msgstr "100%"
 
-#: widgets/components/bottomleftwidgets.cpp:54
+#: widgets/components/bottomleftwidgets.cpp:57
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Reset Zoom"
 msgstr "Poništi zumiranje"
 
-#: widgets/components/bottomleftwidgets.cpp:90
+#: widgets/components/bottomleftwidgets.cpp:93
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Manage Pages"
 msgstr ""
 
-#: widgets/components/bottomleftwidgets.cpp:136
+#: widgets/components/bottomleftwidgets.cpp:153
 #, fuzzy, kde-format
 #| msgctxt "@label, percent value"
 #| msgid "%1%"
@@ -529,6 +529,21 @@ msgstr "Svijetli način rada"
 #, kde-format
 msgid "Dark Mode"
 msgstr "Tamni način rada"
+
+#: widgets/dialog/general/lefthandedmodewidget.cpp:13
+#, kde-format
+msgid "Layout"
+msgstr ""
+
+#: widgets/dialog/general/lefthandedmodewidget.cpp:14
+#, kde-format
+msgid "Left-handed mode"
+msgstr ""
+
+#: widgets/dialog/general/lefthandedmodewidget.cpp:16
+#, kde-format
+msgid "Move the property bar and the zoom and page controls to the right."
+msgstr ""
 
 #: widgets/dialog/general/zenmodewidget.cpp:14
 #, kde-format
@@ -1324,12 +1339,12 @@ msgstr "Poravnavanje"
 msgid "Order"
 msgstr "Redoslijed"
 
-#: widgets/tools/imagetool.cpp:39
+#: widgets/tools/imagetool.cpp:40
 #, kde-format
 msgid "Image"
 msgstr "Slika"
 
-#: widgets/tools/imagetool.cpp:58
+#: widgets/tools/imagetool.cpp:59
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert Image"
@@ -1340,7 +1355,7 @@ msgstr "Umetni sliku"
 msgid "ctrl + click to open: %1"
 msgstr ""
 
-#: widgets/window/window.cpp:206
+#: widgets/window/window.cpp:214
 #, kde-format
 msgctxt "@title:window %1 is a filename"
 msgid "%1 — Drawy"

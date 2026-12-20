@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:05+0000\n"
+"POT-Creation-Date: 2026-12-20 00:58+0000\n"
 "PO-Revision-Date: 2026-11-30 14:29+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -262,32 +262,32 @@ msgstr "Seleziona oggetto "
 msgid "Ungroup Objects"
 msgstr "Separa elementi"
 
-#: widgets/components/bottomleftwidgets.cpp:50
-#: widgets/components/bottomleftwidgets.cpp:66
+#: widgets/components/bottomleftwidgets.cpp:53
+#: widgets/components/bottomleftwidgets.cpp:69
 #, kde-format
 msgctxt "@label, percent value"
 msgid "%1%"
 msgstr "%1%"
 
-#: widgets/components/bottomleftwidgets.cpp:52
+#: widgets/components/bottomleftwidgets.cpp:55
 #, kde-format
 msgctxt "@label, percent text"
 msgid "100%"
 msgstr "100%"
 
-#: widgets/components/bottomleftwidgets.cpp:54
+#: widgets/components/bottomleftwidgets.cpp:57
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Reset Zoom"
 msgstr "Ripristina ingrandimento"
 
-#: widgets/components/bottomleftwidgets.cpp:90
+#: widgets/components/bottomleftwidgets.cpp:93
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Manage Pages"
 msgstr "Gestisci le pagine"
 
-#: widgets/components/bottomleftwidgets.cpp:136
+#: widgets/components/bottomleftwidgets.cpp:153
 #, kde-format
 msgctxt "@action:button page name"
 msgid "%1"
@@ -519,6 +519,21 @@ msgstr "Modalità chiara"
 #, kde-format
 msgid "Dark Mode"
 msgstr "Modalità scura"
+
+#: widgets/dialog/general/lefthandedmodewidget.cpp:13
+#, kde-format
+msgid "Layout"
+msgstr ""
+
+#: widgets/dialog/general/lefthandedmodewidget.cpp:14
+#, kde-format
+msgid "Left-handed mode"
+msgstr ""
+
+#: widgets/dialog/general/lefthandedmodewidget.cpp:16
+#, kde-format
+msgid "Move the property bar and the zoom and page controls to the right."
+msgstr ""
 
 #: widgets/dialog/general/zenmodewidget.cpp:14
 #, kde-format
@@ -1288,12 +1303,12 @@ msgstr "Allineamento del testo"
 msgid "Order"
 msgstr "Ordine"
 
-#: widgets/tools/imagetool.cpp:39
+#: widgets/tools/imagetool.cpp:40
 #, kde-format
 msgid "Image"
 msgstr "Immagine"
 
-#: widgets/tools/imagetool.cpp:58
+#: widgets/tools/imagetool.cpp:59
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert Image"
@@ -1304,7 +1319,7 @@ msgstr "Inserisci immagine"
 msgid "ctrl + click to open: %1"
 msgstr "ctrl + clic per aprire: %1"
 
-#: widgets/window/window.cpp:206
+#: widgets/window/window.cpp:214
 #, kde-format
 msgctxt "@title:window %1 is a filename"
 msgid "%1 — Drawy"
