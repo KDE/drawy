@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: drawy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 00:58+0000\n"
-"PO-Revision-Date: 2026-12-13 22:43+0100\n"
+"PO-Revision-Date: 2026-12-20 23:04+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -529,17 +529,18 @@ msgstr "Tmavý režim"
 #: widgets/dialog/general/lefthandedmodewidget.cpp:13
 #, kde-format
 msgid "Layout"
-msgstr ""
+msgstr "Rozvržení"
 
 #: widgets/dialog/general/lefthandedmodewidget.cpp:14
 #, kde-format
 msgid "Left-handed mode"
-msgstr ""
+msgstr "Režim pro leváka:"
 
 #: widgets/dialog/general/lefthandedmodewidget.cpp:16
 #, kde-format
 msgid "Move the property bar and the zoom and page controls to the right."
 msgstr ""
+"Posuňte panel vlastností a ovládací prvky pro přiblížení a listování doprava."
 
 #: widgets/dialog/general/zenmodewidget.cpp:14
 #, kde-format

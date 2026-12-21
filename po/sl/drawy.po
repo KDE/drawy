@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 00:58+0000\n"
-"PO-Revision-Date: 2026-12-13 09:57+0100\n"
+"PO-Revision-Date: 2026-12-20 09:54+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -528,17 +528,18 @@ msgstr "Temni način"
 #: widgets/dialog/general/lefthandedmodewidget.cpp:13
 #, kde-format
 msgid "Layout"
-msgstr ""
+msgstr "Postavitev"
 
 #: widgets/dialog/general/lefthandedmodewidget.cpp:14
 #, kde-format
 msgid "Left-handed mode"
-msgstr ""
+msgstr "Način za levičarje"
 
 #: widgets/dialog/general/lefthandedmodewidget.cpp:16
 #, kde-format
 msgid "Move the property bar and the zoom and page controls to the right."
 msgstr ""
+"Premakni vrstico lastnosti ter kontrolnike za povečavo in strani na desno."
 
 #: widgets/dialog/general/zenmodewidget.cpp:14
 #, kde-format

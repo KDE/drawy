@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 00:58+0000\n"
-"PO-Revision-Date: 2026-12-13 05:30-0300\n"
+"PO-Revision-Date: 2026-12-20 09:40-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -526,17 +526,19 @@ msgstr "Modo escuro"
 #: widgets/dialog/general/lefthandedmodewidget.cpp:13
 #, kde-format
 msgid "Layout"
-msgstr ""
+msgstr "Layout"
 
 #: widgets/dialog/general/lefthandedmodewidget.cpp:14
 #, kde-format
 msgid "Left-handed mode"
-msgstr ""
+msgstr "Modo canhoto"
 
 #: widgets/dialog/general/lefthandedmodewidget.cpp:16
 #, kde-format
 msgid "Move the property bar and the zoom and page controls to the right."
 msgstr ""
+"Move a barra de propriedades e os controles de zoom e de página para a "
+"direita."
 
 #: widgets/dialog/general/zenmodewidget.cpp:14
 #, kde-format
