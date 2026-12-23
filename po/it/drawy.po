@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 00:58+0000\n"
-"PO-Revision-Date: 2026-11-30 14:29+0100\n"
+"PO-Revision-Date: 2026-12-21 10:44+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -523,47 +523,51 @@ msgstr "Modalità scura"
 #: widgets/dialog/general/lefthandedmodewidget.cpp:13
 #, kde-format
 msgid "Layout"
-msgstr ""
+msgstr "Disposizione"
 
 #: widgets/dialog/general/lefthandedmodewidget.cpp:14
 #, kde-format
 msgid "Left-handed mode"
-msgstr ""
+msgstr "Modalità per mancini"
 
 #: widgets/dialog/general/lefthandedmodewidget.cpp:16
 #, kde-format
 msgid "Move the property bar and the zoom and page controls to the right."
 msgstr ""
+"Sposta la barra delle proprietà e i controlli dello zoom e della pagina "
+"verso destra."
 
 #: widgets/dialog/general/zenmodewidget.cpp:14
 #, kde-format
 msgid "Hide in Zen mode"
-msgstr ""
+msgstr "Nascondi in modalità Zen"
 
 #: widgets/dialog/general/zenmodewidget.cpp:15
 #, kde-format
 msgid "Toolbar"
-msgstr ""
+msgstr "Barra degli strumenti"
 
 #: widgets/dialog/general/zenmodewidget.cpp:16
 #, kde-format
 msgid "Menu and file controls"
-msgstr ""
+msgstr "Controlli per menu e file"
 
 #: widgets/dialog/general/zenmodewidget.cpp:17
 #, kde-format
 msgid "Zoom and page controls"
-msgstr ""
+msgstr "Controlli per zoom e pagina"
 
 #: widgets/dialog/general/zenmodewidget.cpp:18
 #, kde-format
 msgid "Property bar"
-msgstr ""
+msgstr "Barra delle proprietà"
 
 #: widgets/dialog/general/zenmodewidget.cpp:19
 #, kde-format
 msgid "There must be at least one option checked for Zen mode to work."
 msgstr ""
+"Per far funzionare la modalità Zen, deve essere selezionata almeno "
+"un'opzione."
 
 #: widgets/dialog/input/freehandsettingswidget.cpp:18
 #, kde-format
@@ -872,7 +876,7 @@ msgstr "Pagina precedente"
 #, kde-format
 msgctxt "@action"
 msgid "Toggle Zen Mode"
-msgstr ""
+msgstr "Commuta la modalità Zen"
 
 #: widgets/keybindings/actionmanager.cpp:197
 #, kde-format

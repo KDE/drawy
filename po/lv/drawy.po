@@ -1,0 +1,1328 @@
+# Latvian translation for drawy.
+# This file is distributed under the same license as the drawy package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: drawy\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-20 00:58+0000\n"
+"PO-Revision-Date: 2026-12-20 13:07+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Rihards Priedītis"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "rprieditis@gmail.com"
+
+#: apps/main.cpp:44 widgets/context/aboutdata.cpp:19
+#, kde-format
+msgctxt "Copyright text, keep the © symbol and the en dash for the year range"
+msgid "© 2025–%1 Drawy authors"
+msgstr "© 2025–%1 Drawy autori"
+
+#: apps/main.cpp:50
+#, kde-format
+msgctxt "@info:credit"
+msgid "Prayag Jain"
+msgstr "Prayag Jain"
+
+#: apps/main.cpp:50
+#, kde-format
+msgid "Maintainer"
+msgstr "Uzturētājs"
+
+#: apps/main.cpp:51
+#, kde-format
+msgctxt "@info:credit"
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: apps/main.cpp:51
+#, kde-format
+msgid "Developer"
+msgstr "Izstrādātājs"
+
+#: apps/main.cpp:52
+#, kde-format
+msgctxt "@info:credit"
+msgid "Abdelhadi Wael"
+msgstr "Abdelhadi Wael"
+
+#: apps/main.cpp:52
+#, kde-format
+msgid "GSoc 2026 developper (Improve text component)"
+msgstr "GSoC 2026 izstrādātājs (teksta komponenta uzlabošana)"
+
+#: apps/main.cpp:53
+#, kde-format
+msgctxt "@info:credit"
+msgid "Nikolay Kochulin"
+msgstr "Nikolay Kochulin"
+
+#: apps/main.cpp:53
+#, kde-format
+msgid "Bug Fixing. Import/Export Files"
+msgstr "Kļūdu labošana. Datņu importēšana/eksportēšana"
+
+#: apps/main.cpp:63
+#, kde-format
+msgctxt "@info:shell"
+msgid "An optional argument 'file' "
+msgstr "Neobligāts arguments 'file' "
+
+#: apps/main.cpp:64
+#, kde-format
+msgid "Your handy, infinite brainstorming tool!"
+msgstr "Jūsu ērtais, bezgalīgais prāta vētras rīks!"
+
+#: gui/properties/property.cpp:117
+#, kde-format
+msgid "Change Stroke Width"
+msgstr "Mainīt līnijas platumu"
+
+#: gui/properties/property.cpp:119
+#, kde-format
+msgid "Change Stroke Color"
+msgstr "Mainīt līnijas krāsu"
+
+#: gui/properties/property.cpp:121
+#, kde-format
+msgid "Change Opacity"
+msgstr "Mainīt necaurspīdību"
+
+#: gui/properties/property.cpp:123
+#, kde-format
+msgid "Change Font Family"
+msgstr "Mainīt fontu saimi"
+
+#: gui/properties/property.cpp:125
+#, kde-format
+msgid "Change Font Size"
+msgstr "Mainīt fonta izmēru"
+
+#: gui/properties/property.cpp:127
+#, kde-format
+msgid "Change Font Style"
+msgstr "Mainīt fonta stilu"
+
+#: gui/properties/property.cpp:129
+#, kde-format
+msgid "Change Eraser Size"
+msgstr "Mainīt dzēšgumijas izmēru"
+
+#: gui/properties/property.cpp:131
+#: widgets/properties/widgets/actionswidget.cpp:46
+#, kde-format
+msgid "Actions"
+msgstr "Darbības"
+
+#: gui/properties/property.cpp:133
+#, kde-format
+msgid "Change Stroke Style"
+msgstr "Mainīt līnijas stilu"
+
+#: gui/properties/property.cpp:135
+#, kde-format
+msgid "Change Background Color"
+msgstr "Mainīt fona krāsu"
+
+#: gui/properties/property.cpp:137
+#, kde-format
+msgid "Change Background Style"
+msgstr "Mainīt fona stilu"
+
+#: gui/properties/property.cpp:139
+#, kde-format
+msgid "Change Start Arrow Head"
+msgstr "Mainīt sākuma bultas galu"
+
+#: gui/properties/property.cpp:141
+#, kde-format
+msgid "Change End Arrow Head"
+msgstr "Mainīt beigu bultas galu"
+
+#: gui/properties/property.cpp:146
+#, kde-format
+msgid "Change Text Alignment"
+msgstr "Mainīt teksta līdzinājumu"
+
+#: gui/properties/property.cpp:148 widgets/command/zordercommand.cpp:88
+#, kde-format
+msgid "Change ZOrder"
+msgstr "Mainīt Z secību"
+
+#: gui/properties/property.cpp:150
+#, kde-format
+msgid "Change Corner Rectangle Type"
+msgstr "Mainīt taisnstūra stūru tipu"
+
+#: gui/properties/property.cpp:152
+#, kde-format
+msgid "Change List Style"
+msgstr "Mainīt saraksta stilu"
+
+#: plugins/basicshapes/basicshapesplugin.cpp:29
+#, kde-format
+msgid "Basic Shapes"
+msgstr "Pamatfigūras"
+
+#: plugins/basicshapes/triangle/triangle.cpp:82
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Triangle"
+msgstr "Trīsstūris"
+
+#: plugins/basicshapes/xbox/xbox.cpp:70
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "X Box"
+msgstr "Pārsvītrots lodziņš"
+
+#: widgets/command/alignitemcommand.cpp:140
+#, kde-format
+msgid "Align Items"
+msgstr "Līdzināt vienumus"
+
+#: widgets/command/commandhistory.cpp:73
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Undo: %1"
+msgstr "Atsaukt: %1"
+
+#: widgets/command/commandhistory.cpp:74
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Redo: %1"
+msgstr "Atkārtot: %1"
+
+#: widgets/command/deselectcommand.cpp:47
+#, kde-format
+msgid "Deselect Object"
+msgstr "Noņemt objekta atlasi"
+
+#: widgets/command/groupcommand.cpp:69
+#, kde-format
+msgid "Group Object"
+msgstr "Grupēt objektu"
+
+#: widgets/command/insertitemcommand.cpp:74
+#, kde-format
+msgid "Insert Object"
+msgstr "Ievietot objektu"
+
+#: widgets/command/lineresizeitemcommand.cpp:77
+#, kde-format
+msgid "Resize Line"
+msgstr "Mainīt līnijas izmēru"
+
+#: widgets/command/lockcommand.cpp:36
+#, kde-format
+msgid "Change Lock"
+msgstr "Mainīt bloķējumu"
+
+#: widgets/command/moveitemcommand.cpp:72
+#, kde-format
+msgid "Move Object"
+msgstr "Pārvietot objektu"
+
+#: widgets/command/removeitemcommand.cpp:76
+#, kde-format
+msgid "Remove Object"
+msgid_plural "Remove %1 Objects"
+msgstr[0] "Noņemt %1 objektu"
+msgstr[1] "Noņemt %1 objektus"
+msgstr[2] "Noņemt %1 objektu"
+
+#: widgets/command/resizeitemcommand.cpp:78
+#, kde-format
+msgid "Resize Object"
+msgstr "Mainīt objekta izmēru"
+
+#: widgets/command/rotateitemcommand.cpp:64
+#, kde-format
+msgid "Rotate Object"
+msgstr "Pagriezt objektu"
+
+#: widgets/command/selectcommand.cpp:47
+#, kde-format
+msgid "Select Object"
+msgstr "Atlasīt objektu"
+
+#: widgets/command/ungroupcommand.cpp:88
+#, kde-format
+msgid "Ungroup Objects"
+msgstr "Atgrupēt objektus"
+
+#: widgets/components/bottomleftwidgets.cpp:53
+#: widgets/components/bottomleftwidgets.cpp:69
+#, kde-format
+msgctxt "@label, percent value"
+msgid "%1%"
+msgstr "%1%"
+
+#: widgets/components/bottomleftwidgets.cpp:55
+#, kde-format
+msgctxt "@label, percent text"
+msgid "100%"
+msgstr "100%"
+
+#: widgets/components/bottomleftwidgets.cpp:57
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Reset Zoom"
+msgstr "Atiestatīt tālummaiņu"
+
+#: widgets/components/bottomleftwidgets.cpp:93
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Manage Pages"
+msgstr "Pārvaldīt lapas"
+
+#: widgets/components/bottomleftwidgets.cpp:153
+#, kde-format
+msgctxt "@action:button page name"
+msgid "%1"
+msgstr "%1"
+
+#: widgets/components/toolbar.cpp:63
+#, kde-format
+msgctxt "@action:button"
+msgid "Image"
+msgstr "Attēls"
+
+#: widgets/components/toolbuttonselectplugin.cpp:64
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "More Tools"
+msgstr "Vairāk rīku"
+
+#: widgets/components/topleftwidgets.cpp:40
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Open Menu"
+msgstr "Atvērt izvēlni"
+
+#: widgets/context/aboutdata.cpp:13
+#, kde-format
+msgid "Drawy"
+msgstr "Drawy"
+
+#: widgets/context/aboutdata.cpp:15
+#, kde-format
+msgid "Your handy, infinite  brainstorming tool!"
+msgstr "Jūsu ērtais, bezgalīgais prāta vētras rīks!"
+
+#: widgets/context/applicationcontext.cpp:53
+#, kde-format
+msgctxt "Default unsaved file name"
+msgid "Untitled"
+msgstr "Nenosaukts"
+
+#: widgets/context/uicontext.cpp:71
+#, kde-format
+msgctxt "@action:button"
+msgid "Selection"
+msgstr "Atlase"
+
+#: widgets/context/uicontext.cpp:72
+#, kde-format
+msgctxt "@action:button"
+msgid "Free Form"
+msgstr "Brīva forma"
+
+#: widgets/context/uicontext.cpp:73
+#, kde-format
+msgctxt "@action:button"
+msgid "Rectangle"
+msgstr "Taisnstūris"
+
+#: widgets/context/uicontext.cpp:74
+#, kde-format
+msgctxt "@action:button"
+msgid "Diamond"
+msgstr "Rombs"
+
+#: widgets/context/uicontext.cpp:75
+#, kde-format
+msgctxt "@action:button"
+msgid "Ellipse"
+msgstr "Elipse"
+
+#: widgets/context/uicontext.cpp:76
+#, kde-format
+msgctxt "@action:button"
+msgid "Arrow"
+msgstr "Bulta"
+
+#: widgets/context/uicontext.cpp:77
+#, kde-format
+msgctxt "@action:button"
+msgid "Line"
+msgstr "Līnija"
+
+#: widgets/context/uicontext.cpp:78
+#, kde-format
+msgctxt "@action:button"
+msgid "Eraser"
+msgstr "Dzēšgumija"
+
+#: widgets/context/uicontext.cpp:79
+#, kde-format
+msgctxt "@action:button"
+msgid "Text"
+msgstr "Teksts"
+
+#: widgets/context/uicontext.cpp:80
+#, kde-format
+msgctxt "@action:button"
+msgid "Move"
+msgstr "Pārvietot"
+
+#: widgets/context/uicontext.cpp:278
+#, kde-format
+msgctxt ""
+"Title of a submenu inside the context menu which allows users to reorder "
+"items"
+msgid "Reorder"
+msgstr "Pārkārtot"
+
+#: widgets/context/uicontext.cpp:289
+#, kde-format
+msgctxt ""
+"Title of a submenu inside the context menu which allows users to align items"
+msgid "Align"
+msgstr "Līdzināt"
+
+#: widgets/context/uicontext.cpp:380
+#, kde-format
+msgid "No Suggestions"
+msgstr "Nav ieteikumu"
+
+#: widgets/context/uicontext.cpp:385
+#, kde-format
+msgid "Add to Dictionary"
+msgstr "Pievienot vārdnīcai"
+
+#: widgets/context/uicontext.cpp:390
+#, kde-format
+msgid "Ignore"
+msgstr "Ignorēt"
+
+#: widgets/dbus/managepowermanagement.cpp:33
+#, kde-format
+msgctxt ""
+"Reason for inhibiting the screensaver activation, when the presentation mode "
+"is active"
+msgid "Giving a presentation"
+msgstr "Notiek prezentācija"
+
+#: widgets/dialog/configuresettingsdialog.cpp:39
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure Drawy"
+msgstr "Konfigurēt Drawy"
+
+#: widgets/dialog/configuresettingsdialog.cpp:42
+#, kde-format
+msgid "General"
+msgstr "Vispārīgi"
+
+#: widgets/dialog/configuresettingsdialog.cpp:47
+#, kde-format
+msgid "Input"
+msgstr "Ievade"
+
+#: widgets/dialog/configuresettingsdialog.cpp:52
+#, kde-format
+msgid "Spell Checking"
+msgstr "Pareizrakstības pārbaude"
+
+#: widgets/dialog/configuresettingsdialog.cpp:58
+#, kde-format
+msgid "Misc"
+msgstr "Dažādi"
+
+#: widgets/dialog/configuresettingsdialog.cpp:64
+#, kde-format
+msgctxt "@title Preferences page name"
+msgid "User Feedback"
+msgstr "Lietotāju atsauksmes"
+
+#: widgets/dialog/general/autosavewidget.cpp:23
+#, kde-format
+msgid "Session"
+msgstr "Sesija"
+
+#: widgets/dialog/general/autosavewidget.cpp:31
+#, kde-format
+msgid "Time interval for automatic saving"
+msgstr "Automātiskās saglabāšanas intervāls"
+
+#: widgets/dialog/general/autosavewidget.cpp:32
+#, kde-format
+msgctxt "@item %v is a number"
+msgid "%v minute"
+msgid_plural "%v minutes"
+msgstr[0] "%v minūte"
+msgstr[1] "%v minūtes"
+msgstr[2] "%v minūšu"
+
+#: widgets/dialog/general/autosavewidget.cpp:35
+#, kde-format
+msgid "Directory for automatic saving"
+msgstr "Automātiskās saglabāšanas mape"
+
+#: widgets/dialog/general/autosavewidget.cpp:46
+#, kde-format
+msgid "Open Directory"
+msgstr "Atvērt mapi"
+
+#: widgets/dialog/general/autosavewidget.cpp:55
+#, kde-format
+msgid "Restore previous session on start"
+msgstr "Palaišanas laikā atjaunot iepriekšējo sesiju"
+
+#: widgets/dialog/general/canvascolorwidget.cpp:14
+#, kde-format
+msgid "Canvas"
+msgstr "Audekls"
+
+#: widgets/dialog/general/canvascolorwidget.cpp:22
+#, kde-format
+msgid "Light background color"
+msgstr "Gaišā fona krāsa"
+
+#: widgets/dialog/general/canvascolorwidget.cpp:23
+#, kde-format
+msgid "Dark background color"
+msgstr "Tumšā fona krāsa"
+
+#: widgets/dialog/general/defaultcolorswidget.cpp:14
+#, kde-format
+msgid "Color Palette"
+msgstr "Krāsu palete"
+
+#: widgets/dialog/general/defaultcolorswidget.cpp:44
+#, kde-format
+msgid "Light Mode"
+msgstr "Gaišais režīms"
+
+#: widgets/dialog/general/defaultcolorswidget.cpp:47
+#, kde-format
+msgid "Dark Mode"
+msgstr "Tumšais režīms"
+
+#: widgets/dialog/general/lefthandedmodewidget.cpp:13
+#, kde-format
+msgid "Layout"
+msgstr "Izkārtojums"
+
+#: widgets/dialog/general/lefthandedmodewidget.cpp:14
+#, kde-format
+msgid "Left-handed mode"
+msgstr "Kreiļa režīms"
+
+#: widgets/dialog/general/lefthandedmodewidget.cpp:16
+#, kde-format
+msgid "Move the property bar and the zoom and page controls to the right."
+msgstr ""
+"Pārvietot īpašību joslu, kā arī tālummaiņas un lappušu vadīklas uz labo pusi."
+
+#: widgets/dialog/general/zenmodewidget.cpp:14
+#, kde-format
+msgid "Hide in Zen mode"
+msgstr "Paslēpt Zen režīmā"
+
+#: widgets/dialog/general/zenmodewidget.cpp:15
+#, kde-format
+msgid "Toolbar"
+msgstr "Rīkjosla"
+
+#: widgets/dialog/general/zenmodewidget.cpp:16
+#, kde-format
+msgid "Menu and file controls"
+msgstr "Izvēlne un datņu vadīklas"
+
+#: widgets/dialog/general/zenmodewidget.cpp:17
+#, kde-format
+msgid "Zoom and page controls"
+msgstr "Tālummaiņas un lapu vadīklas"
+
+#: widgets/dialog/general/zenmodewidget.cpp:18
+#, kde-format
+msgid "Property bar"
+msgstr "Īpašību josla"
+
+#: widgets/dialog/general/zenmodewidget.cpp:19
+#, kde-format
+msgid "There must be at least one option checked for Zen mode to work."
+msgstr "Lai Zen režīms darbotos, jābūt atzīmētai vismaz vienai opcijai."
+
+#: widgets/dialog/input/freehandsettingswidget.cpp:18
+#, kde-format
+msgid "Freehand Settings"
+msgstr "Brīvās zīmēšanas iestatījumi"
+
+#: widgets/dialog/input/freehandsettingswidget.cpp:50
+#, kde-format
+msgid "Stabilization"
+msgstr "Stabilizācija"
+
+#: widgets/dialog/input/freehandsettingswidget.cpp:50
+#, kde-format
+msgid "Makes lines steadier by reducing hand shake."
+msgstr "Padara līnijas vienmērīgākas, mazinot rokas trīci."
+
+#: widgets/dialog/input/freehandsettingswidget.cpp:51
+#, kde-format
+msgid "Pressure Sensitivity"
+msgstr "Spiediena jutība"
+
+#: widgets/dialog/input/freehandsettingswidget.cpp:51
+#, kde-format
+msgid "Controls how much pressure changes line thickness."
+msgstr "Nosaka, cik lielā mērā spiediens maina līnijas biezumu."
+
+#: widgets/dialog/input/selectionsettingswidget.cpp:15
+#, kde-format
+msgid "Selection Settings"
+msgstr "Atlases iestatījumi"
+
+#: widgets/dialog/input/selectionsettingswidget.cpp:16
+#, kde-format
+msgctxt "@option:radio"
+msgid "Select items fully contained"
+msgstr "Atlasīt pilnībā ietvertos vienumus"
+
+#: widgets/dialog/input/selectionsettingswidget.cpp:17
+#, kde-format
+msgctxt "@option:radio"
+msgid "Select items mostly contained"
+msgstr "Atlasīt lielākoties ietvertos vienumus"
+
+#: widgets/dialog/input/selectionsettingswidget.cpp:18
+#, kde-format
+msgctxt "@option:radio"
+msgid "Select items on overlap"
+msgstr "Atlasīt pārklājošos vienumus"
+
+#: widgets/dialog/input/selectionsettingswidget.cpp:20
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Only items completely inside the selection box will be selected"
+msgstr "Tiks atlasīti tikai vienumi, kas pilnībā atrodas atlases rāmī"
+
+#: widgets/dialog/input/selectionsettingswidget.cpp:21
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Items mostly in the selection box will be selected"
+msgstr "Tiks atlasīti vienumi, kas lielākoties atrodas atlases rāmī"
+
+#: widgets/dialog/input/selectionsettingswidget.cpp:22
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Any item touching the selection box will be selected"
+msgstr "Tiks atlasīts jebkurš vienums, kas skar atlases rāmi"
+
+#: widgets/dialog/misc/powermanagerwidget.cpp:14
+#, kde-format
+msgid "Power Manager"
+msgstr "Enerģijas pārvaldnieks"
+
+#: widgets/dialog/misc/powermanagerwidget.cpp:15
+#, kde-format
+msgid "Disable screenlocker during full screen"
+msgstr "Pilnekrāna režīmā izslēgt ekrāna slēdzēju"
+
+#: widgets/drawycommandlineparser.cpp:19
+#, kde-format
+msgctxt "@info:shell"
+msgid "Fullscreen"
+msgstr "Pilnekrāna režīms"
+
+#: widgets/drawycommandlineparser.cpp:20
+#, kde-format
+msgctxt "@info:shell"
+msgid "Activate Debug Mode"
+msgstr "Aktivizēt atkļūdošanas režīmu"
+
+#: widgets/drawycommandlineparser.cpp:22
+#, kde-format
+msgctxt "@info:shell"
+msgid "Lists the available options for user feedback"
+msgstr "Uzskaita pieejamās lietotāju atsauksmju opcijas"
+
+#: widgets/jobs/deserializejob.cpp:88
+#, kde-format
+msgid "Page 1"
+msgstr "1. lapa"
+
+#: widgets/keybindings/actionmanager.cpp:96
+#: widgets/keybindings/actionmanager.cpp:101
+#, kde-format
+msgctxt "@action"
+msgid "Export as Image"
+msgstr "Eksportēt kā attēlu"
+
+#: widgets/keybindings/actionmanager.cpp:103
+#, kde-format
+msgctxt "@action"
+msgid "Group Items"
+msgstr "Grupēt vienumus"
+
+#: widgets/keybindings/actionmanager.cpp:106
+#, kde-format
+msgctxt "@action"
+msgid "Ungroup Items"
+msgstr "Atgrupēt vienumus"
+
+#: widgets/keybindings/actionmanager.cpp:111
+#, kde-format
+msgctxt "@action"
+msgid "Delete"
+msgstr "Dzēst"
+
+#: widgets/keybindings/actionmanager.cpp:113
+#, kde-format
+msgctxt "@action"
+msgid "Clear Canvas"
+msgstr "Notīrīt audeklu"
+
+#: widgets/keybindings/actionmanager.cpp:116
+#, kde-format
+msgctxt "@action"
+msgid "Freeform Tool"
+msgstr "Brīvās formas rīks"
+
+#: widgets/keybindings/actionmanager.cpp:119
+#, kde-format
+msgctxt "@action"
+msgid "Eraser Tool"
+msgstr "Dzēšgumijas rīks"
+
+#: widgets/keybindings/actionmanager.cpp:121
+#, kde-format
+msgctxt "@action"
+msgid "Selection Tool"
+msgstr "Atlases rīks"
+
+#: widgets/keybindings/actionmanager.cpp:124
+#, kde-format
+msgctxt "@action"
+msgid "Rectangle Tool"
+msgstr "Taisnstūra rīks"
+
+#: widgets/keybindings/actionmanager.cpp:125
+#, kde-format
+msgctxt "@action"
+msgid "Ellipse Tool"
+msgstr "Elipses rīks"
+
+#: widgets/keybindings/actionmanager.cpp:126
+#, kde-format
+msgctxt "@action"
+msgid "Line Tool"
+msgstr "Līnijas rīks"
+
+#: widgets/keybindings/actionmanager.cpp:127
+#, kde-format
+msgctxt "@action"
+msgid "Text Tool"
+msgstr "Teksta rīks"
+
+#: widgets/keybindings/actionmanager.cpp:128
+#, kde-format
+msgctxt "@action"
+msgid "Arrow Tool"
+msgstr "Bultas rīks"
+
+#: widgets/keybindings/actionmanager.cpp:130
+#, kde-format
+msgctxt "@action"
+msgid "Move Tool"
+msgstr "Pārvietošanas rīks"
+
+#: widgets/keybindings/actionmanager.cpp:133
+#, kde-format
+msgctxt "@action"
+msgid "Image Tool"
+msgstr "Attēla rīks"
+
+#: widgets/keybindings/actionmanager.cpp:134
+#, kde-format
+msgctxt "@action"
+msgid "Diamond Tool"
+msgstr "Romba rīks"
+
+#: widgets/keybindings/actionmanager.cpp:136
+#, kde-format
+msgctxt "@action"
+msgid "Send To Back"
+msgstr "Pārvietot uz aizmuguri"
+
+#: widgets/keybindings/actionmanager.cpp:139
+#, kde-format
+msgctxt "@action"
+msgid "Send Backward"
+msgstr "Pārvietot vienu atpakaļ"
+
+#: widgets/keybindings/actionmanager.cpp:142
+#, kde-format
+msgctxt "@action"
+msgid "Bring Forward"
+msgstr "Pārvietot vienu uz priekšu"
+
+#: widgets/keybindings/actionmanager.cpp:145
+#, kde-format
+msgctxt "@action"
+msgid "Bring To Front"
+msgstr "Pārvietot uz priekšplānu"
+
+#: widgets/keybindings/actionmanager.cpp:149
+#, kde-format
+msgctxt "@action"
+msgid "Align Top"
+msgstr "Līdzināt augšmalai"
+
+#: widgets/keybindings/actionmanager.cpp:152
+#, kde-format
+msgctxt "@action"
+msgid "Center Vertically"
+msgstr "Centrēt vertikāli"
+
+#: widgets/keybindings/actionmanager.cpp:155
+#, kde-format
+msgctxt "@action"
+msgid "Align Bottom"
+msgstr "Līdzināt apakšmalai"
+
+#: widgets/keybindings/actionmanager.cpp:158
+#, kde-format
+msgctxt "@action"
+msgid "Align Left"
+msgstr "Līdzināt pa kreisi"
+
+#: widgets/keybindings/actionmanager.cpp:161
+#, kde-format
+msgctxt "@action"
+msgid "Center Horizontally"
+msgstr "Centrēt horizontāli"
+
+#: widgets/keybindings/actionmanager.cpp:164
+#, kde-format
+msgctxt "@action"
+msgid "Align Right"
+msgstr "Līdzināt pa labi"
+
+#: widgets/keybindings/actionmanager.cpp:168
+#, kde-format
+msgctxt "@action"
+msgid "Lock"
+msgstr "Bloķēt"
+
+#: widgets/keybindings/actionmanager.cpp:170
+#, kde-format
+msgctxt "@action"
+msgid "Unlock"
+msgstr "Atbloķēt"
+
+#: widgets/keybindings/actionmanager.cpp:172
+#, kde-format
+msgctxt "@action"
+msgid "Add to Library"
+msgstr "Pievienot bibliotēkai"
+
+#: widgets/keybindings/actionmanager.cpp:175
+#, kde-format
+msgctxt "@action"
+msgid "Create New Page"
+msgstr "Izveidot jaunu lapu"
+
+#: widgets/keybindings/actionmanager.cpp:180 widgets/page/pageslistview.cpp:154
+#, kde-format
+msgctxt "@action"
+msgid "Delete Page"
+msgstr "Dzēst lapu"
+
+#: widgets/keybindings/actionmanager.cpp:182
+#, kde-format
+msgctxt "@action"
+msgid "Next Page"
+msgstr "Nākamā lapa"
+
+#: widgets/keybindings/actionmanager.cpp:188
+#, kde-format
+msgctxt "@action"
+msgid "Previous Page"
+msgstr "Iepriekšējā lapa"
+
+#: widgets/keybindings/actionmanager.cpp:194
+#, kde-format
+msgctxt "@action"
+msgid "Toggle Zen Mode"
+msgstr "Pārslēgt Zen režīmu"
+
+#: widgets/keybindings/actionmanager.cpp:197
+#, kde-format
+msgctxt "@action"
+msgid "Debug"
+msgstr "Atkļūdošana"
+
+#: widgets/keybindings/actionmanager.cpp:199
+#, kde-format
+msgctxt "@action"
+msgid "What's new"
+msgstr "Kas jauns"
+
+#: widgets/keybindings/actionmanager.cpp:594
+#, kde-format
+msgid "Untitled.%1"
+msgstr "Nenosaukts.%1"
+
+#: widgets/keybindings/actionmanager.cpp:596
+#: widgets/keybindings/actionmanager.cpp:672
+#, kde-format
+msgid "Drawy (*.%1)"
+msgstr "Drawy (*.%1)"
+
+#: widgets/keybindings/actionmanager.cpp:597
+#, kde-format
+msgctxt "@title:window"
+msgid "Save File"
+msgstr "Saglabāt datni"
+
+#: widgets/keybindings/actionmanager.cpp:618
+#, kde-format
+msgctxt "@action"
+msgid "Do you really want to clear the canvas?"
+msgstr "Vai tiešām vēlaties notīrīt audeklu?"
+
+#: widgets/keybindings/actionmanager.cpp:619
+#, kde-format
+msgctxt "@action"
+msgid "Clear"
+msgstr "Notīrīt"
+
+#: widgets/keybindings/actionmanager.cpp:675
+#, kde-format
+msgctxt "@title:window"
+msgid "Open File"
+msgstr "Atvērt datni"
+
+#: widgets/keybindings/actionmanager.cpp:688
+#, kde-format
+msgid "Untitled.svg"
+msgstr "Nenosaukts.svg"
+
+#: widgets/keybindings/actionmanager.cpp:691
+#, kde-format
+msgid "SVG (*.svg)"
+msgstr "SVG (*.svg)"
+
+#: widgets/keybindings/actionmanager.cpp:692
+#, kde-format
+msgid "PNG (*.png)"
+msgstr "PNG (*.png)"
+
+#: widgets/keybindings/actionmanager.cpp:696
+#, kde-format
+msgctxt "@title:window"
+msgid "Export to Image"
+msgstr "Eksportēt attēlā"
+
+#: widgets/keybindings/actionmanager.cpp:755
+#, kde-format
+msgid ""
+"The document \"%1\" has been modified.\n"
+"Do you want to save your changes or discard them?"
+msgstr ""
+"Dokuments „%1“ ir mainīts.\n"
+"Vai vēlaties saglabāt izmaiņas vai tās atmest?"
+
+#: widgets/keybindings/actionmanager.cpp:761
+#, kde-format
+msgctxt "@title:window"
+msgid "Action Required"
+msgstr "Nepieciešama darbība"
+
+#: widgets/keybindings/actionmanager.cpp:779
+#, kde-format
+msgid "Unable to load \"%1\"."
+msgstr "Neizdevās ielādēt „%1“."
+
+#: widgets/keybindings/actionmanager.cpp:779
+#, kde-format
+msgctxt "@title:window"
+msgid "Load File"
+msgstr "Ielādēt datni"
+
+#: widgets/keybindings/actionmanager.cpp:808
+#, kde-format
+msgid "Do you really want to delete the page \"%1\" and its content?"
+msgstr "Vai tiešām vēlaties dzēst lapu „%1“ un tās saturu?"
+
+#: widgets/keybindings/actionmanager.cpp:809
+#, kde-format
+msgctxt "@title:window"
+msgid "Delete Page"
+msgstr "Dzēst lapu"
+
+#: widgets/page/page.cpp:44
+#, kde-format
+msgctxt "@label default page name"
+msgid "Page %1"
+msgstr "%1. lapa"
+
+#: widgets/page/pageslistview.cpp:141
+#, kde-format
+msgctxt "@action"
+msgid "Rename…"
+msgstr "Pārdēvēt…"
+
+#: widgets/page/pageslistview.cpp:144
+#, kde-format
+msgctxt "@action"
+msgid "Move Up"
+msgstr "Pārvietot augšup"
+
+#: widgets/page/pageslistview.cpp:148
+#, kde-format
+msgctxt "@action"
+msgid "Move Down"
+msgstr "Pārvietot lejup"
+
+#: widgets/properties/widgets/actionswidget.cpp:27
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Delete selection"
+msgstr "Dzēst atlasi"
+
+#: widgets/properties/widgets/actionswidget.cpp:28
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Group selection"
+msgstr "Grupēt atlasi"
+
+#: widgets/properties/widgets/actionswidget.cpp:29
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Ungroup selection"
+msgstr "Atgrupēt atlasi"
+
+#: widgets/properties/widgets/alignmentwidget.cpp:64
+#, kde-format
+msgid "Alignment"
+msgstr "Līdzinājums"
+
+#: widgets/properties/widgets/arrowtypewidget.cpp:41
+#, kde-format
+msgctxt "Tooltip for arrow head"
+msgid "None"
+msgstr "Nav"
+
+#: widgets/properties/widgets/arrowtypewidget.cpp:42
+#, kde-format
+msgctxt "Tooltip for arrow head"
+msgid "Open Arrow"
+msgstr "Atvērta bulta"
+
+#: widgets/properties/widgets/arrowtypewidget.cpp:43
+#, kde-format
+msgctxt "Tooltip for arrow head"
+msgid "Triangle"
+msgstr "Trīsstūris"
+
+#: widgets/properties/widgets/arrowtypewidget.cpp:44
+#, kde-format
+msgctxt "Tooltip for arrow head"
+msgid "Filled Triangle"
+msgstr "Aizpildīts trīsstūris"
+
+#: widgets/properties/widgets/arrowtypewidget.cpp:45
+#, kde-format
+msgctxt "Tooltip for arrow head"
+msgid "Circle"
+msgstr "Aplis"
+
+#: widgets/properties/widgets/arrowtypewidget.cpp:46
+#, kde-format
+msgctxt "Tooltip for arrow head"
+msgid "Diamond"
+msgstr "Rombs"
+
+#: widgets/properties/widgets/arrowtypewidget.cpp:74
+#, kde-format
+msgctxt "Tooltip for a button to change arrow head"
+msgid "Select Arrow Head"
+msgstr "Izvēlēties bultas galu"
+
+#: widgets/properties/widgets/backgroundcolorwidget.cpp:20
+#, kde-format
+msgid "Background Color"
+msgstr "Fona krāsa"
+
+#: widgets/properties/widgets/backgroundstylewidget.cpp:30
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "None"
+msgstr "Nav"
+
+#: widgets/properties/widgets/backgroundstylewidget.cpp:39
+#: widgets/properties/widgets/stokestylewidget.cpp:28
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Solid"
+msgstr "Vienlaidu"
+
+#: widgets/properties/widgets/backgroundstylewidget.cpp:48
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Diagonal Cross"
+msgstr "Diagonāls krusts"
+
+#: widgets/properties/widgets/backgroundstylewidget.cpp:57
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Diagonal"
+msgstr "Diagonāle"
+
+#: widgets/properties/widgets/backgroundstylewidget.cpp:78
+#, kde-format
+msgid "Background Style"
+msgstr "Fona stils"
+
+#: widgets/properties/widgets/colorwidgetbase.cpp:70
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select Custom Color"
+msgstr "Izvēlēties pielāgotu krāsu"
+
+#: widgets/properties/widgets/colorwidgetbase.cpp:119
+#, kde-format
+msgid "Color"
+msgstr "Krāsa"
+
+#: widgets/properties/widgets/cornerrectangletypewidget.cpp:26
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Rounded Corner"
+msgstr "Noapaļots stūris"
+
+#: widgets/properties/widgets/cornerrectangletypewidget.cpp:34
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Pointed Corner"
+msgstr "Smails stūris"
+
+#: widgets/properties/widgets/cornerrectangletypewidget.cpp:53
+#, kde-format
+msgid "Corner Type"
+msgstr "Stūra tips"
+
+#: widgets/properties/widgets/endarrowtypewidget.cpp:20
+#, kde-format
+msgctxt "Name of a property"
+msgid "End Arrow Head"
+msgstr "Beigu bultas gals"
+
+#: widgets/properties/widgets/erasersizewidget.cpp:30
+#, kde-format
+msgid "Eraser Size"
+msgstr "Dzēšgumijas izmērs"
+
+#: widgets/properties/widgets/fontfamilywidget.cpp:79
+#, kde-format
+msgid "Font Family"
+msgstr "Fontu saime"
+
+#: widgets/properties/widgets/fontsizewidget.cpp:39
+#, kde-format
+msgid "Font Size"
+msgstr "Fonta izmērs"
+
+#: widgets/properties/widgets/fontstylewidget.cpp:33
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Bold"
+msgstr "Treknraksts"
+
+#: widgets/properties/widgets/fontstylewidget.cpp:42
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Italic"
+msgstr "Slīpraksts"
+
+#: widgets/properties/widgets/fontstylewidget.cpp:51
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Underlined"
+msgstr "Pasvītrots"
+
+#: widgets/properties/widgets/fontstylewidget.cpp:60
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Strikethrough"
+msgstr "Pārsvītrots"
+
+#: widgets/properties/widgets/fontstylewidget.cpp:83
+#, kde-format
+msgid "Font Style"
+msgstr "Fonta stils"
+
+#: widgets/properties/widgets/liststylewidget.cpp:26
+#, kde-format
+msgid "None"
+msgstr "Nav"
+
+#: widgets/properties/widgets/liststylewidget.cpp:27
+#, kde-format
+msgid "Bullet (Disc)"
+msgstr "Aizzīme (disks)"
+
+#: widgets/properties/widgets/liststylewidget.cpp:28
+#, kde-format
+msgid "Bullet (Circle)"
+msgstr "Aizzīme (aplis)"
+
+#: widgets/properties/widgets/liststylewidget.cpp:29
+#, kde-format
+msgid "Bullet (Square)"
+msgstr "Aizzīme (kvadrāts)"
+
+#: widgets/properties/widgets/liststylewidget.cpp:30
+#, kde-format
+msgid "Numbered (Decimal)"
+msgstr "Numurēts (decimālskaitļi)"
+
+#: widgets/properties/widgets/liststylewidget.cpp:31
+#, kde-format
+msgid "Numbered (Lower Alpha)"
+msgstr "Numurēts (mazie burti)"
+
+#: widgets/properties/widgets/liststylewidget.cpp:32
+#, kde-format
+msgid "Numbered (Upper Alpha)"
+msgstr "Numurēts (lielie burti)"
+
+#: widgets/properties/widgets/liststylewidget.cpp:33
+#, kde-format
+msgid "Numbered (Lower Roman)"
+msgstr "Numurēts (mazie romiešu cipari)"
+
+#: widgets/properties/widgets/liststylewidget.cpp:34
+#, kde-format
+msgid "Numbered (Upper Roman)"
+msgstr "Numurēts (lielie romiešu cipari)"
+
+#: widgets/properties/widgets/liststylewidget.cpp:59
+#, kde-format
+msgid "List Style"
+msgstr "Saraksta stils"
+
+#: widgets/properties/widgets/opacitywidget.cpp:99
+#, kde-format
+msgid "Opacity"
+msgstr "Necaurspīdība"
+
+#: widgets/properties/widgets/startarrowtypewidget.cpp:21
+#, kde-format
+msgctxt "Name of a property"
+msgid "Start Arrow Head"
+msgstr "Sākuma bultas gals"
+
+#: widgets/properties/widgets/stokestylewidget.cpp:35
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Dashed"
+msgstr "Svītrots"
+
+#: widgets/properties/widgets/stokestylewidget.cpp:42
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Dotted"
+msgstr "Punktēts"
+
+#: widgets/properties/widgets/stokestylewidget.cpp:63
+#, kde-format
+msgid "Stroke Style"
+msgstr "Līnijas stils"
+
+#: widgets/properties/widgets/strokecolorwidget.cpp:19
+#, kde-format
+msgid "Stroke Color"
+msgstr "Līnijas krāsa"
+
+#: widgets/properties/widgets/strokewidthwidget.cpp:32
+#, kde-format
+msgid "Thickness"
+msgstr "Biezums"
+
+#: widgets/properties/widgets/textalignmentwidget.cpp:35
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Align Left"
+msgstr "Līdzināt pa kreisi"
+
+#: widgets/properties/widgets/textalignmentwidget.cpp:44
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Align Center"
+msgstr "Centrēt"
+
+#: widgets/properties/widgets/textalignmentwidget.cpp:53
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Align Right"
+msgstr "Līdzināt pa labi"
+
+#: widgets/properties/widgets/textalignmentwidget.cpp:62
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Justify"
+msgstr "Izlīdzināt"
+
+#: widgets/properties/widgets/textalignmentwidget.cpp:100
+#, kde-format
+msgid "Text Alignment"
+msgstr "Teksta līdzinājums"
+
+#: widgets/properties/widgets/zorderwidget.cpp:46
+#, kde-format
+msgid "Order"
+msgstr "Secība"
+
+#: widgets/tools/imagetool.cpp:40
+#, kde-format
+msgid "Image"
+msgstr "Attēls"
+
+#: widgets/tools/imagetool.cpp:59
+#, kde-format
+msgctxt "@title:window"
+msgid "Insert Image"
+msgstr "Ievietot attēlu"
+
+#: widgets/tools/texttool.cpp:152
+#, kde-format
+msgid "ctrl + click to open: %1"
+msgstr "Ctrl + klikšķis, lai atvērtu: %1"
+
+#: widgets/window/window.cpp:214
+#, kde-format
+msgctxt "@title:window %1 is a filename"
+msgid "%1 — Drawy"
+msgstr "%1 — Drawy"
