@@ -168,23 +168,34 @@ TransformHandler::State ResizeTransformHandler::mouseMoved(ApplicationContext *c
         const bool anyItemLocksAspectRatio{std::ranges::any_of(selectedItems, [](const auto &item) {
             return item->lockAspectRatioWhenResizing();
         })};
-        const bool useLocked{
-            (uiContext->appEvent()->modifiers().testFlag(Qt::ShiftModifier) || !context->selectionContext()->hasSameOrientation() || anyItemLocksAspectRatio)
-            && !textWrap};
+        bool hasImage{false};
+        for (const auto &item : selectedItems) {
+            if (item->formType() == Item::FormType::Image) {
+                hasImage = true;
+            }
+        }
+        bool wantsLock{uiContext->appEvent()->modifiers().testFlag(Qt::ShiftModifier)};
+        if (hasImage) {
+            wantsLock = !wantsLock;
+        }
+
+        const bool useLocked{(wantsLock || !context->selectionContext()->hasSameOrientation() || anyItemLocksAspectRatio) && !textWrap};
 
         QRectF dirtyRegion;
         for (const auto &item : selectedItems) {
             dirtyRegion |= item->boundingBox();
             quadtree.deleteItem(item);
-
-            if (useLocked) {
+            if (m_aspectRatioLocked[item]) {
                 item->resize(m_lastLockedTransformUpdate.inverted());
-                item->resize(lockedTransformUpdate);
-                m_aspectRatioLocked[item] = true;
             } else {
                 item->resize(m_lastTransformUpdate.inverted());
+            }
+            if (useLocked) {
+                item->resize(lockedTransformUpdate);
+            } else {
                 item->resize(transformUpdate);
             }
+            m_aspectRatioLocked[item] = useLocked;
 
             if (!item->needsCaching() && item->formType() != Item::FormType::Text) {
                 item->commitTransformation();
