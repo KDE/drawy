@@ -20,7 +20,7 @@ TopWidgets::TopWidgets(ApplicationContext *context, QWidget *parent)
 {
     setSizePolicy(QSizePolicy::Minimum, QSizePolicy::Minimum);
     m_layout->setContentsMargins(0, 0, 0, 0);
-    connect(DrawyGlobalConfig::self(), &DrawyGlobalConfig::configChanged, this, &TopWidgets::updateOrder);
+    connect(DrawyGlobalConfig::self(), &DrawyGlobalConfig::leftHandedModeChanged, this, &TopWidgets::updateOrder);
 }
 
 void TopWidgets::initialize()

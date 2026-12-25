@@ -92,7 +92,7 @@ MainWindow::MainWindow(
         layout->invalidate();
     }};
     placeSideWidgets();
-    connect(DrawyGlobalConfig::self(), &DrawyGlobalConfig::configChanged, this, placeSideWidgets);
+    connect(DrawyGlobalConfig::self(), &DrawyGlobalConfig::leftHandedModeChanged, this, placeSideWidgets);
     layout->setTopWidget(uiContext->topWidgets());
     layout->setTopLeftWidget(uiContext->topLeftWidgets());
     layout->setTopRightWidget(uiContext->topRightWidgets());

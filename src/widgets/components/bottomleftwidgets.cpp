@@ -124,7 +124,7 @@ BottomLeftWidgets::BottomLeftWidgets(ActionManager *actionManager, PageManager *
 
     m_layout->setSpacing(10);
     updateOrder();
-    connect(DrawyGlobalConfig::self(), &DrawyGlobalConfig::configChanged, this, &BottomLeftWidgets::updateOrder);
+    connect(DrawyGlobalConfig::self(), &DrawyGlobalConfig::leftHandedModeChanged, this, &BottomLeftWidgets::updateOrder);
 }
 
 void BottomLeftWidgets::updateOrder()

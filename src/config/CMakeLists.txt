@@ -14,7 +14,7 @@ target_link_libraries(
         KF6::ConfigWidgets
 )
 
-kconfig_add_kcfg_files(drawyconfig drawyglobalconfig.kcfgc)
+kconfig_add_kcfg_files(drawyconfig GENERATE_MOC drawyglobalconfig.kcfgc)
 
 generate_export_header(drawyconfig BASE_NAME DRAWYCONFIG)
 
