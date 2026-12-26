@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: drawy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 00:58+0000\n"
-"PO-Revision-Date: 2026-12-20 13:07+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -330,7 +330,7 @@ msgstr "Jūsu ērtais, bezgalīgais prāta vētras rīks!"
 #, kde-format
 msgctxt "Default unsaved file name"
 msgid "Untitled"
-msgstr "Nenosaukts"
+msgstr "Bez nosaukuma"
 
 #: widgets/context/uicontext.cpp:71
 #, kde-format
@@ -891,7 +891,7 @@ msgstr "Kas jauns"
 #: widgets/keybindings/actionmanager.cpp:594
 #, kde-format
 msgid "Untitled.%1"
-msgstr "Nenosaukts.%1"
+msgstr "Bez nosaukuma.%1"
 
 #: widgets/keybindings/actionmanager.cpp:596
 #: widgets/keybindings/actionmanager.cpp:672
@@ -926,7 +926,7 @@ msgstr "Atvērt datni"
 #: widgets/keybindings/actionmanager.cpp:688
 #, kde-format
 msgid "Untitled.svg"
-msgstr "Nenosaukts.svg"
+msgstr "Bez nosaukuma.svg"
 
 #: widgets/keybindings/actionmanager.cpp:691
 #, kde-format
