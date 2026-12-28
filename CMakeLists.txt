@@ -15,7 +15,7 @@ set(CMAKE_CXX_SCAN_FOR_MODULES OFF)
 
 set(KF_MIN_VERSION "6.25.0")
 set(QT_REQUIRED_VERSION "6.10.0")
-set(KTEXTADDONS_MIN_VERSION "2.1.0")
+set(KTEXTADDONS_MIN_VERSION "2.2.0")
 find_package(ECM ${KF_MIN_VERSION} CONFIG REQUIRED)
 set(CMAKE_MODULE_PATH ${ECM_MODULE_PATH})
 
@@ -95,14 +95,7 @@ set_package_properties(
 )
 
 if(TARGET KF6::TextAddonsWidgets)
-    if(
-        ${KF6CoreAddons_VERSION}
-            VERSION_GREATER_EQUAL
-            6.26.0
-        AND ${KF6TextAddonsWidgets_VERSION}
-            VERSION_GREATER_EQUAL
-            2.1.0
-    )
+    if(${KF6CoreAddons_VERSION} VERSION_GREATER_EQUAL 6.26.0)
         set(HAVE_WHATSNEWSNGSUPPORT TRUE)
     endif()
 endif()
