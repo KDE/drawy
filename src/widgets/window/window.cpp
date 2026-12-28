@@ -44,6 +44,9 @@
 #include <KUserFeedback/NotificationPopup>
 #include <KUserFeedback/Provider>
 #endif
+#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+#include "mcpserver/mcpservermanager.hpp"
+#endif
 using namespace Qt::Literals::StringLiterals;
 
 namespace
@@ -60,6 +63,9 @@ MainWindow::MainWindow(
     , mApplicationContext(new ApplicationContext(this))
 #if WITH_DBUS
     , mManagePowerManagement(new ManagePowerManagement(this))
+#endif
+#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+    , mMcpServerManager(new McpServerManager(mApplicationContext, this))
 #endif
 {
     SpellCheckHighlighter::init();
@@ -131,6 +137,10 @@ MainWindow::MainWindow(
 #if HAVE_KUSERFEEDBACK
     auto userFeedBackNotificationPopup = new KUserFeedback::NotificationPopup(this);
     userFeedBackNotificationPopup->setFeedbackProvider(UserFeedBackManager::self()->userFeedbackProvider());
+#endif
+#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+    connect(uiContext->actionManager(), &ActionManager::settingsChanged, mMcpServerManager, &McpServerManager::reloadConfig);
+    mMcpServerManager->reloadConfig();
 #endif
 }
 

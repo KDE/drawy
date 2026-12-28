@@ -905,7 +905,9 @@ QAction *ActionManager::createToolAction(const Action &actionType, const QString
 void ActionManager::configureSettings()
 {
     ConfigureSettingsDialog dlg(m_context->parentWidget());
-    dlg.exec();
+    if (dlg.exec()) {
+        Q_EMIT settingsChanged();
+    }
 }
 
 void ActionManager::slotUpdateZoomButtons()

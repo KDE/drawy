@@ -18,6 +18,9 @@
 #if HAVE_KUSERFEEDBACK
 #include "userfeedback/configureuserfeedbackwidget.hpp"
 #endif
+#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+#include "mcpserver/configureservermcpwidget.hpp"
+#endif
 
 namespace
 {
@@ -34,6 +37,9 @@ ConfigureSettingsDialog::ConfigureSettingsDialog(QWidget *parent)
 #endif
 #if HAVE_KUSERFEEDBACK
     , mConfigureUserFeedBackWidget(new ConfigureUserFeedbackWidget(this))
+#endif
+#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+    , mConfigureServerMcpWidget(new ConfigureServerMcpWidget(this))
 #endif
 {
     setWindowTitle(i18nc("@title:window", "Configure Drawy"));
@@ -65,6 +71,12 @@ ConfigureSettingsDialog::ConfigureSettingsDialog(QWidget *parent)
     mConfigureUserFeedBackWidgetPage = new KPageWidgetItem(mConfigureUserFeedBackWidget, userFeedBackPageName);
     mConfigureUserFeedBackWidgetPage->setIcon(QIcon::fromTheme(u"preferences-other"_s));
     addPage(mConfigureUserFeedBackWidgetPage);
+#endif
+#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+    const QString serverMcpPageName = i18nc("@title Preferences page name", "MCP Server");
+    mConfigureServerMcpWidgetPage = new KPageWidgetItem(mConfigureServerMcpWidget, serverMcpPageName);
+    mConfigureServerMcpWidgetPage->setIcon(QIcon::fromTheme(u"preferences-system-network-server"_s));
+    addPage(mConfigureServerMcpWidgetPage);
 #endif
     buttonBox()->setStandardButtons(QDialogButtonBox::Ok | QDialogButtonBox::Cancel | QDialogButtonBox::RestoreDefaults);
 
@@ -105,6 +117,9 @@ void ConfigureSettingsDialog::slotAccepted()
 #if HAVE_KUSERFEEDBACK
     mConfigureUserFeedBackWidget->save();
 #endif
+#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+    mConfigureServerMcpWidget->save();
+#endif
 }
 
 void ConfigureSettingsDialog::load()
@@ -116,6 +131,9 @@ void ConfigureSettingsDialog::load()
 #endif
 #if HAVE_KUSERFEEDBACK
     mConfigureUserFeedBackWidget->load();
+#endif
+#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+    mConfigureServerMcpWidget->load();
 #endif
 }
 
@@ -129,6 +147,9 @@ void ConfigureSettingsDialog::slotRestoreDefaults()
 #endif
 #if HAVE_KUSERFEEDBACK
     mConfigureUserFeedBackWidget->restoreToDefaults();
+#endif
+#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+    mConfigureServerMcpWidget->restoreToDefaults();
 #endif
 }
 

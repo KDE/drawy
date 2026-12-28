@@ -312,6 +312,24 @@ if(TARGET KF6::TextAddonsWidgets)
     target_link_libraries(libdrawywidgets PUBLIC KF6::TextAddonsWidgets)
 endif()
 
+if(HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL)
+    target_sources(
+        libdrawywidgets
+        PRIVATE
+            mcpserver/mcpservermanager.cpp
+            mcpserver/mcpservermanager.hpp
+            mcpserver/common/toolbase.cpp
+            mcpserver/common/toolbase.hpp
+            dialog/mcpserver/configureservermcpwidget.cpp
+            dialog/mcpserver/configureservermcpwidget.hpp
+    )
+    target_link_libraries(libdrawywidgets PUBLIC KF6::TextAutoGenerateTextMcpProtocolWidgets)
+
+    ecm_qt_declare_logging_category(libdrawywidgets HEADER drawy_mcp_server_debug.h IDENTIFIER DRAWY_MCP_SERVER_LOG
+        CATEGORY_NAME org.kde.drawy_mcp_server DESCRIPTION "drawy (mcp server)" EXPORT DRAWY
+    )
+endif()
+
 # precompiled headers support
 if(ENABLE_PCH)
     target_precompile_headers(

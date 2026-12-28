@@ -13,6 +13,9 @@ class ConfigureMiscWidget;
 class ConfigureUserFeedbackWidget;
 #endif
 class ConfigureInputWidget;
+#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+class ConfigureServerMcpWidget;
+#endif
 namespace Sonnet
 {
 class ConfigWidget;
@@ -44,5 +47,9 @@ private:
 #if HAVE_KUSERFEEDBACK
     KPageWidgetItem *mConfigureUserFeedBackWidgetPage = nullptr;
     ConfigureUserFeedbackWidget *const mConfigureUserFeedBackWidget = nullptr;
+#endif
+#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+    ConfigureServerMcpWidget *const mConfigureServerMcpWidget;
+    KPageWidgetItem *mConfigureServerMcpWidgetPage = nullptr;
 #endif
 };

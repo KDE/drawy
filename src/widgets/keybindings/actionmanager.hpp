@@ -86,6 +86,9 @@ public:
     void activatePage(int index);
     void deletePage(int index);
 
+Q_SIGNALS:
+    void settingsChanged();
+
 private:
     void zoomIn();
     void zoomOut();

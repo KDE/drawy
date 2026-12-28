@@ -16,6 +16,7 @@ set(CMAKE_CXX_SCAN_FOR_MODULES OFF)
 set(KF_MIN_VERSION "6.25.0")
 set(QT_REQUIRED_VERSION "6.10.0")
 set(KTEXTADDONS_MIN_VERSION "2.2.0")
+set(KTEXTADDONS_MCP_MIN_VERSION "2.3.46")
 find_package(ECM ${KF_MIN_VERSION} CONFIG REQUIRED)
 set(CMAKE_MODULE_PATH ${ECM_MODULE_PATH})
 
@@ -98,6 +99,25 @@ if(TARGET KF6::TextAddonsWidgets)
     if(${KF6CoreAddons_VERSION} VERSION_GREATER_EQUAL 6.26.0)
         set(HAVE_WHATSNEWSNGSUPPORT TRUE)
     endif()
+endif()
+
+option(OPTION_ADD_AUTOGENERATETEXT_MCP_PROTOCOL "Allow to build with mcp protocol server support (experimental)" ON)
+if(OPTION_ADD_AUTOGENERATETEXT_MCP_PROTOCOL)
+    find_package(KF6TextAutoGenerateTextMcpProtocolWidgets ${KTEXTADDONS_MCP_MIN_VERSION} CONFIG)
+    set_package_properties(
+        KF6TextAutoGenerateTextMcpProtocolWidgets
+        PROPERTIES
+            DESCRIPTION
+                "Use MCP server protocol"
+            TYPE
+                OPTIONAL
+            PURPOSE
+                "Required for building mcp protocol server"
+    )
+endif()
+
+if(TARGET KF6::TextAutoGenerateTextMcpProtocolWidgets)
+    set(HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL TRUE)
 endif()
 
 # shall we use DBus?

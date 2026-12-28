@@ -13,6 +13,9 @@
 class AutoSaveJob;
 class ApplicationContext;
 class ManagePowerManagement;
+#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+class McpServerManager;
+#endif
 class LIBDRAWYWIDGETS_EXPORT MainWindow : public QWidget
 {
     Q_OBJECT
@@ -46,5 +49,8 @@ private:
     ApplicationContext *const mApplicationContext;
 #if WITH_DBUS
     ManagePowerManagement *const mManagePowerManagement;
+#endif
+#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+    McpServerManager *const mMcpServerManager;
 #endif
 };

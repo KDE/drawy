@@ -86,3 +86,6 @@ set_tests_properties(
 add_drawy_unittest(cornerrectangletypewidgettest.cpp)
 add_drawy_unittest(customelementswidgettest.cpp)
 add_drawy_unittest(customelementslistviewtest.cpp)
+if(HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL)
+    add_drawy_unittest(configureservermcpwidgettest.cpp)
+endif()
