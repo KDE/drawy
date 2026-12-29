@@ -18,6 +18,11 @@
 #include "drawycommandlineparser.hpp"
 #include "window/window.hpp"
 
+#ifdef HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+#include "mcpserver/mcpservermanager.hpp"
+#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerCommandLineParser>
+#endif
+
 // signal handler for SIGINT & SIGTERM
 #ifdef Q_OS_UNIX
 #include <KSignalHandler>
@@ -58,7 +63,14 @@ int main(int argc, char *argv[])
 
     QCommandLineParser parser;
     aboutData.setupCommandLine(&parser);
-    const DrawyCommandLineParser commandLineParser(&parser);
+    const DrawyCommandLineParser drawyCommandLineParser(&parser);
+
+#ifdef HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+    using TextAutoGenerateTextMcpProtocolCore::McpProtocolServerCommandLineParser;
+    McpProtocolServerCommandLineParser::Options options = McpProtocolServerCommandLineParser::Option::Url | McpProtocolServerCommandLineParser::Option::Replace
+        | McpProtocolServerCommandLineParser::Option::SelfTest;
+    const McpProtocolServerCommandLineParser commandLineParser(&parser, options);
+#endif
 
     parser.addPositionalArgument(QStringLiteral("file"), i18nc("@info:shell", "An optional argument 'file' "), QStringLiteral("[file]"));
     parser.setApplicationDescription(i18n("Your handy, infinite brainstorming tool!"));
@@ -67,10 +79,17 @@ int main(int argc, char *argv[])
     aboutData.processCommandLine(&parser);
 
 #if HAVE_KUSERFEEDBACK
-    if (parser.isSet(commandLineParser.optionParserFromEnum(DrawyCommandLineParser::OptionParser::FeedBack))) {
+    if (parser.isSet(drawyCommandLineParser.optionParserFromEnum(DrawyCommandLineParser::OptionParser::FeedBack))) {
         auto userFeedback = new DrawyUserFeedbackProvider;
         QTextStream(stdout) << userFeedback->describeDataSources() << '\n';
         delete userFeedback;
+        return 0;
+    }
+#endif
+#ifdef HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+    if (commandLineParser.toolsOptionRequested()) {
+        const McpServerManager manager(nullptr);
+        commandLineParser.printRequestedTools(manager.tools());
         return 0;
     }
 #endif
@@ -82,10 +101,10 @@ int main(int argc, char *argv[])
         aboutData.releases()
 #endif
     );
-    if (parser.isSet(commandLineParser.optionParserFromEnum(DrawyCommandLineParser::OptionParser::FullScreen))) {
+    if (parser.isSet(drawyCommandLineParser.optionParserFromEnum(DrawyCommandLineParser::OptionParser::FullScreen))) {
         w->viewFullScreen(true);
     }
-    if (parser.isSet(commandLineParser.optionParserFromEnum(DrawyCommandLineParser::OptionParser::Debug))) {
+    if (parser.isSet(drawyCommandLineParser.optionParserFromEnum(DrawyCommandLineParser::OptionParser::Debug))) {
         w->activeDebug();
     }
 
