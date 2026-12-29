@@ -4,10 +4,11 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 #pragma once
+#include "libdrawywidgets_export.h"
 
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerProtocolManager>
 class ApplicationContext;
-class McpServerManager : public TextAutoGenerateTextMcpProtocolCore::McpProtocolServerProtocolManager
+class LIBDRAWYWIDGETS_EXPORT McpServerManager : public TextAutoGenerateTextMcpProtocolCore::McpProtocolServerProtocolManager
 {
     Q_OBJECT
 public:
