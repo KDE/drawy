@@ -8,7 +8,11 @@
 #include "config-drawy.hpp"
 #include "drawy_mcp_server_debug.h"
 #include "drawyglobalconfig.h"
+#include "mcpserver/addpage/addpagetool.hpp"
 #include "mcpserver/getcurrentfilename/getcurrentfilenametool.hpp"
+#include "mcpserver/getpagecount/getpagecounttool.hpp"
+#include "mcpserver/removepage/removepagetool.hpp"
+#include "mcpserver/renamepage/renamepagetool.hpp"
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KSharedConfig>
@@ -33,6 +37,10 @@ McpServerManager::McpServerManager(ApplicationContext *context, QObject *parent)
     });
 
     addTool(std::make_unique<GetCurrentFileNameTool>(mApplicationContext));
+    addTool(std::make_unique<GetPageCountTool>(mApplicationContext));
+    addTool(std::make_unique<AddPageTool>(mApplicationContext));
+    addTool(std::make_unique<RemovePageTool>(mApplicationContext));
+    addTool(std::make_unique<RenamePageTool>(mApplicationContext));
 }
 
 McpServerManager::~McpServerManager() = default;

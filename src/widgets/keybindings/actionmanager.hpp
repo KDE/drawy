@@ -84,7 +84,9 @@ public:
     void loadFile(const QString &fileName);
 
     void activatePage(int index);
+    void addPage(const QString &name = {});
     void deletePage(int index);
+    void removePage(int index);
 
 Q_SIGNALS:
     void settingsChanged();

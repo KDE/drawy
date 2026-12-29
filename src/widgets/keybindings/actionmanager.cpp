@@ -16,6 +16,7 @@
 #include <QFileDialog>
 #include <QJsonDocument>
 #include <QMimeData>
+#include <QPointer>
 #include <QXmlStreamWriter>
 #include <memory>
 #include <utility>
@@ -781,10 +782,15 @@ void ActionManager::slotLoadFailed(const QString &fileName)
 
 void ActionManager::slotNewPage()
 {
+    addPage();
+}
+
+void ActionManager::addPage(const QString &name)
+{
     const auto pageManager = m_context->pageManager();
     const int index{pageManager->currentPage() + 1};
     auto page = new Page(m_context);
-    page->setName(Page::defaultName(pageManager->pages().count()));
+    page->setName(name.isEmpty() ? Page::defaultName(pageManager->pages().count()) : name);
     pageManager->insertPage(index, page);
     activatePage(index);
     m_context->setCurrentFileModified(true);
@@ -802,7 +808,7 @@ void ActionManager::deletePage(int index)
         return;
     }
 
-    const Page *page{pageManager->pages().at(index)};
+    const QPointer<Page> page{pageManager->pages().at(index)};
     if (page->quadtree().size() > 0) {
         const int answer = KMessageBox::warningContinueCancel(m_context->parentWidget(),
                                                               i18n("Do you really want to delete the page \"%1\" and its content?", page->name()),
@@ -811,6 +817,20 @@ void ActionManager::deletePage(int index)
         if (answer != KMessageBox::Continue) {
             return;
         }
+        // Pages can be modified by the MCP server while the dialog is open
+        if (!page) {
+            return;
+        }
+        index = pageManager->pages().indexOf(page);
+    }
+    removePage(index);
+}
+
+void ActionManager::removePage(int index)
+{
+    const auto pageManager = m_context->pageManager();
+    if (pageManager->pages().count() <= 1 || index < 0 || index >= pageManager->pages().count()) {
+        return;
     }
 
     const bool isCurrentPage{index == pageManager->currentPage()};

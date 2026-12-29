@@ -324,6 +324,14 @@ if(HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL)
             mcpserver/common/toolutils.cpp
             mcpserver/getcurrentfilename/getcurrentfilenametool.cpp
             mcpserver/getcurrentfilename/getcurrentfilenametool.hpp
+            mcpserver/getpagecount/getpagecounttool.cpp
+            mcpserver/getpagecount/getpagecounttool.hpp
+            mcpserver/addpage/addpagetool.cpp
+            mcpserver/addpage/addpagetool.hpp
+            mcpserver/removepage/removepagetool.cpp
+            mcpserver/removepage/removepagetool.hpp
+            mcpserver/renamepage/renamepagetool.cpp
+            mcpserver/renamepage/renamepagetool.hpp
             dialog/mcpserver/configureservermcpwidget.cpp
             dialog/mcpserver/configureservermcpwidget.hpp
     )

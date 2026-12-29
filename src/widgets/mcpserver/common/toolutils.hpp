@@ -18,6 +18,7 @@ namespace ToolUtils
 {
 enum TitleType : uint8_t {
     File,
+    Page,
 };
 
 void addToolMeta(TextAutoGenerateTextMcpProtocolCore::McpProtocolTool &tool, TitleType type);

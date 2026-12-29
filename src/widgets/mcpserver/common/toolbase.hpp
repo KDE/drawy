@@ -16,5 +16,8 @@ public:
 protected:
     [[nodiscard]] bool askModify() const override;
 
+    // Returns index of the "page" argument, or -1 when it's invalid (call is then answered with an error)
+    [[nodiscard]] int pageIndexFromArguments(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call) const;
+
     ApplicationContext *const mApplicationContext;
 };
