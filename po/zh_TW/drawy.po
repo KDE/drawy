@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-20 00:58+0000\n"
+"POT-Creation-Date: 2026-12-29 00:56+0000\n"
 "PO-Revision-Date: 2026-12-15 21:03+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -427,37 +427,43 @@ msgctxt ""
 msgid "Giving a presentation"
 msgstr "正在做簡報"
 
-#: widgets/dialog/configuresettingsdialog.cpp:39
+#: widgets/dialog/configuresettingsdialog.cpp:45
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Drawy"
 msgstr "設定 Drawy"
 
-#: widgets/dialog/configuresettingsdialog.cpp:42
+#: widgets/dialog/configuresettingsdialog.cpp:48
 #, kde-format
 msgid "General"
 msgstr "一般"
 
-#: widgets/dialog/configuresettingsdialog.cpp:47
+#: widgets/dialog/configuresettingsdialog.cpp:53
 #, kde-format
 msgid "Input"
 msgstr "輸入"
 
-#: widgets/dialog/configuresettingsdialog.cpp:52
+#: widgets/dialog/configuresettingsdialog.cpp:58
 #, kde-format
 msgid "Spell Checking"
 msgstr "拼字檢查"
 
-#: widgets/dialog/configuresettingsdialog.cpp:58
+#: widgets/dialog/configuresettingsdialog.cpp:64
 #, kde-format
 msgid "Misc"
 msgstr "雜項"
 
-#: widgets/dialog/configuresettingsdialog.cpp:64
+#: widgets/dialog/configuresettingsdialog.cpp:70
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "User Feedback"
 msgstr "使用者回饋"
+
+#: widgets/dialog/configuresettingsdialog.cpp:76
+#, kde-format
+msgctxt "@title Preferences page name"
+msgid "MCP Server"
+msgstr ""
 
 #: widgets/dialog/general/autosavewidget.cpp:23
 #, kde-format
@@ -631,6 +637,18 @@ msgstr "會選取大部分在選取方塊裡面的項目"
 msgctxt "@info:tooltip"
 msgid "Any item touching the selection box will be selected"
 msgstr "會選取任何有碰到選取方塊的項目"
+
+#: widgets/dialog/mcpserver/configureservermcpwidget.cpp:19
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable"
+msgstr ""
+
+#: widgets/dialog/mcpserver/configureservermcpwidget.cpp:20
+#, kde-format
+msgctxt "@option:check"
+msgid "Ask confirmation before running tools which modify data"
+msgstr ""
 
 #: widgets/dialog/misc/powermanagerwidget.cpp:14
 #, kde-format
@@ -977,6 +995,11 @@ msgctxt "@title:window"
 msgid "Delete Page"
 msgstr "刪除頁面"
 
+#: widgets/mcpserver/mcpservermanager.cpp:28
+#, kde-format
+msgid "Manage drawings from Drawy"
+msgstr ""
+
 #: widgets/page/page.cpp:44
 #, kde-format
 msgctxt "@label default page name"
@@ -1317,7 +1340,7 @@ msgstr "插入影像"
 msgid "ctrl + click to open: %1"
 msgstr "Ctrl + 點擊來開啟：%1"
 
-#: widgets/window/window.cpp:214
+#: widgets/window/window.cpp:224
 #, kde-format
 msgctxt "@title:window %1 is a filename"
 msgid "%1 — Drawy"

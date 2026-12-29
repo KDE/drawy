@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-20 00:58+0000\n"
+"POT-Creation-Date: 2026-12-29 00:56+0000\n"
 "PO-Revision-Date: 2026-12-20 09:40-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -428,37 +428,43 @@ msgctxt ""
 msgid "Giving a presentation"
 msgstr "Mostrar uma apresentação"
 
-#: widgets/dialog/configuresettingsdialog.cpp:39
+#: widgets/dialog/configuresettingsdialog.cpp:45
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Drawy"
 msgstr "Configurar Drawy"
 
-#: widgets/dialog/configuresettingsdialog.cpp:42
+#: widgets/dialog/configuresettingsdialog.cpp:48
 #, kde-format
 msgid "General"
 msgstr "Geral"
 
-#: widgets/dialog/configuresettingsdialog.cpp:47
+#: widgets/dialog/configuresettingsdialog.cpp:53
 #, kde-format
 msgid "Input"
 msgstr "Entrada"
 
-#: widgets/dialog/configuresettingsdialog.cpp:52
+#: widgets/dialog/configuresettingsdialog.cpp:58
 #, kde-format
 msgid "Spell Checking"
 msgstr "Verificação ortográfica"
 
-#: widgets/dialog/configuresettingsdialog.cpp:58
+#: widgets/dialog/configuresettingsdialog.cpp:64
 #, kde-format
 msgid "Misc"
 msgstr "Diversos"
 
-#: widgets/dialog/configuresettingsdialog.cpp:64
+#: widgets/dialog/configuresettingsdialog.cpp:70
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "User Feedback"
 msgstr "Feedback do usuário"
+
+#: widgets/dialog/configuresettingsdialog.cpp:76
+#, kde-format
+msgctxt "@title Preferences page name"
+msgid "MCP Server"
+msgstr ""
 
 #: widgets/dialog/general/autosavewidget.cpp:23
 #, kde-format
@@ -639,6 +645,18 @@ msgstr ""
 msgctxt "@info:tooltip"
 msgid "Any item touching the selection box will be selected"
 msgstr "Qualquer item que tocar a caixa de seleção será selecionado"
+
+#: widgets/dialog/mcpserver/configureservermcpwidget.cpp:19
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable"
+msgstr ""
+
+#: widgets/dialog/mcpserver/configureservermcpwidget.cpp:20
+#, kde-format
+msgctxt "@option:check"
+msgid "Ask confirmation before running tools which modify data"
+msgstr ""
 
 #: widgets/dialog/misc/powermanagerwidget.cpp:14
 #, kde-format
@@ -983,6 +1001,11 @@ msgctxt "@title:window"
 msgid "Delete Page"
 msgstr "Excluir página"
 
+#: widgets/mcpserver/mcpservermanager.cpp:28
+#, kde-format
+msgid "Manage drawings from Drawy"
+msgstr ""
+
 #: widgets/page/page.cpp:44
 #, kde-format
 msgctxt "@label default page name"
@@ -1323,7 +1346,7 @@ msgstr "Inserir imagem"
 msgid "ctrl + click to open: %1"
 msgstr "ctrl + clique para abrir: %1"
 
-#: widgets/window/window.cpp:214
+#: widgets/window/window.cpp:224
 #, kde-format
 msgctxt "@title:window %1 is a filename"
 msgid "%1 — Drawy"

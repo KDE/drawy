@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-20 00:58+0000\n"
+"POT-Creation-Date: 2026-12-29 00:56+0000\n"
 "PO-Revision-Date: 2026-12-20 09:54+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -428,37 +428,43 @@ msgctxt ""
 msgid "Giving a presentation"
 msgstr "Izvajanje predstavitve"
 
-#: widgets/dialog/configuresettingsdialog.cpp:39
+#: widgets/dialog/configuresettingsdialog.cpp:45
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Drawy"
 msgstr "Konfiguriraj Drawy"
 
-#: widgets/dialog/configuresettingsdialog.cpp:42
+#: widgets/dialog/configuresettingsdialog.cpp:48
 #, kde-format
 msgid "General"
 msgstr "Splošno"
 
-#: widgets/dialog/configuresettingsdialog.cpp:47
+#: widgets/dialog/configuresettingsdialog.cpp:53
 #, kde-format
 msgid "Input"
 msgstr "Vhod"
 
-#: widgets/dialog/configuresettingsdialog.cpp:52
+#: widgets/dialog/configuresettingsdialog.cpp:58
 #, kde-format
 msgid "Spell Checking"
 msgstr "Preverjanje črkovanja"
 
-#: widgets/dialog/configuresettingsdialog.cpp:58
+#: widgets/dialog/configuresettingsdialog.cpp:64
 #, kde-format
 msgid "Misc"
 msgstr "Razno"
 
-#: widgets/dialog/configuresettingsdialog.cpp:64
+#: widgets/dialog/configuresettingsdialog.cpp:70
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "User Feedback"
 msgstr "Povratne informacije uporabnika"
+
+#: widgets/dialog/configuresettingsdialog.cpp:76
+#, kde-format
+msgctxt "@title Preferences page name"
+msgid "MCP Server"
+msgstr ""
 
 #: widgets/dialog/general/autosavewidget.cpp:23
 #, kde-format
@@ -636,6 +642,18 @@ msgstr "Izbrani bodo elementi, ki so večinoma znotraj izbirnega okvirja"
 msgctxt "@info:tooltip"
 msgid "Any item touching the selection box will be selected"
 msgstr "Izbran bo vsak element, ki se dotika izbirnega polja"
+
+#: widgets/dialog/mcpserver/configureservermcpwidget.cpp:19
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable"
+msgstr ""
+
+#: widgets/dialog/mcpserver/configureservermcpwidget.cpp:20
+#, kde-format
+msgctxt "@option:check"
+msgid "Ask confirmation before running tools which modify data"
+msgstr ""
 
 #: widgets/dialog/misc/powermanagerwidget.cpp:14
 #, kde-format
@@ -980,6 +998,11 @@ msgctxt "@title:window"
 msgid "Delete Page"
 msgstr "Izbriši stran"
 
+#: widgets/mcpserver/mcpservermanager.cpp:28
+#, kde-format
+msgid "Manage drawings from Drawy"
+msgstr ""
+
 #: widgets/page/page.cpp:44
 #, kde-format
 msgctxt "@label default page name"
@@ -1320,7 +1343,7 @@ msgstr "Vstavi sliko"
 msgid "ctrl + click to open: %1"
 msgstr "ctrl + klik za odpiranje: %1"
 
-#: widgets/window/window.cpp:214
+#: widgets/window/window.cpp:224
 #, kde-format
 msgctxt "@title:window %1 is a filename"
 msgid "%1 — Drawy"

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-20 00:58+0000\n"
+"POT-Creation-Date: 2026-12-29 00:56+0000\n"
 "PO-Revision-Date: 2026-01-01 18:35\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -427,37 +427,43 @@ msgctxt ""
 msgid "Giving a presentation"
 msgstr "正在进行演示"
 
-#: widgets/dialog/configuresettingsdialog.cpp:39
+#: widgets/dialog/configuresettingsdialog.cpp:45
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Drawy"
 msgstr "配置 Drawy"
 
-#: widgets/dialog/configuresettingsdialog.cpp:42
+#: widgets/dialog/configuresettingsdialog.cpp:48
 #, kde-format
 msgid "General"
 msgstr "常规设置"
 
-#: widgets/dialog/configuresettingsdialog.cpp:47
+#: widgets/dialog/configuresettingsdialog.cpp:53
 #, kde-format
 msgid "Input"
 msgstr "输入"
 
-#: widgets/dialog/configuresettingsdialog.cpp:52
+#: widgets/dialog/configuresettingsdialog.cpp:58
 #, kde-format
 msgid "Spell Checking"
 msgstr "拼写检查"
 
-#: widgets/dialog/configuresettingsdialog.cpp:58
+#: widgets/dialog/configuresettingsdialog.cpp:64
 #, kde-format
 msgid "Misc"
 msgstr "杂项"
 
-#: widgets/dialog/configuresettingsdialog.cpp:64
+#: widgets/dialog/configuresettingsdialog.cpp:70
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "User Feedback"
 msgstr "用户反馈"
+
+#: widgets/dialog/configuresettingsdialog.cpp:76
+#, kde-format
+msgctxt "@title Preferences page name"
+msgid "MCP Server"
+msgstr ""
 
 #: widgets/dialog/general/autosavewidget.cpp:23
 #, kde-format
@@ -631,6 +637,18 @@ msgstr "大部分面积位于选区内的元素会被选中"
 msgctxt "@info:tooltip"
 msgid "Any item touching the selection box will be selected"
 msgstr "任何触碰到选区的元素都会被选中"
+
+#: widgets/dialog/mcpserver/configureservermcpwidget.cpp:19
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable"
+msgstr ""
+
+#: widgets/dialog/mcpserver/configureservermcpwidget.cpp:20
+#, kde-format
+msgctxt "@option:check"
+msgid "Ask confirmation before running tools which modify data"
+msgstr ""
 
 #: widgets/dialog/misc/powermanagerwidget.cpp:14
 #, kde-format
@@ -975,6 +993,11 @@ msgctxt "@title:window"
 msgid "Delete Page"
 msgstr "删除页面"
 
+#: widgets/mcpserver/mcpservermanager.cpp:28
+#, kde-format
+msgid "Manage drawings from Drawy"
+msgstr ""
+
 #: widgets/page/page.cpp:44
 #, kde-format
 msgctxt "@label default page name"
@@ -1315,7 +1338,7 @@ msgstr "插入图片"
 msgid "ctrl + click to open: %1"
 msgstr "Ctrl+单击打开：%1"
 
-#: widgets/window/window.cpp:214
+#: widgets/window/window.cpp:224
 #, kde-format
 msgctxt "@title:window %1 is a filename"
 msgid "%1 — Drawy"
