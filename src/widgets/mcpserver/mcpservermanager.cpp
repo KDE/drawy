@@ -8,6 +8,7 @@
 #include "config-drawy.hpp"
 #include "drawy_mcp_server_debug.h"
 #include "drawyglobalconfig.h"
+#include "mcpserver/getcurrentfilename/getcurrentfilenametool.hpp"
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KSharedConfig>
@@ -31,7 +32,7 @@ McpServerManager::McpServerManager(ApplicationContext *context, QObject *parent)
         qCDebug(DRAWY_MCP_SERVER_LOG) << message;
     });
 
-    // TODO add tools: addTool(std::make_unique<MyTool>(mApplicationContext));
+    addTool(std::make_unique<GetCurrentFileNameTool>(mApplicationContext));
 }
 
 McpServerManager::~McpServerManager() = default;

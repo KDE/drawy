@@ -320,6 +320,10 @@ if(HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL)
             mcpserver/mcpservermanager.hpp
             mcpserver/common/toolbase.cpp
             mcpserver/common/toolbase.hpp
+            mcpserver/common/toolutils.hpp
+            mcpserver/common/toolutils.cpp
+            mcpserver/getcurrentfilename/getcurrentfilenametool.cpp
+            mcpserver/getcurrentfilename/getcurrentfilenametool.hpp
             dialog/mcpserver/configureservermcpwidget.cpp
             dialog/mcpserver/configureservermcpwidget.hpp
     )
