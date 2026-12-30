@@ -23,7 +23,9 @@ void DrawyCommandLineParserTest::shouldHaveDefaultValues()
 #if HAVE_KUSERFEEDBACK
     QCOMPARE(DrawyCommandLineParser::optionParserFromEnum(DrawyCommandLineParser::OptionParser::FeedBack), u"feedback"_s);
 #endif
+#if !HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
     QCOMPARE(DrawyCommandLineParser::optionParserFromEnum(DrawyCommandLineParser::OptionParser::SelfTest), u"self-test"_s);
+#endif
 }
 
 #include "moc_drawycommandlineparsertest.cpp"

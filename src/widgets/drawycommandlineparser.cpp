@@ -20,9 +20,11 @@ void DrawyCommandLineParser::initializeCommandLine(QCommandLineParser *parser)
 #if HAVE_KUSERFEEDBACK
     parser->addOption(QCommandLineOption(optionParserFromEnum(OptionParser::FeedBack), i18nc("@info:shell", "Lists the available options for user feedback")));
 #endif
+#if !HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
     QCommandLineOption selfTestOption(optionParserFromEnum(OptionParser::SelfTest), QStringLiteral("internal, for automated testing"));
     selfTestOption.setFlags(QCommandLineOption::HiddenFromHelp);
     parser->addOption(selfTestOption);
+#endif
 }
 
 QString DrawyCommandLineParser::optionParserFromEnum(OptionParser e)
@@ -36,8 +38,10 @@ QString DrawyCommandLineParser::optionParserFromEnum(OptionParser e)
     case OptionParser::FeedBack:
         return u"feedback"_s;
 #endif
+#if !HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
     case OptionParser::SelfTest:
         return u"self-test"_s;
+#endif
     }
     return {};
 }

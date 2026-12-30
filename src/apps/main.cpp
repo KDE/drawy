@@ -129,8 +129,11 @@ int main(int argc, char *argv[])
 #endif
 
     w->show();
-
+#if !HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
     if (parser.isSet(DrawyCommandLineParser::optionParserFromEnum(DrawyCommandLineParser::OptionParser::SelfTest))) {
+#else
+    if (commandLineParser.selfTest()) {
+#endif
         QTimer::singleShot(std::chrono::milliseconds(250), &a, &QCoreApplication::quit);
     }
     const int ret = a.exec();

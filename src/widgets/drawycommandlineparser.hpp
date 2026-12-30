@@ -19,7 +19,9 @@ public:
 #if HAVE_KUSERFEEDBACK
         FeedBack,
 #endif
+#if !HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
         SelfTest,
+#endif
     };
     explicit DrawyCommandLineParser(QCommandLineParser *parser);
     ~DrawyCommandLineParser() = default;
