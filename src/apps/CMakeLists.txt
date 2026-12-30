@@ -19,6 +19,10 @@ target_link_libraries(
     drawyconfig
 )
 
+if(HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL)
+    target_link_libraries(drawy KF6::TextAutoGenerateTextMcpProtocolWidgets)
+endif()
+
 file(GLOB_RECURSE DRAWY_ICONS "${PROJECT_SOURCE_DIR}/src/icons/*-apps-drawy.png")
 set(appIcons)
 ecm_add_app_icon(appIcons ICONS "${DRAWY_ICONS}")

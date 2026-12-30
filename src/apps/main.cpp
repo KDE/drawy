@@ -18,7 +18,7 @@
 #include "drawycommandlineparser.hpp"
 #include "window/window.hpp"
 
-#ifdef HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
 #include "mcpserver/mcpservermanager.hpp"
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerCommandLineParser>
 #endif
@@ -65,7 +65,7 @@ int main(int argc, char *argv[])
     aboutData.setupCommandLine(&parser);
     const DrawyCommandLineParser drawyCommandLineParser(&parser);
 
-#ifdef HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
     using TextAutoGenerateTextMcpProtocolCore::McpProtocolServerCommandLineParser;
     McpProtocolServerCommandLineParser::Options options = McpProtocolServerCommandLineParser::Option::Url | McpProtocolServerCommandLineParser::Option::Replace
         | McpProtocolServerCommandLineParser::Option::SelfTest;
@@ -86,7 +86,7 @@ int main(int argc, char *argv[])
         return 0;
     }
 #endif
-#ifdef HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
     if (commandLineParser.toolsOptionRequested()) {
         const McpServerManager manager(nullptr);
         commandLineParser.printRequestedTools(manager.tools());
