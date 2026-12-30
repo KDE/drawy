@@ -5,7 +5,6 @@
  */
 
 #include "drawycommandlineparser.hpp"
-#include "config-drawy.hpp"
 #include <KLocalizedString>
 #include <QCommandLineParser>
 using namespace Qt::Literals::StringLiterals;

@@ -5,6 +5,7 @@
  */
 #pragma once
 
+#include "config-drawy.hpp"
 #include "libdrawywidgets_export.h"
 #include <QString>
 #include <cstdint>
@@ -15,7 +16,9 @@ public:
     enum class OptionParser : uint8_t {
         FullScreen = 0,
         Debug,
+#if HAVE_KUSERFEEDBACK
         FeedBack,
+#endif
         SelfTest,
     };
     explicit DrawyCommandLineParser(QCommandLineParser *parser);
