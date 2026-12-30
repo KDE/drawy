@@ -3,6 +3,9 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "line.hpp"
+#include <QColor>
+#include <QPainter>
+#include <QPen>
 
 #include "common/utils/math.hpp"
 #include "item/itemutils.hpp"

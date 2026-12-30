@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "diamond.hpp"
+#include <QPainter>
 
 #include "drawy_gui_intercept_item_debug.h"
 #include "serializer/diamonddeserializer.hpp"

@@ -7,6 +7,7 @@
 #include "serializer/pngserializer.hpp"
 #include "item/item.hpp"
 #include <QFile>
+#include <QPainter>
 
 #include <QImage>
 

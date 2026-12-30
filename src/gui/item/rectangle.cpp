@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "rectangle.hpp"
+#include <QPainter>
 
 #include "item/itemutils.hpp"
 #include "serializer/rectangledeserializer.hpp"

@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "arrow.hpp"
+#include <QPainter>
 
 #include "arrowutils.hpp"
 #include "common/utils/math.hpp"

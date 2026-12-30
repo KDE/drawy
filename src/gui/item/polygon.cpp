@@ -7,7 +7,10 @@
 #include "item/itemutils.hpp"
 #include "serializer/polygondeserializer.hpp"
 #include "serializer/polygonserializer.hpp"
+#include <QColor>
 #include <QJsonObject>
+#include <QPainter>
+#include <QPen>
 
 PolygonItem::PolygonItem()
 {

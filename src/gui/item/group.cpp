@@ -6,6 +6,7 @@
 #include "common/utils/math.hpp"
 #include "serializer/groupdeserializer.hpp"
 #include "serializer/groupserializer.hpp"
+#include <QPainter>
 
 #include <QJsonObject>
 #include <QVariantHash>

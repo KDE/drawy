@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "renderitems.hpp"
+#include <QPainter>
 
 #include <QPointF>
 #include <QRectF>

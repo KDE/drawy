@@ -7,6 +7,7 @@
 #include "itemdeserializer.hpp"
 #include "drawy_gui_debug.h"
 #include "item/item.hpp"
+#include <QColor>
 #include <QJsonArray>
 #include <QJsonObject>
 #include <utility>

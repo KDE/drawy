@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "linedrawingtool.hpp"
+#include <QPainter>
 
 #include <memory>
 

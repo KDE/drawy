@@ -8,6 +8,7 @@
 #include "triangleserializer.hpp"
 #include <KLocalizedString>
 #include <QJsonObject>
+#include <QPainter>
 #include <QPainterPath>
 using namespace Qt::Literals::StringLiterals;
 

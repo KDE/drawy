@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "selectiontool.hpp"
+#include <QPainter>
 
 #include <QDateTime>
 #include <set>

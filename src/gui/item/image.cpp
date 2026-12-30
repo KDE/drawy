@@ -8,6 +8,7 @@
 #include "serializer/imagedeserializer.hpp"
 #include "serializer/imageserializer.hpp"
 #include <QJsonObject>
+#include <QPainter>
 #include <utility>
 
 ImageItem::ImageItem()

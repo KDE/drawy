@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "text.hpp"
+#include <QPainter>
 
 #include "common/utils/math.hpp"
 #include "common/utils/spellcheckhighlighter.hpp"

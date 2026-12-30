@@ -6,6 +6,7 @@
 #include "serializer/ellipsedeserializer.hpp"
 #include "serializer/ellipseserializer.hpp"
 #include <QJsonObject>
+#include <QPainter>
 #include <QPainterPath>
 
 EllipseItem::EllipseItem()

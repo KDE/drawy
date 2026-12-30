@@ -4,8 +4,8 @@
 
 #pragma once
 #include "libdrawygui_export.h"
-#include <QPainter>
 #include <QRect>
+#include <QTransform>
 #include <unordered_map>
 
 #include "properties/property.hpp"
@@ -13,6 +13,7 @@
 
 class QDebug;
 class QJsonObject;
+class QPainter;
 class LIBDRAWYGUI_EXPORT Item
 {
     Q_GADGET
