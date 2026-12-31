@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: drawy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:04+0000\n"
+"POT-Creation-Date: 2026-12-31 00:57+0000\n"
 "PO-Revision-Date: 2026-04-10 12:00+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -179,13 +179,13 @@ msgstr "Zmeniť štýl zoznamu"
 msgid "Basic Shapes"
 msgstr "Základné tvary"
 
-#: plugins/basicshapes/triangle/triangle.cpp:82
+#: plugins/basicshapes/triangle/triangle.cpp:83
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Triangle"
 msgstr "Trojuholník"
 
-#: plugins/basicshapes/xbox/xbox.cpp:70
+#: plugins/basicshapes/xbox/xbox.cpp:71
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "X Box"
@@ -664,19 +664,19 @@ msgstr "Správca napájania"
 msgid "Disable screenlocker during full screen"
 msgstr "Vypnúť uzamknutie obrazovky počas celej obrazovky"
 
-#: widgets/drawycommandlineparser.cpp:19
+#: widgets/drawycommandlineparser.cpp:18
 #, kde-format
 msgctxt "@info:shell"
 msgid "Fullscreen"
 msgstr "Celá obrazovka"
 
-#: widgets/drawycommandlineparser.cpp:20
+#: widgets/drawycommandlineparser.cpp:19
 #, kde-format
 msgctxt "@info:shell"
 msgid "Activate Debug Mode"
 msgstr "Zadajte užívateľské meno"
 
-#: widgets/drawycommandlineparser.cpp:22
+#: widgets/drawycommandlineparser.cpp:21
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"

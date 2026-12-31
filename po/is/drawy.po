@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:04+0000\n"
+"POT-Creation-Date: 2026-12-31 00:57+0000\n"
 "PO-Revision-Date: 2026-05-06 09:21+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -181,13 +181,13 @@ msgstr "Breyta stíl útlínu"
 msgid "Basic Shapes"
 msgstr "Grunnform"
 
-#: plugins/basicshapes/triangle/triangle.cpp:82
+#: plugins/basicshapes/triangle/triangle.cpp:83
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Triangle"
 msgstr "Þríhyrningur"
 
-#: plugins/basicshapes/xbox/xbox.cpp:70
+#: plugins/basicshapes/xbox/xbox.cpp:71
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "X Box"
@@ -678,19 +678,19 @@ msgstr "Gangstýring"
 msgid "Disable screenlocker during full screen"
 msgstr "Gera skjálæsingu óvirka á meðan verið er á fullum skjá"
 
-#: widgets/drawycommandlineparser.cpp:19
+#: widgets/drawycommandlineparser.cpp:18
 #, kde-format
 msgctxt "@info:shell"
 msgid "Fullscreen"
 msgstr "Fylla skjá"
 
-#: widgets/drawycommandlineparser.cpp:20
+#: widgets/drawycommandlineparser.cpp:19
 #, kde-format
 msgctxt "@info:shell"
 msgid "Activate Debug Mode"
 msgstr "Virkja villuleitarham"
 
-#: widgets/drawycommandlineparser.cpp:22
+#: widgets/drawycommandlineparser.cpp:21
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: drawy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:04+0000\n"
+"POT-Creation-Date: 2026-12-31 00:57+0000\n"
 "PO-Revision-Date: 2026-11-03 09:52+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -182,13 +182,13 @@ msgstr "Canvia l'estil de la llista"
 msgid "Basic Shapes"
 msgstr "Formes bàsiques"
 
-#: plugins/basicshapes/triangle/triangle.cpp:82
+#: plugins/basicshapes/triangle/triangle.cpp:83
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Triangle"
 msgstr "Triangle"
 
-#: plugins/basicshapes/xbox/xbox.cpp:70
+#: plugins/basicshapes/xbox/xbox.cpp:71
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "X Box"
@@ -677,19 +677,19 @@ msgstr "Gestor d'energia"
 msgid "Disable screenlocker during full screen"
 msgstr "Desactiva el bloqueig de la pantalla durant la pantalla completa"
 
-#: widgets/drawycommandlineparser.cpp:19
+#: widgets/drawycommandlineparser.cpp:18
 #, kde-format
 msgctxt "@info:shell"
 msgid "Fullscreen"
 msgstr "Pantalla completa"
 
-#: widgets/drawycommandlineparser.cpp:20
+#: widgets/drawycommandlineparser.cpp:19
 #, kde-format
 msgctxt "@info:shell"
 msgid "Activate Debug Mode"
 msgstr "Activa el mode de depuració"
 
-#: widgets/drawycommandlineparser.cpp:22
+#: widgets/drawycommandlineparser.cpp:21
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"

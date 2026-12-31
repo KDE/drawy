@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:04+0000\n"
-"PO-Revision-Date: 2026-12-29 13:28+0200\n"
+"POT-Creation-Date: 2026-12-31 00:57+0000\n"
+"PO-Revision-Date: 2026-12-30 22:09+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -178,13 +178,13 @@ msgstr "Змінити стиль списку"
 msgid "Basic Shapes"
 msgstr "Базові форми"
 
-#: plugins/basicshapes/triangle/triangle.cpp:82
+#: plugins/basicshapes/triangle/triangle.cpp:83
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Triangle"
 msgstr "Трикутник"
 
-#: plugins/basicshapes/xbox/xbox.cpp:70
+#: plugins/basicshapes/xbox/xbox.cpp:71
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "X Box"
@@ -671,19 +671,19 @@ msgstr "Керування живленням"
 msgid "Disable screenlocker during full screen"
 msgstr "Вимкнути засіб блокування екрана у повноекранному режимі"
 
-#: widgets/drawycommandlineparser.cpp:19
+#: widgets/drawycommandlineparser.cpp:18
 #, kde-format
 msgctxt "@info:shell"
 msgid "Fullscreen"
 msgstr "На весь екран"
 
-#: widgets/drawycommandlineparser.cpp:20
+#: widgets/drawycommandlineparser.cpp:19
 #, kde-format
 msgctxt "@info:shell"
 msgid "Activate Debug Mode"
 msgstr "Задіяти діагностичний режим"
 
-#: widgets/drawycommandlineparser.cpp:22
+#: widgets/drawycommandlineparser.cpp:21
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
@@ -1005,52 +1005,44 @@ msgid "Delete Page"
 msgstr "Вилучення сторінки"
 
 #: widgets/mcpserver/addpage/addpagetool.cpp:30
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Pages"
+#, kde-format
 msgid "Add Page"
-msgstr "Сторінки"
+msgstr "Додати сторінку"
 
 #: widgets/mcpserver/addpage/addpagetool.cpp:42
 #, kde-format
 msgid "Page \"%1\" added at position %2"
-msgstr ""
+msgstr "Сторінку «%1» додано у позиції %2"
 
 #: widgets/mcpserver/common/toolbase.cpp:34
 #, kde-format
 msgid "Invalid page: a position between 1 and %1 is expected"
-msgstr ""
+msgstr "Некоректна сторінка: мало бути вказано позицію від 1 до %1"
 
 #: widgets/mcpserver/common/toolutils.cpp:17
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Save File"
+#, kde-format
 msgid "File"
-msgstr "Збереження файла"
+msgstr "Файл"
 
 #: widgets/mcpserver/common/toolutils.cpp:19
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Pages"
+#, kde-format
 msgid "Page"
-msgstr "Сторінки"
+msgstr "Сторінка"
 
 #: widgets/mcpserver/getcurrentfilename/getcurrentfilenametool.cpp:25
 #, kde-format
 msgid "Get Current File Name"
-msgstr ""
+msgstr "Отримати назву поточного файла"
 
 #: widgets/mcpserver/getcurrentfilename/getcurrentfilenametool.cpp:33
 #, kde-format
 msgid "The current drawing has not been saved to a file yet"
-msgstr ""
+msgstr "Поточне креслення ще не було збережено до файла"
 
 #: widgets/mcpserver/getpagecount/getpagecounttool.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Next Page"
+#, kde-format
 msgid "Get Page Count"
-msgstr "Наступна сторінка"
+msgstr "Отримати кількість сторінок"
 
 #: widgets/mcpserver/mcpservermanager.cpp:33
 #, kde-format
@@ -1058,38 +1050,34 @@ msgid "Manage drawings from Drawy"
 msgstr "Керування кресленнями з Drawy"
 
 #: widgets/mcpserver/removepage/removepagetool.cpp:31
-#, fuzzy, kde-format
-#| msgid "Remove Object"
-#| msgid_plural "Remove %1 Objects"
+#, kde-format
 msgid "Remove Page"
-msgstr "Вилучити %1 об’єкт"
+msgstr "Вилучити сторінку"
 
 #: widgets/mcpserver/removepage/removepagetool.cpp:48
 #, kde-format
 msgid "The last page can not be removed"
-msgstr ""
+msgstr "Не можна вилучати останню сторінку"
 
 #: widgets/mcpserver/removepage/removepagetool.cpp:53
 #, kde-format
 msgid "Page \"%1\" removed"
-msgstr ""
+msgstr "Сторінку «%1» вилучено"
 
 #: widgets/mcpserver/renamepage/renamepagetool.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Manage Pages"
+#, kde-format
 msgid "Rename Page"
-msgstr "Керування сторінками"
+msgstr "Перейменувати сторінку"
 
 #: widgets/mcpserver/renamepage/renamepagetool.cpp:46
 #, kde-format
 msgid "Missing page name"
-msgstr ""
+msgstr "Не вказано назви сторінки"
 
 #: widgets/mcpserver/renamepage/renamepagetool.cpp:50
 #, kde-format
 msgid "Page %1 renamed to \"%2\""
-msgstr ""
+msgstr "Сторінку %1 перейменовано на «%2»"
 
 #: widgets/page/page.cpp:44
 #, kde-format

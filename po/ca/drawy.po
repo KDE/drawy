@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: drawy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:04+0000\n"
-"PO-Revision-Date: 2026-12-29 09:42+0100\n"
+"POT-Creation-Date: 2026-12-31 00:57+0000\n"
+"PO-Revision-Date: 2026-12-30 18:15+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -182,13 +182,13 @@ msgstr "Canvia l'estil de la llista"
 msgid "Basic Shapes"
 msgstr "Formes bàsiques"
 
-#: plugins/basicshapes/triangle/triangle.cpp:82
+#: plugins/basicshapes/triangle/triangle.cpp:83
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Triangle"
 msgstr "Triangle"
 
-#: plugins/basicshapes/xbox/xbox.cpp:70
+#: plugins/basicshapes/xbox/xbox.cpp:71
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "X Box"
@@ -673,19 +673,19 @@ msgstr "Gestor d'energia"
 msgid "Disable screenlocker during full screen"
 msgstr "Desactiva el bloqueig de pantalla durant la pantalla completa"
 
-#: widgets/drawycommandlineparser.cpp:19
+#: widgets/drawycommandlineparser.cpp:18
 #, kde-format
 msgctxt "@info:shell"
 msgid "Fullscreen"
 msgstr "Pantalla completa"
 
-#: widgets/drawycommandlineparser.cpp:20
+#: widgets/drawycommandlineparser.cpp:19
 #, kde-format
 msgctxt "@info:shell"
 msgid "Activate Debug Mode"
 msgstr "Activa el mode de depuració"
 
-#: widgets/drawycommandlineparser.cpp:22
+#: widgets/drawycommandlineparser.cpp:21
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
@@ -1007,52 +1007,44 @@ msgid "Delete Page"
 msgstr "Suprimeix la pàgina"
 
 #: widgets/mcpserver/addpage/addpagetool.cpp:30
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Pages"
+#, kde-format
 msgid "Add Page"
-msgstr "Pàgines"
+msgstr "Afegeix una pàgina"
 
 #: widgets/mcpserver/addpage/addpagetool.cpp:42
 #, kde-format
 msgid "Page \"%1\" added at position %2"
-msgstr ""
+msgstr "S'ha afegit la pàgina «%1» en la posició %2"
 
 #: widgets/mcpserver/common/toolbase.cpp:34
 #, kde-format
 msgid "Invalid page: a position between 1 and %1 is expected"
-msgstr ""
+msgstr "Pàgina no vàlida: s'esperava una posició entre 1 i %1"
 
 #: widgets/mcpserver/common/toolutils.cpp:17
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Save File"
+#, kde-format
 msgid "File"
-msgstr "Desa el fitxer"
+msgstr "Fitxer"
 
 #: widgets/mcpserver/common/toolutils.cpp:19
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Pages"
+#, kde-format
 msgid "Page"
-msgstr "Pàgines"
+msgstr "Pàgina"
 
 #: widgets/mcpserver/getcurrentfilename/getcurrentfilenametool.cpp:25
 #, kde-format
 msgid "Get Current File Name"
-msgstr ""
+msgstr "Obtén el nom de fitxer actual"
 
 #: widgets/mcpserver/getcurrentfilename/getcurrentfilenametool.cpp:33
 #, kde-format
 msgid "The current drawing has not been saved to a file yet"
-msgstr ""
+msgstr "El dibuix actual encara no s'ha desat a un fitxer"
 
 #: widgets/mcpserver/getpagecount/getpagecounttool.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Next Page"
+#, kde-format
 msgid "Get Page Count"
-msgstr "Pàgina següent"
+msgstr "Obté el nombre de pàgines"
 
 #: widgets/mcpserver/mcpservermanager.cpp:33
 #, kde-format
@@ -1060,38 +1052,34 @@ msgid "Manage drawings from Drawy"
 msgstr "Gestiona les dibuixos del Drawy"
 
 #: widgets/mcpserver/removepage/removepagetool.cpp:31
-#, fuzzy, kde-format
-#| msgid "Remove Object"
-#| msgid_plural "Remove %1 Objects"
+#, kde-format
 msgid "Remove Page"
-msgstr "Elimina un objecte"
+msgstr "Elimina la pàgina"
 
 #: widgets/mcpserver/removepage/removepagetool.cpp:48
 #, kde-format
 msgid "The last page can not be removed"
-msgstr ""
+msgstr "No es pot eliminar l'última pàgina"
 
 #: widgets/mcpserver/removepage/removepagetool.cpp:53
 #, kde-format
 msgid "Page \"%1\" removed"
-msgstr ""
+msgstr "S'ha eliminat la pagina «%1»"
 
 #: widgets/mcpserver/renamepage/renamepagetool.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Manage Pages"
+#, kde-format
 msgid "Rename Page"
-msgstr "Gestiona pàgines"
+msgstr "Reanomena una pàgina"
 
 #: widgets/mcpserver/renamepage/renamepagetool.cpp:46
 #, kde-format
 msgid "Missing page name"
-msgstr ""
+msgstr "Manca el nom de la pàgina"
 
 #: widgets/mcpserver/renamepage/renamepagetool.cpp:50
 #, kde-format
 msgid "Page %1 renamed to \"%2\""
-msgstr ""
+msgstr "La pàgina %1 s'ha reanomenat a «%2»"
 
 #: widgets/page/page.cpp:44
 #, kde-format

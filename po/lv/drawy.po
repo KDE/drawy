@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: drawy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:04+0000\n"
-"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"POT-Creation-Date: 2026-12-31 00:57+0000\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -180,13 +180,13 @@ msgstr "Mainīt saraksta stilu"
 msgid "Basic Shapes"
 msgstr "Pamatfigūras"
 
-#: plugins/basicshapes/triangle/triangle.cpp:82
+#: plugins/basicshapes/triangle/triangle.cpp:83
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Triangle"
 msgstr "Trīsstūris"
 
-#: plugins/basicshapes/xbox/xbox.cpp:70
+#: plugins/basicshapes/xbox/xbox.cpp:71
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "X Box"
@@ -466,7 +466,7 @@ msgstr "Lietotāju atsauksmes"
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "MCP Server"
-msgstr ""
+msgstr "MCP serveris"
 
 #: widgets/dialog/general/autosavewidget.cpp:23
 #, kde-format
@@ -648,13 +648,13 @@ msgstr "Tiks atlasīts jebkurš vienums, kas skar atlases rāmi"
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable"
-msgstr ""
+msgstr "Ieslēgt"
 
 #: widgets/dialog/mcpserver/configureservermcpwidget.cpp:20
 #, kde-format
 msgctxt "@option:check"
 msgid "Ask confirmation before running tools which modify data"
-msgstr ""
+msgstr "Prasīt apstiprinājumu, pirms darbina rīkus, kas maina datus"
 
 #: widgets/dialog/misc/powermanagerwidget.cpp:14
 #, kde-format
@@ -666,19 +666,19 @@ msgstr "Enerģijas pārvaldnieks"
 msgid "Disable screenlocker during full screen"
 msgstr "Pilnekrāna režīmā izslēgt ekrāna slēdzēju"
 
-#: widgets/drawycommandlineparser.cpp:19
+#: widgets/drawycommandlineparser.cpp:18
 #, kde-format
 msgctxt "@info:shell"
 msgid "Fullscreen"
 msgstr "Pilnekrāna režīms"
 
-#: widgets/drawycommandlineparser.cpp:20
+#: widgets/drawycommandlineparser.cpp:19
 #, kde-format
 msgctxt "@info:shell"
 msgid "Activate Debug Mode"
 msgstr "Aktivizēt atkļūdošanas režīmu"
 
-#: widgets/drawycommandlineparser.cpp:22
+#: widgets/drawycommandlineparser.cpp:21
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
@@ -1047,7 +1047,7 @@ msgstr "Nākamā lapa"
 #: widgets/mcpserver/mcpservermanager.cpp:33
 #, kde-format
 msgid "Manage drawings from Drawy"
-msgstr ""
+msgstr "Pārvaldīt zīmējumus no „Drawy“"
 
 #: widgets/mcpserver/removepage/removepagetool.cpp:31
 #, fuzzy, kde-format
