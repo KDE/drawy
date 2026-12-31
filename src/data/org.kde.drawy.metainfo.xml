@@ -245,6 +245,14 @@
     <release version="1.2.0" type="snapshot">
       <description>
         <p>Add MCP Server.</p>
+        <p xml:lang="ca">Afegeix un servidor MCP.</p>
+        <p xml:lang="es">Añadir servidor MCP.</p>
+        <p xml:lang="ka">დაემატა MCP სერვერი.</p>
+        <p xml:lang="nl">MCP-server toevoegen.</p>
+        <p xml:lang="pt-BR">Adicionar servidor MCP.</p>
+        <p xml:lang="sl">Dodaj strežnik MCP.</p>
+        <p xml:lang="tr">MCP sunucusu eklendi.</p>
+        <p xml:lang="uk">Додано сервер MCP.</p>
       </description>
     </release>
     <release version="1.1.0" date="2026-12-04">
