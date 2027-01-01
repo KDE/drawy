@@ -4,6 +4,7 @@
 [Desktop Entry]
 Type=Service
 Name=Drawy MCP
+Name[ar]=خادم MCP للسبورة
 Name[ca]=MCP del Drawy
 Name[es]=MCP de Drawy
 Name[ka]=Drawy MCP
@@ -13,6 +14,7 @@ Name[sl]=Drawy MCP
 Name[tr]=Drawy MCP
 Name[uk]=MCP Drawy
 Comment=Control Drawy
+Comment[ar]=التحكم في السبورة
 Comment[ca]=Controla el Drawy
 Comment[es]=Controlar Drawy
 Comment[ka]=Drawy-ის მოართვა
