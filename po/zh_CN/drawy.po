@@ -1009,17 +1009,14 @@ msgid "Invalid page: a position between 1 and %1 is expected"
 msgstr ""
 
 #: widgets/mcpserver/common/toolutils.cpp:17
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Save File"
+#, kde-format
 msgid "File"
-msgstr "保存文件"
+msgstr ""
 
 #: widgets/mcpserver/common/toolutils.cpp:19
-#, fuzzy, kde-format
-#| msgid "Page 1"
+#, kde-format
 msgid "Page"
-msgstr "第 1 页"
+msgstr ""
 
 #: widgets/mcpserver/getcurrentfilename/getcurrentfilenametool.cpp:25
 #, kde-format
@@ -1032,11 +1029,9 @@ msgid "The current drawing has not been saved to a file yet"
 msgstr ""
 
 #: widgets/mcpserver/getpagecount/getpagecounttool.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Next Page"
+#, kde-format
 msgid "Get Page Count"
-msgstr "下一页"
+msgstr ""
 
 #: widgets/mcpserver/mcpservermanager.cpp:33
 #, kde-format
@@ -1044,11 +1039,9 @@ msgid "Manage drawings from Drawy"
 msgstr ""
 
 #: widgets/mcpserver/removepage/removepagetool.cpp:31
-#, fuzzy, kde-format
-#| msgid "Remove Object"
-#| msgid_plural "Remove %1 Objects"
+#, kde-format
 msgid "Remove Page"
-msgstr "移除 %1 个对象"
+msgstr ""
 
 #: widgets/mcpserver/removepage/removepagetool.cpp:48
 #, kde-format
@@ -1061,11 +1054,9 @@ msgid "Page \"%1\" removed"
 msgstr ""
 
 #: widgets/mcpserver/renamepage/renamepagetool.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Manage Pages"
+#, kde-format
 msgid "Rename Page"
-msgstr "管理页面"
+msgstr ""
 
 #: widgets/mcpserver/renamepage/renamepagetool.cpp:46
 #, kde-format

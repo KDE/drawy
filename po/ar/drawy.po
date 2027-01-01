@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: drawy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-31 00:57+0000\n"
-"PO-Revision-Date: 2026-12-24 09:50+0400\n"
+"PO-Revision-Date: 2026-12-31 10:03+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -469,7 +469,7 @@ msgstr "ملاحظات المستخدمين"
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "MCP Server"
-msgstr ""
+msgstr "خادم MCP"
 
 #: widgets/dialog/general/autosavewidget.cpp:23
 #, kde-format
@@ -653,13 +653,13 @@ msgstr "سيُحدد أي عنصر يلامس مربع التحديد"
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable"
-msgstr ""
+msgstr "مكّن"
 
 #: widgets/dialog/mcpserver/configureservermcpwidget.cpp:20
 #, kde-format
 msgctxt "@option:check"
 msgid "Ask confirmation before running tools which modify data"
-msgstr ""
+msgstr "اطلب التأكيد قبل تشغيل الأدوات التي تعدّل البيانات"
 
 #: widgets/dialog/misc/powermanagerwidget.cpp:14
 #, kde-format
@@ -1005,91 +1005,79 @@ msgid "Delete Page"
 msgstr "احذف الصفحة"
 
 #: widgets/mcpserver/addpage/addpagetool.cpp:30
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Pages"
+#, kde-format
 msgid "Add Page"
-msgstr "الصفحات"
+msgstr "أضف صفحة"
 
 #: widgets/mcpserver/addpage/addpagetool.cpp:42
 #, kde-format
 msgid "Page \"%1\" added at position %2"
-msgstr ""
+msgstr "أُضيفت الصفحة \"%1\" في الموضع %2"
 
 #: widgets/mcpserver/common/toolbase.cpp:34
 #, kde-format
 msgid "Invalid page: a position between 1 and %1 is expected"
-msgstr ""
+msgstr "صفحة غير صالحة: يُتوقع موضع بين 1 و%1"
 
 #: widgets/mcpserver/common/toolutils.cpp:17
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Save File"
+#, kde-format
 msgid "File"
-msgstr "احفظ الملفّ"
+msgstr "ملف"
 
 #: widgets/mcpserver/common/toolutils.cpp:19
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Pages"
+#, kde-format
 msgid "Page"
-msgstr "الصفحات"
+msgstr "صفحة"
 
 #: widgets/mcpserver/getcurrentfilename/getcurrentfilenametool.cpp:25
 #, kde-format
 msgid "Get Current File Name"
-msgstr ""
+msgstr "احصل على اسم الملف الحالي"
 
 #: widgets/mcpserver/getcurrentfilename/getcurrentfilenametool.cpp:33
 #, kde-format
 msgid "The current drawing has not been saved to a file yet"
-msgstr ""
+msgstr "لم يُحفظ الرسم الحالي في ملف بعد"
 
 #: widgets/mcpserver/getpagecount/getpagecounttool.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Next Page"
+#, kde-format
 msgid "Get Page Count"
-msgstr "الصفحة التالية"
+msgstr "احصل على عدد الصفحات"
 
 #: widgets/mcpserver/mcpservermanager.cpp:33
 #, kde-format
 msgid "Manage drawings from Drawy"
-msgstr ""
+msgstr "أدر الرسومات من السبورة"
 
 #: widgets/mcpserver/removepage/removepagetool.cpp:31
-#, fuzzy, kde-format
-#| msgid "Remove Object"
-#| msgid_plural "Remove %1 Objects"
+#, kde-format
 msgid "Remove Page"
-msgstr "أزل كائن"
+msgstr "أزل صفحة"
 
 #: widgets/mcpserver/removepage/removepagetool.cpp:48
 #, kde-format
 msgid "The last page can not be removed"
-msgstr ""
+msgstr "لا يمكن إزالة الصفحة الأخيرة"
 
 #: widgets/mcpserver/removepage/removepagetool.cpp:53
 #, kde-format
 msgid "Page \"%1\" removed"
-msgstr ""
+msgstr "أُزيلت الصفحة \"%1\""
 
 #: widgets/mcpserver/renamepage/renamepagetool.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Manage Pages"
+#, kde-format
 msgid "Rename Page"
-msgstr "أدِر الصفحات"
+msgstr "أعد تسمية صفحة"
 
 #: widgets/mcpserver/renamepage/renamepagetool.cpp:46
 #, kde-format
 msgid "Missing page name"
-msgstr ""
+msgstr "اسم الصفحة مفقود"
 
 #: widgets/mcpserver/renamepage/renamepagetool.cpp:50
 #, kde-format
 msgid "Page %1 renamed to \"%2\""
-msgstr ""
+msgstr "أُعيدت تسمية الصفحة %1 إلى \"%2\""
 
 #: widgets/page/page.cpp:44
 #, kde-format
