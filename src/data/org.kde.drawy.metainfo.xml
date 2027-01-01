@@ -245,6 +245,7 @@
     <release version="1.2.0" type="snapshot">
       <description>
         <p>Add MCP Server.</p>
+        <p xml:lang="ar">إضافة خادم MCP.</p>
         <p xml:lang="ca">Afegeix un servidor MCP.</p>
         <p xml:lang="es">Añadir servidor MCP.</p>
         <p xml:lang="ka">დაემატა MCP სერვერი.</p>
