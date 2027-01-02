@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: drawy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-31 00:57+0000\n"
-"PO-Revision-Date: 2026-12-20 07:46+0200\n"
+"PO-Revision-Date: 2026-12-31 07:45+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -466,7 +466,7 @@ msgstr "Обратная связь"
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "MCP Server"
-msgstr ""
+msgstr "Сервер MCP"
 
 #: widgets/dialog/general/autosavewidget.cpp:23
 #, kde-format
@@ -648,13 +648,14 @@ msgstr "Будет выделен любой объект, которого ка
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable"
-msgstr ""
+msgstr "Включить"
 
 #: widgets/dialog/mcpserver/configureservermcpwidget.cpp:20
 #, kde-format
 msgctxt "@option:check"
 msgid "Ask confirmation before running tools which modify data"
 msgstr ""
+"Запрашивать подтверждение перед запуском инструментов, изменяющих данные"
 
 #: widgets/dialog/misc/powermanagerwidget.cpp:14
 #, kde-format
@@ -1000,91 +1001,79 @@ msgid "Delete Page"
 msgstr "Удаление страницы"
 
 #: widgets/mcpserver/addpage/addpagetool.cpp:30
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Pages"
+#, kde-format
 msgid "Add Page"
-msgstr "Страницы"
+msgstr "Добавление страницы"
 
 #: widgets/mcpserver/addpage/addpagetool.cpp:42
 #, kde-format
 msgid "Page \"%1\" added at position %2"
-msgstr ""
+msgstr "Страница «%1» добавлена на позицию %2"
 
 #: widgets/mcpserver/common/toolbase.cpp:34
 #, kde-format
 msgid "Invalid page: a position between 1 and %1 is expected"
-msgstr ""
+msgstr "Недопустимая страница: ожидается позиция от 1 до %1"
 
 #: widgets/mcpserver/common/toolutils.cpp:17
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Save File"
+#, kde-format
 msgid "File"
-msgstr "Сохранение файла"
+msgstr "Файл"
 
 #: widgets/mcpserver/common/toolutils.cpp:19
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Pages"
+#, kde-format
 msgid "Page"
-msgstr "Страницы"
+msgstr "Страница"
 
 #: widgets/mcpserver/getcurrentfilename/getcurrentfilenametool.cpp:25
 #, kde-format
 msgid "Get Current File Name"
-msgstr ""
+msgstr "Имя текущего файла"
 
 #: widgets/mcpserver/getcurrentfilename/getcurrentfilenametool.cpp:33
 #, kde-format
 msgid "The current drawing has not been saved to a file yet"
-msgstr ""
+msgstr "Текущий рисунок ещё не сохранён в файл"
 
 #: widgets/mcpserver/getpagecount/getpagecounttool.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Next Page"
+#, kde-format
 msgid "Get Page Count"
-msgstr "Следующая страница"
+msgstr "Количество страниц"
 
 #: widgets/mcpserver/mcpservermanager.cpp:33
 #, kde-format
 msgid "Manage drawings from Drawy"
-msgstr ""
+msgstr "Управление рисунками Drawy"
 
 #: widgets/mcpserver/removepage/removepagetool.cpp:31
-#, fuzzy, kde-format
-#| msgid "Remove Object"
-#| msgid_plural "Remove %1 Objects"
+#, kde-format
 msgid "Remove Page"
-msgstr "Удалить %1 объект"
+msgstr "Удаление страницы"
 
 #: widgets/mcpserver/removepage/removepagetool.cpp:48
 #, kde-format
 msgid "The last page can not be removed"
-msgstr ""
+msgstr "Последнюю страницу удалить нельзя"
 
 #: widgets/mcpserver/removepage/removepagetool.cpp:53
 #, kde-format
 msgid "Page \"%1\" removed"
-msgstr ""
+msgstr "Страница «%1» удалена"
 
 #: widgets/mcpserver/renamepage/renamepagetool.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Manage Pages"
+#, kde-format
 msgid "Rename Page"
-msgstr "Управление страницами"
+msgstr "Переименование страницы"
 
 #: widgets/mcpserver/renamepage/renamepagetool.cpp:46
 #, kde-format
 msgid "Missing page name"
-msgstr ""
+msgstr "Не указано название страницы"
 
 #: widgets/mcpserver/renamepage/renamepagetool.cpp:50
 #, kde-format
 msgid "Page %1 renamed to \"%2\""
-msgstr ""
+msgstr "Страница %1 переименована в «%2»"
 
 #: widgets/page/page.cpp:44
 #, kde-format

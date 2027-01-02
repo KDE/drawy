@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: drawy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-31 00:57+0000\n"
-"PO-Revision-Date: 2026-12-29 10:14+0100\n"
+"PO-Revision-Date: 2026-12-30 10:36+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -1002,52 +1002,44 @@ msgid "Delete Page"
 msgstr "Smazat stránku"
 
 #: widgets/mcpserver/addpage/addpagetool.cpp:30
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Pages"
+#, kde-format
 msgid "Add Page"
-msgstr "Stránky"
+msgstr "Přidat stránku"
 
 #: widgets/mcpserver/addpage/addpagetool.cpp:42
 #, kde-format
 msgid "Page \"%1\" added at position %2"
-msgstr ""
+msgstr "Stránka \"%1\" byla přidána na pozici %2"
 
 #: widgets/mcpserver/common/toolbase.cpp:34
 #, kde-format
 msgid "Invalid page: a position between 1 and %1 is expected"
-msgstr ""
+msgstr "Neplatná stránka: očekává se pozice mezi 1 a %1"
 
 #: widgets/mcpserver/common/toolutils.cpp:17
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Save File"
+#, kde-format
 msgid "File"
-msgstr "Uložit soubor"
+msgstr "Soubor"
 
 #: widgets/mcpserver/common/toolutils.cpp:19
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Pages"
+#, kde-format
 msgid "Page"
-msgstr "Stránky"
+msgstr "Strana"
 
 #: widgets/mcpserver/getcurrentfilename/getcurrentfilenametool.cpp:25
 #, kde-format
 msgid "Get Current File Name"
-msgstr ""
+msgstr "Zjistit název aktuálního souboru"
 
 #: widgets/mcpserver/getcurrentfilename/getcurrentfilenametool.cpp:33
 #, kde-format
 msgid "The current drawing has not been saved to a file yet"
-msgstr ""
+msgstr "Aktuální kresba zatím nebyla uložena do souboru"
 
 #: widgets/mcpserver/getpagecount/getpagecounttool.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Next Page"
+#, kde-format
 msgid "Get Page Count"
-msgstr "Následující stránka"
+msgstr "Zjistit počet stran"
 
 #: widgets/mcpserver/mcpservermanager.cpp:33
 #, kde-format
@@ -1055,38 +1047,34 @@ msgid "Manage drawings from Drawy"
 msgstr "Správa kreseb z Drawy"
 
 #: widgets/mcpserver/removepage/removepagetool.cpp:31
-#, fuzzy, kde-format
-#| msgid "Remove Object"
-#| msgid_plural "Remove %1 Objects"
+#, kde-format
 msgid "Remove Page"
-msgstr "Odstranit objekt"
+msgstr "Odstranit stranu"
 
 #: widgets/mcpserver/removepage/removepagetool.cpp:48
 #, kde-format
 msgid "The last page can not be removed"
-msgstr ""
+msgstr "Poslední stránku nelze odstranit"
 
 #: widgets/mcpserver/removepage/removepagetool.cpp:53
 #, kde-format
 msgid "Page \"%1\" removed"
-msgstr ""
+msgstr "Stránka \"%1\" byla odstraněna"
 
 #: widgets/mcpserver/renamepage/renamepagetool.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Manage Pages"
+#, kde-format
 msgid "Rename Page"
-msgstr "Spravovat stránky"
+msgstr "Přejmenovat stránku"
 
 #: widgets/mcpserver/renamepage/renamepagetool.cpp:46
 #, kde-format
 msgid "Missing page name"
-msgstr ""
+msgstr "Chybějící název stránky"
 
 #: widgets/mcpserver/renamepage/renamepagetool.cpp:50
 #, kde-format
 msgid "Page %1 renamed to \"%2\""
-msgstr ""
+msgstr "Stránka %1 byla přejmenována na \"%2\""
 
 #: widgets/page/page.cpp:44
 #, kde-format
