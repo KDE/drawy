@@ -247,10 +247,13 @@
         <p>Add MCP Server.</p>
         <p xml:lang="ar">إضافة خادم MCP.</p>
         <p xml:lang="ca">Afegeix un servidor MCP.</p>
+        <p xml:lang="cs">Přidán server MCP</p>
         <p xml:lang="es">Añadir servidor MCP.</p>
+        <p xml:lang="he">נוסף שרת MCP.</p>
         <p xml:lang="ka">დაემატა MCP სერვერი.</p>
         <p xml:lang="nl">MCP-server toevoegen.</p>
         <p xml:lang="pt-BR">Adicionar servidor MCP.</p>
+        <p xml:lang="ru">Добавлен сервер MCP.</p>
         <p xml:lang="sl">Dodaj strežnik MCP.</p>
         <p xml:lang="tr">MCP sunucusu eklendi.</p>
         <p xml:lang="uk">Додано сервер MCP.</p>
@@ -279,6 +282,7 @@
         <p xml:lang="ca">S'ha afegit la implementació de pàgines múltiples, que permet crear, canviar entre, canviar de nom i desar diverses pàgines en un sol document.</p>
         <p xml:lang="cs">Přidána podpora více stránek, která umožňuje vytvářet, přepínat mezi nimi, přejmenovávat a ukládat více stránek v jednom dokumentu.</p>
         <p xml:lang="es">Se ha añadido compatibilidad multipágina, lo que permite crear, cambiar, renombrar y guardar múltiples páginas en un mismo documento.</p>
+        <p xml:lang="he">נוספה תמיכה בריבוי עמודים, מה שמאפשר לך ליצור, להחליף בין, לשנות שם ולשמור כמה עמודים במסמך יחיד.</p>
         <p xml:lang="it">È stato aggiunto il supporto per le pagine multiple, che consente di creare, alternare, rinominare e salvare più pagine all'interno di un unico documento.</p>
         <p xml:lang="ka">დამატებულია მრავალგვერდიანი მხარდაჭერა, რაც საშუალებას გაძლევთ შექმნათ, გადართოთ, გადაარქვათ სახელი და შეინახოთ რამდენიმე გვერდი ერთ დოკუმენტში.</p>
         <p xml:lang="lt">Pridėtas kelių puslapių palaikymas, leidžiantis kurti, perjungti, pervadinti ir įrašyti viename dokumente daug puslapių.</p>
@@ -295,6 +299,7 @@
         <p xml:lang="ca">S'ha millorat l'experiència de dibuix a mà alçada fent que els traços es vegin i es comportin molt millor que abans</p>
         <p xml:lang="cs">Zlepšili jsme zážitek z kreslení volnou rukou tak, že tahy nyní vypadají a působí mnohem lépe než dříve</p>
         <p xml:lang="es">Se ha mejorado la experiencia de dibujo a mano alzada haciendo que los trazos se muestren y se sientan mejor que antes.</p>
+        <p xml:lang="he">חווית הציור ביד חופשית השתפרה על ידי שיפור המראה והתחושה של קווי המתאר ביחס לקודם לכן</p>
         <p xml:lang="it">Migliorata l'esperienza di disegno a mano libera, rendendo l'aspetto dei tratti molto migliore rispetto a prima.</p>
         <p xml:lang="ka">თავისუფალი ხელით ხატვის გამოცდილება გაუმჯობესდა, რადგან ხაზები ბევრად უკეთ გამოიყურებოდა და იგრძნობოდა, ვიდრე ადრე</p>
         <p xml:lang="lt">Patobulintas piešimo ranka patyrimas, paverčiant brūkštelėjimų išvaizdą ir pojūtį dar geresniu nei anksčiau</p>
@@ -376,6 +381,7 @@
         <p xml:lang="ca">S'ha afegit un diàleg «Què hi ha de nou» per a ressaltar els canvis recents.</p>
         <p xml:lang="cs">Přidáno dialogové okno "Co je nového", které upozorňuje na nedávné změny.</p>
         <p xml:lang="es">Se ha añadido un diálogo «Novedades» para destacar los cambios recientes.</p>
+        <p xml:lang="he">נוספה חלונית „מה חדש” כדי להדגיש את השינויים האחרונים.</p>
         <p xml:lang="it">È stata aggiunta una finestra «Cosa c'è di nuovo» per mettere in evidenza le modifiche recenti.</p>
         <p xml:lang="ka">დამატებულია დიალოგი "რა არის ახალი" ბოლო ცვლილებების ხაზგასასმელად.</p>
         <p xml:lang="lt">Pridėtas „Kas naujo“ dialogas, siekiant paryškinti paskiausius pakeitimus.</p>
@@ -392,6 +398,7 @@
         <p xml:lang="ca">S'ha afegit la integració dels Comentaris d'usuari de KDE i els consells d'eina de Desfer/Refer (error 519894), juntament amb diverses millores de coherència de la interfície d'usuari.</p>
         <p xml:lang="cs">Přidána integrace zpětné vazby uživatelů KDE a popisky funkcí Zpět/Znovu (chyba 519894), spolu s různými vylepšeními jednotnosti uživatelského rozhraní.</p>
         <p xml:lang="es">Se ha añadido la integración con los comentarios del usuario de KDE y ayudas emergentes para las funciones de deshacer y rehacer (fallo 519894), junto con diversas mejoras de coherencia de la interfaz de usuario.</p>
+        <p xml:lang="he">נוסף שילוב של משוב משתמשי KDE וחלוניות הסגה/ביצוע מחדש (תקלה 519894), לצד מגוון שיפורי אחידות בממשק המשתמש.</p>
         <p xml:lang="it">È stata aggiunta l'integrazione con Segnalazioni degli utenti di KDE e i suggerimenti per le funzioni Annulla/Rifai (bug 519894), oltre a vari miglioramenti alla coerenza dell'interfaccia utente.</p>
         <p xml:lang="ka">დამატებულია KDE მომხმარებლის გამოხმაურების ინტეგრაცია და Undo/Redo tooltips (ბაგი 519894), ასევე სხვადასხვა UI-ის თანმიმდევრულობის გაუმჯობესება.</p>
         <p xml:lang="lt">Pridėta KDE naudotojo grįžtamojo ryšio integracija ir Atšaukimo/Grąžinimo paaiškinimai (klaida 519894), kartu su įvairiais naudotojo sąsajos nuoseklumo patobulinimais.</p>
@@ -424,6 +431,7 @@
         <p xml:lang="ca">S'ha corregit un problema en què les formes bàsiques no es poden canviar un cop seleccionades (error 519895).</p>
         <p xml:lang="cs">Opravena chyba, kvůli které nebylo možné změnit základní tvary po jejich výběru (chyba 519895).</p>
         <p xml:lang="es">Se ha corregido un problema que impedía cambiar las formas básicas cuando estaban seleccionadas (fallo 519895).</p>
+        <p xml:lang="he">תוקנה תקלה שלא ניתן לשנות את הצורות הבסיסיות לאחר בחירתן (תקלה 519895).</p>
         <p xml:lang="it">Risolto un problema per cui le forme di base non potevano essere modificate una volta selezionate (bug 519895).</p>
         <p xml:lang="ka">გასწორებულია პრობლემა, როდესაც ძირითადი ფორმების შეცვლა შეუძლებელი იყო არჩევის შემდეგ (შეცდომა 519895).</p>
         <p xml:lang="lt">Pataisyta klaida, kai pažymėjus pagrindines figūras, daugiau buvo nebeįmanoma jas keisti (klaida 519895).</p>
