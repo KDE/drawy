@@ -255,6 +255,7 @@
         <p xml:lang="ca">S'ha afegit la implementació de pàgines múltiples, que permet crear, canviar entre, canviar de nom i desar diverses pàgines en un sol document.</p>
         <p xml:lang="cs">Přidána podpora více stránek, která umožňuje vytvářet, přepínat mezi nimi, přejmenovávat a ukládat více stránek v jednom dokumentu.</p>
         <p xml:lang="es">Se ha añadido compatibilidad multipágina, lo que permite crear, cambiar, renombrar y guardar múltiples páginas en un mismo documento.</p>
+        <p xml:lang="he">נוספה תמיכה בריבוי עמודים, מה שמאפשר לך ליצור, להחליף בין, לשנות שם ולשמור כמה עמודים במסמך יחיד.</p>
         <p xml:lang="it">È stato aggiunto il supporto per le pagine multiple, che consente di creare, alternare, rinominare e salvare più pagine all'interno di un unico documento.</p>
         <p xml:lang="ka">დამატებულია მრავალგვერდიანი მხარდაჭერა, რაც საშუალებას გაძლევთ შექმნათ, გადართოთ, გადაარქვათ სახელი და შეინახოთ რამდენიმე გვერდი ერთ დოკუმენტში.</p>
         <p xml:lang="nl">Ondersteuning voor meerdere pagina's toegevoegd; hiermee kunt u in één document meerdere pagina's aanmaken, hiertussen schakelen, ze hernoemen en opslaan.</p>
@@ -341,6 +342,7 @@
         <p xml:lang="ca">S'ha afegit un diàleg «Què hi ha de nou» per a ressaltar els canvis recents.</p>
         <p xml:lang="cs">Přidáno dialogové okno "Co je nového", které upozorňuje na nedávné změny.</p>
         <p xml:lang="es">Se ha añadido un diálogo «Novedades» para destacar los cambios recientes.</p>
+        <p xml:lang="he">נוספה חלונית „מה חדש” כדי להדגיש את השינויים האחרונים.</p>
         <p xml:lang="it">È stata aggiunta una finestra «Cosa c'è di nuovo» per mettere in evidenza le modifiche recenti.</p>
         <p xml:lang="ka">დამატებულია დიალოგი "რა არის ახალი" ბოლო ცვლილებების ხაზგასასმელად.</p>
         <p xml:lang="nl">Een dialoogvenster "Wat is er nieuw" toegevoegd om recente wijzigingen uit te lichten.</p>
@@ -355,6 +357,7 @@
         <p xml:lang="ca">S'ha afegit la integració dels Comentaris d'usuari de KDE i els consells d'eina de Desfer/Refer (error 519894), juntament amb diverses millores de coherència de la interfície d'usuari.</p>
         <p xml:lang="cs">Přidána integrace zpětné vazby uživatelů KDE a popisky funkcí Zpět/Znovu (chyba 519894), spolu s různými vylepšeními jednotnosti uživatelského rozhraní.</p>
         <p xml:lang="es">Se ha añadido la integración con los comentarios del usuario de KDE y ayudas emergentes para las funciones de deshacer y rehacer (fallo 519894), junto con diversas mejoras de coherencia de la interfaz de usuario.</p>
+        <p xml:lang="he">נוסף שילוב של משוב משתמשי KDE וחלוניות הסגה/ביצוע מחדש (תקלה 519894), לצד מגוון שיפורי אחידות בממשק המשתמש.</p>
         <p xml:lang="it">È stata aggiunta l'integrazione con Segnalazioni degli utenti di KDE e i suggerimenti per le funzioni Annulla/Rifai (bug 519894), oltre a vari miglioramenti alla coerenza dell'interfaccia utente.</p>
         <p xml:lang="ka">დამატებულია KDE მომხმარებლის გამოხმაურების ინტეგრაცია და Undo/Redo tooltips (ბაგი 519894), ასევე სხვადასხვა UI-ის თანმიმდევრულობის გაუმჯობესება.</p>
         <p xml:lang="nl">Integratie van KDE gebruiker terugkoppeling en tekstballonnen voor 'Ongedaan maken/Opnieuw uitvoeren' toegevoegd (bug 519894), evenals diverse verbeteringen voor een consistentere gebruikersinterface.</p>
@@ -383,6 +386,7 @@
         <p xml:lang="ca">S'ha corregit un problema en què les formes bàsiques no es poden canviar un cop seleccionades (error 519895).</p>
         <p xml:lang="cs">Opravena chyba, kvůli které nebylo možné změnit základní tvary po jejich výběru (chyba 519895).</p>
         <p xml:lang="es">Se ha corregido un problema que impedía cambiar las formas básicas cuando estaban seleccionadas (fallo 519895).</p>
+        <p xml:lang="he">תוקנה תקלה שלא ניתן לשנות את הצורות הבסיסיות לאחר בחירתן (תקלה 519895).</p>
         <p xml:lang="it">Risolto un problema per cui le forme di base non potevano essere modificate una volta selezionate (bug 519895).</p>
         <p xml:lang="ka">გასწორებულია პრობლემა, როდესაც ძირითადი ფორმების შეცვლა შეუძლებელი იყო არჩევის შემდეგ (შეცდომა 519895).</p>
         <p xml:lang="nl">Een probleem opgelost waarbij basisvormen na selectie niet meer konden worden gewijzigd (bug 519895).</p>
